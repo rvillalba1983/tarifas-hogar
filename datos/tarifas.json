@@ -1,0 +1,1392 @@
+{
+ "revisado": "2026-12-27",
+ "categorias": [
+  {
+   "id": "luz",
+   "nombre": "Luz",
+   "igual": "La luz que llega a casa es la misma con cualquier compañía. Solo cambian el precio y quién te atiende.",
+   "perfiles": [
+    {
+     "id": "l2000",
+     "nombre": "Piso pequeño",
+     "detalle": "2.000 kWh al año y 3,45 kW",
+     "kwh": 2000,
+     "kw": 3.45,
+     "habitual": "iberestable"
+    },
+    {
+     "id": "l3300",
+     "nombre": "Familia",
+     "detalle": "3.300 kWh al año y 4,6 kW",
+     "kwh": 3300,
+     "kw": 4.6,
+     "habitual": "iberestable"
+    },
+    {
+     "id": "l6000",
+     "nombre": "Casa con calefacción eléctrica",
+     "detalle": "6.000 kWh al año y 5,75 kW",
+     "kwh": 6000,
+     "kw": 5.75,
+     "habitual": "iberestable"
+    }
+   ],
+   "ofertas": [
+    {
+     "id": "plenitude36",
+     "compania": "Plenitude",
+     "tarifa": "Fácil Plus 36 Meses",
+     "energia": [
+      0.089992,
+      0.089992,
+      0.089992
+     ],
+     "potencia": [
+      0.112498,
+      0.112498
+     ],
+     "fuente": "https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/",
+     "web": "https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/",
+     "comprobado": "2026-12-27",
+     "max_kwh": 5000,
+     "nota": "Precio de la energía fijo 36 meses, sin permanencia. Solo hasta 5.000 kWh al año. Al contratar, comprueba que no te añaden un servicio de mantenimiento de pago."
+    },
+    {
+     "id": "plenitude36b",
+     "compania": "Plenitude",
+     "tarifa": "Fácil Plus 36 Meses",
+     "energia": [
+      0.138437,
+      0.138437,
+      0.138437
+     ],
+     "potencia": [
+      0.112498,
+      0.112498
+     ],
+     "fuente": "https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/",
+     "web": "https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/",
+     "comprobado": "2026-12-27",
+     "min_kwh": 5001,
+     "nota": "Precio para más de 5.000 kWh al año, fijo 36 meses y sin permanencia."
+    },
+    {
+     "id": "conecta",
+     "compania": "Endesa",
+     "tarifa": "Conecta Luz",
+     "energia": [
+      0.12999,
+      0.12999,
+      0.12999
+     ],
+     "potencia": [
+      0.093666,
+      0.093666
+     ],
+     "fuente": "https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa",
+     "web": "https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa",
+     "comprobado": "2026-12-27",
+     "energia_despues": [
+      0.144433,
+      0.144433,
+      0.144433
+     ],
+     "meses": 12,
+     "nota": "10 % de descuento el primer año, ya contado. Solo clientes nuevos y por internet. Sin permanencia."
+    },
+    {
+     "id": "conecta3",
+     "compania": "Endesa",
+     "tarifa": "Conecta 3 Periodos",
+     "energia": [
+      0.20241,
+      0.13401,
+      0.11061
+     ],
+     "potencia": [
+      0.093666,
+      0.093666
+     ],
+     "fuente": "https://roams.es/energia/luz/companias-luz-baratas/",
+     "web": "https://www.endesa.com/en/catalog/light",
+     "comprobado": "2026-12-27",
+     "energia_despues": [
+      0.2249,
+      0.1489,
+      0.1229
+     ],
+     "meses": 12,
+     "nota": "Precio por horas, con 10 % de descuento el primer año, ya contado. Solo clientes nuevos."
+    },
+    {
+     "id": "iber3",
+     "compania": "Iberdrola",
+     "tarifa": "Plan Online 3 Periodos",
+     "energia": [
+      0.208952,
+      0.153952,
+      0.120952
+     ],
+     "potencia": [
+      0.090411,
+      0.030137
+     ],
+     "fuente": "https://www.iberdrola.es/electricity/online-plan-three-periods",
+     "web": "https://www.iberdrola.es/electricity/online-plan-three-periods",
+     "comprobado": "2026-12-27",
+     "hasta": "2026-12-31",
+     "nota": "Precio por horas, fijo 12 meses. Solo por internet. Sin permanencia."
+    },
+    {
+     "id": "iberonline",
+     "compania": "Iberdrola",
+     "tarifa": "Plan Online",
+     "energia": [
+      0.1649,
+      0.1649,
+      0.1649
+     ],
+     "potencia": [
+      0.112301,
+      0.112301
+     ],
+     "fuente": "https://www.iberdrola.es/luz/planes",
+     "web": "https://www.iberdrola.es/luz/planes",
+     "comprobado": "2026-12-27",
+     "hasta": "2026-12-31",
+     "nota": "Mismo precio todo el día. Sin permanencia."
+    },
+    {
+     "id": "iberestable",
+     "compania": "Iberdrola",
+     "tarifa": "Plan Estable",
+     "energia": [
+      0.192553,
+      0.192553,
+      0.192553
+     ],
+     "potencia": [
+      0.112301,
+      0.112301
+     ],
+     "fuente": "https://www.iberdrola.es/luz/planes",
+     "web": "https://www.iberdrola.es/luz/planes",
+     "comprobado": "2026-12-27",
+     "energia_despues": [
+      0.226533,
+      0.226533,
+      0.226533
+     ],
+     "meses": 12,
+     "nota": "15 % de descuento el primer año, ya contado."
+    },
+    {
+     "id": "visalia3",
+     "compania": "Visalia",
+     "tarifa": "Luz 3 Periodos",
+     "energia": [
+      0.260402,
+      0.170417,
+      0.142047
+     ],
+     "potencia": [
+      0.075903,
+      0.001987
+     ],
+     "fuente": "https://visalia.es/luz/luz-3-periodos/",
+     "web": "https://visalia.es/luz/luz-3-periodos/",
+     "comprobado": "2026-12-27",
+     "nota": "Precio por horas, fijo 12 meses. Potencia muy barata: conviene si gastas poco. Sin permanencia."
+    },
+    {
+     "id": "visalia24",
+     "compania": "Visalia",
+     "tarifa": "Luz Fijo 24h",
+     "energia": [
+      0.145,
+      0.145,
+      0.145
+     ],
+     "potencia": [
+      0.077,
+      0.077
+     ],
+     "fuente": "https://roams.es/energia/luz/visalia/tarifa-estable-luz-fijo-24h-visalia/",
+     "web": "https://roams.es/energia/luz/visalia/tarifa-estable-luz-fijo-24h-visalia/",
+     "comprobado": "2026-12-27",
+     "nota": "Mismo precio todo el día, fijo 12 meses. Sin permanencia."
+    },
+    {
+     "id": "gana",
+     "compania": "Gana Energía",
+     "tarifa": "Fija 24 Horas",
+     "energia": [
+      0.149,
+      0.149,
+      0.149
+     ],
+     "potencia": [
+      0.099,
+      0.099
+     ],
+     "fuente": "https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas",
+     "web": "https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas",
+     "comprobado": "2026-12-27",
+     "nota": "Mismo precio todo el día. Sin permanencia."
+    },
+    {
+     "id": "niba",
+     "compania": "niba",
+     "tarifa": "Zen",
+     "energia": [
+      0.147,
+      0.147,
+      0.147
+     ],
+     "potencia": [
+      0.099,
+      0.099
+     ],
+     "fuente": "https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas",
+     "web": "https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas",
+     "comprobado": "2026-12-27",
+     "nota": "Mismo precio todo el día. Sin permanencia."
+    },
+    {
+     "id": "naturgy",
+     "compania": "Naturgy",
+     "tarifa": "Por Uso Luz",
+     "energia": [
+      0.148,
+      0.148,
+      0.148
+     ],
+     "potencia": [
+      0.12303,
+      0.061562
+     ],
+     "fuente": "https://selectra.es/energia/comparador/tarifa-luz",
+     "web": "https://www.naturgy.es/hogar/luz/tarifa_por_uso_luz",
+     "comprobado": "2026-12-27",
+     "nota": "Mismo precio todo el día, fijo 12 meses. Sin permanencia."
+    },
+    {
+     "id": "repsol",
+     "compania": "Repsol",
+     "tarifa": "Sin Horarios",
+     "energia": [
+      0.1499,
+      0.1499,
+      0.1499
+     ],
+     "potencia": [
+      0.09973,
+      0.09973
+     ],
+     "fuente": "https://selectra.es/energia/comparador/tarifa-luz",
+     "web": "https://selectra.es/energia/comparador/tarifa-luz",
+     "comprobado": "2026-12-27",
+     "nota": "Mismo precio todo el día. Sin permanencia."
+    },
+    {
+     "id": "octopus",
+     "compania": "Octopus Energy",
+     "tarifa": "Octopus 3",
+     "energia": [
+      0.183,
+      0.155,
+      0.149
+     ],
+     "potencia": [
+      0.11836,
+      0.11836
+     ],
+     "fuente": "https://selectra.es/energia/comparador/tarifa-luz",
+     "web": "https://selectra.es/energia/comparador/tarifa-luz",
+     "comprobado": "2026-12-27",
+     "nota": "Precio por horas. Sin permanencia."
+    },
+    {
+     "id": "pvpc",
+     "compania": "Mercado regulado",
+     "tarifa": "PVPC",
+     "energia": [
+      0.1593,
+      0.1593,
+      0.1593
+     ],
+     "potencia": [
+      0.07789,
+      0.00853
+     ],
+     "fuente": "https://tarifaluzhora.es/noticias/tarifa-fija-pvpc-2027-cual-elegir",
+     "web": "https://tarifaluzhora.es/noticias/tarifa-fija-pvpc-2027-cual-elegir",
+     "comprobado": "2026-12-27",
+     "variable": true,
+     "nota": "Cambia cada hora: usamos la media de 2026 y en diciembre está bastante más caro. Es la única tarifa con bono social: si lo tienes, no te cambies."
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "nombre": "Gas",
+   "igual": "El gas y la revisión obligatoria son los mismos con todas. Cambiar no exige obras ni cortes.",
+   "perfiles": [
+    {
+     "id": "g1",
+     "nombre": "Agua caliente y cocina",
+     "detalle": "3.000 kWh al año",
+     "kwh": 3000,
+     "tramo": 0,
+     "habitual": "endegas"
+    },
+    {
+     "id": "g2",
+     "nombre": "También calefacción",
+     "detalle": "9.000 kWh al año",
+     "kwh": 9000,
+     "tramo": 1,
+     "habitual": "endegas"
+    }
+   ],
+   "ofertas": [
+    {
+     "id": "tur",
+     "compania": "Mercado regulado",
+     "tarifa": "TUR de gas",
+     "fijo": [
+      3.83,
+      8.17
+     ],
+     "kwh": [
+      0.0525259,
+      0.05042762
+     ],
+     "fuente": "https://elkitdelahorro.com/tarifa-gas-tur/",
+     "web": "https://www.ocu.org/vivienda-y-energia/gas-luz/informe/tarifa-tur-gas",
+     "comprobado": "2026-12-27",
+     "hasta": "2026-12-31",
+     "nota": "La fija el Gobierno y cambia cada tres meses; la próxima vez, el 1 de enero de 2027. Solo la venden Energía XXI (800 760 333), Curenergía (800 760 719), Comercializadora Regulada (900 100 502) y Baser (900 902 947)."
+    },
+    {
+     "id": "plenigas",
+     "compania": "Plenitude",
+     "tarifa": "Fácil Plus Gas",
+     "fijo": [
+      5.1787,
+      8.9124
+     ],
+     "kwh": [
+      0.089911,
+      0.087843
+     ],
+     "fuente": "https://www.rankia.com/blog/luz-y-gas/6763161-tarifas-plenitude-energia",
+     "web": "https://eniplenitude.es/hogar/tarifas-luz-y-gas/facil/",
+     "comprobado": "2026-12-27",
+     "nota": "Precio fijo 12 meses, sin permanencia."
+    },
+    {
+     "id": "endegas",
+     "compania": "Endesa",
+     "tarifa": "Conecta Gas",
+     "fijo": [
+      7.5,
+      14.6
+     ],
+     "kwh": [
+      0.096,
+      0.0953
+     ],
+     "kwh_despues": [
+      0.106667,
+      0.105889
+     ],
+     "meses": 12,
+     "fuente": "https://www.endesa.com/en/catalog/luz-gas/conecta-luz-and-gas-tariff",
+     "web": "https://www.endesa.com/en/catalog/luz-gas/conecta-luz-and-gas-tariff",
+     "comprobado": "2026-12-27",
+     "nota": "10 % de descuento el primer año, ya contado."
+    }
+   ]
+  },
+  {
+   "id": "movil",
+   "nombre": "Móvil",
+   "igual": "Comparamos tarifas con al menos esos gigas. Conservas tu número.",
+   "perfiles": [
+    {
+     "id": "m15",
+     "nombre": "15 GB o más",
+     "detalle": "mensajes, mapas y algo de vídeo",
+     "habitual": "yoigo35"
+    },
+    {
+     "id": "m50",
+     "nombre": "50 GB o más",
+     "detalle": "vídeo y música a diario",
+     "habitual": "orangego"
+    },
+    {
+     "id": "mil",
+     "nombre": "Gigas ilimitados",
+     "detalle": "para compartir internet sin mirar",
+     "habitual": "orangego"
+    }
+   ],
+   "ofertas": [
+    {
+     "id": "mm15",
+     "compania": "MásMóvil",
+     "tarifa": "15 GB",
+     "precio": 4.9,
+     "perfiles": [
+      "m15"
+     ],
+     "fuente": "https://roams.es/telefonia/rankings/tarifa-movil-barata/",
+     "web": "https://roams.es/telefonia/rankings/tarifa-movil-barata/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    },
+    {
+     "id": "simyo15",
+     "compania": "Simyo",
+     "tarifa": "15 GB",
+     "precio": 5,
+     "perfiles": [
+      "m15"
+     ],
+     "fuente": "https://companiastelefonicas.com/simyo/",
+     "web": "https://companiastelefonicas.com/simyo/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    },
+    {
+     "id": "lowi25",
+     "compania": "Lowi",
+     "tarifa": "25 GB",
+     "precio": 5,
+     "perfiles": [
+      "m15"
+     ],
+     "fuente": "https://roams.es/telefonia/rankings/tarifa-movil-barata/",
+     "web": "https://roams.es/telefonia/rankings/tarifa-movil-barata/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    },
+    {
+     "id": "fi25",
+     "compania": "Finetwork",
+     "tarifa": "25 GB",
+     "precio": 5,
+     "perfiles": [
+      "m15"
+     ],
+     "fuente": "https://roams.es/telefonia/rankings/tarifa-movil-barata/",
+     "web": "https://roams.es/telefonia/rankings/tarifa-movil-barata/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    },
+    {
+     "id": "yoigo35",
+     "compania": "Yoigo",
+     "tarifa": "35 GB",
+     "precio": 14,
+     "perfiles": [
+      "m15"
+     ],
+     "fuente": "https://comparaiso.es/movil",
+     "web": "https://comparaiso.es/movil",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    },
+    {
+     "id": "digi50",
+     "compania": "Digi",
+     "tarifa": "50 GB",
+     "precio": 7,
+     "perfiles": [
+      "m15",
+      "m50"
+     ],
+     "fuente": "https://www.digimobil.es/movil/",
+     "web": "https://www.digimobil.es/movil/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    },
+    {
+     "id": "simyo50",
+     "compania": "Simyo",
+     "tarifa": "50 GB",
+     "precio": 7.5,
+     "perfiles": [
+      "m15",
+      "m50"
+     ],
+     "fuente": "https://companiastelefonicas.com/simyo/",
+     "web": "https://companiastelefonicas.com/simyo/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    },
+    {
+     "id": "mm50",
+     "compania": "MásMóvil",
+     "tarifa": "50 GB",
+     "precio": 7.9,
+     "perfiles": [
+      "m15",
+      "m50"
+     ],
+     "fuente": "https://comparaiso.es/movil",
+     "web": "https://comparaiso.es/movil",
+     "comprobado": "2026-12-27",
+     "nota": "Sin permanencia."
+    },
+    {
+     "id": "digi8",
+     "compania": "Digi",
+     "tarifa": "IlimiTODO",
+     "precio": 10,
+     "perfiles": [
+      "m50",
+      "mil"
+     ],
+     "fuente": "https://www.digimobil.es/movil/",
+     "web": "https://www.digimobil.es/movil/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia. Baja a 8 € por línea con dos y a 6 € con tres."
+    },
+    {
+     "id": "lowi100",
+     "compania": "Lowi",
+     "tarifa": "100 GB",
+     "precio": 10,
+     "perfiles": [
+      "m50"
+     ],
+     "fuente": "https://comparaiso.es/movil",
+     "web": "https://comparaiso.es/movil",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    },
+    {
+     "id": "simyo100",
+     "compania": "Simyo",
+     "tarifa": "100 GB",
+     "precio": 10,
+     "perfiles": [
+      "m50"
+     ],
+     "fuente": "https://companiastelefonicas.com/simyo/",
+     "web": "https://companiastelefonicas.com/simyo/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    },
+    {
+     "id": "fibritel",
+     "compania": "Fibritel",
+     "tarifa": "GB ilimitados",
+     "precio": 14,
+     "perfiles": [
+      "m50",
+      "mil"
+     ],
+     "fuente": "https://comparaiso.es/movil",
+     "web": "https://comparaiso.es/movil",
+     "comprobado": "2026-12-27",
+     "nota": ""
+    },
+    {
+     "id": "sinfin",
+     "compania": "Yoigo",
+     "tarifa": "Sinfín GB ilimitados",
+     "precio": 24,
+     "perfiles": [
+      "m50",
+      "mil"
+     ],
+     "fuente": "https://comparaiso.es/movil",
+     "web": "https://comparaiso.es/movil",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia. Sube a 28 € al año.",
+     "precio_despues": 28,
+     "meses": 12
+    },
+    {
+     "id": "vodailim",
+     "compania": "Vodafone",
+     "tarifa": "GB ilimitados",
+     "precio": 26,
+     "perfiles": [
+      "m50",
+      "mil"
+     ],
+     "fuente": "https://comparaiso.es/movil",
+     "web": "https://comparaiso.es/movil",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    },
+    {
+     "id": "orangego",
+     "compania": "Orange",
+     "tarifa": "Go Ilimitada",
+     "precio": 31,
+     "perfiles": [
+      "m50",
+      "mil"
+     ],
+     "fuente": "https://comparaiso.es/movil",
+     "web": "https://comparaiso.es/movil",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    }
+   ]
+  },
+  {
+   "id": "internet",
+   "nombre": "Internet",
+   "igual": "Comparamos fibras de velocidad parecida y, si hay móvil, con el mismo número de líneas.",
+   "perfiles": [
+    {
+     "id": "f600",
+     "nombre": "Fibra de 500 o 600 Mb",
+     "detalle": "sin móvil",
+     "habitual": "movi600"
+    },
+    {
+     "id": "f300",
+     "nombre": "Fibra de 300 Mb o más",
+     "detalle": "sin móvil",
+     "habitual": "movi300"
+    },
+    {
+     "id": "fm1",
+     "nombre": "Fibra y un móvil",
+     "detalle": "500 o 600 Mb y al menos 50 GB",
+     "habitual": "orc"
+    },
+    {
+     "id": "fm2",
+     "nombre": "Fibra y dos móviles",
+     "detalle": "500 o 600 Mb y al menos 25 GB por línea",
+     "habitual": "yo2"
+    }
+   ],
+   "ofertas": [
+    {
+     "id": "dsmart",
+     "compania": "Digi",
+     "tarifa": "Fibra SMART 500 Mb",
+     "precio": 10,
+     "perfiles": [
+      "f300",
+      "f600"
+     ],
+     "fuente": "https://www.digimobil.es/fibra-optica/",
+     "web": "https://www.digimobil.es/fibra-optica/",
+     "comprobado": "2026-12-27",
+     "nota": "Solo donde llega la red propia de Digi: mira tu dirección en su web. Permanencia de 3 meses.",
+     "zona": true
+    },
+    {
+     "id": "fi600",
+     "compania": "Finetwork",
+     "tarifa": "Fibra 600 Mb",
+     "precio": 19.99,
+     "perfiles": [
+      "f300",
+      "f600"
+     ],
+     "fuente": "https://selectra.es/internet-telefono/companias/fi-network/fibra",
+     "web": "https://selectra.es/internet-telefono/companias/fi-network/fibra",
+     "comprobado": "2026-12-27",
+     "nota": "Permanencia de 12 meses."
+    },
+    {
+     "id": "o2300",
+     "compania": "O2",
+     "tarifa": "Fibra 300 Mb",
+     "precio": 23,
+     "perfiles": [
+      "f300"
+     ],
+     "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "comprobado": "2026-12-27",
+     "nota": "Sin permanencia."
+    },
+    {
+     "id": "pepe300",
+     "compania": "Pepephone",
+     "tarifa": "Fibra 300 Mb",
+     "precio": 23,
+     "perfiles": [
+      "f300"
+     ],
+     "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "comprobado": "2026-12-27",
+     "nota": "Sin permanencia."
+    },
+    {
+     "id": "digi300",
+     "compania": "Digi",
+     "tarifa": "Fibra 300 Mb",
+     "precio": 25,
+     "perfiles": [
+      "f300"
+     ],
+     "fuente": "https://www.digimobil.es/fibra-optica/",
+     "web": "https://www.digimobil.es/fibra-optica/",
+     "comprobado": "2026-12-27",
+     "nota": "Permanencia de 3 meses."
+    },
+    {
+     "id": "movi300",
+     "compania": "Movistar",
+     "tarifa": "Conecta 300 Mb",
+     "precio": 19.9,
+     "perfiles": [
+      "f300"
+     ],
+     "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "comprobado": "2026-12-27",
+     "nota": "Sin permanencia. Sube a 30 € al año.",
+     "precio_despues": 30,
+     "meses": 12
+    },
+    {
+     "id": "simyo500",
+     "compania": "Simyo",
+     "tarifa": "Fibra 500 Mb",
+     "precio": 25.99,
+     "perfiles": [
+      "f600"
+     ],
+     "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "comprobado": "2026-12-27",
+     "nota": "Permanencia de 3 meses."
+    },
+    {
+     "id": "o2600",
+     "compania": "O2",
+     "tarifa": "Fibra 600 Mb",
+     "precio": 27,
+     "perfiles": [
+      "f600"
+     ],
+     "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "comprobado": "2026-12-27",
+     "nota": "Sin permanencia."
+    },
+    {
+     "id": "lowi600",
+     "compania": "Lowi",
+     "tarifa": "Fibra 600 Mb",
+     "precio": 27,
+     "perfiles": [
+      "f600"
+     ],
+     "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "comprobado": "2026-12-27",
+     "nota": "Permanencia de 3 meses. Instalación de 30 € aparte."
+    },
+    {
+     "id": "movi600",
+     "compania": "Movistar",
+     "tarifa": "Fibra 600 Mb",
+     "precio": 24.9,
+     "perfiles": [
+      "f600"
+     ],
+     "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
+     "comprobado": "2026-12-27",
+     "nota": "Sin permanencia. Sube a 35 € al año.",
+     "precio_despues": 35,
+     "meses": 12
+    },
+    {
+     "id": "dc50",
+     "compania": "Digi",
+     "tarifa": "SMART 500 Mb y 50 GB",
+     "precio": 15,
+     "perfiles": [
+      "fm1"
+     ],
+     "fuente": "https://www.digimobil.es/fibra-movil",
+     "web": "https://www.digimobil.es/fibra-movil",
+     "comprobado": "2026-12-27",
+     "nota": "Solo donde llega la red propia de Digi: mira tu dirección en su web. Permanencia de 3 meses.",
+     "zona": true
+    },
+    {
+     "id": "fic",
+     "compania": "Finetwork",
+     "tarifa": "600 Mb y 100 GB",
+     "precio": 23.99,
+     "perfiles": [
+      "fm1"
+     ],
+     "fuente": "https://www.finetwork.com/tarifas-fibra-movil",
+     "web": "https://www.finetwork.com/tarifas-fibra-movil",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Permanencia de 12 meses."
+    },
+    {
+     "id": "loc",
+     "compania": "Lowi",
+     "tarifa": "600 Mb y 50 GB",
+     "precio": 30,
+     "perfiles": [
+      "fm1"
+     ],
+     "fuente": "https://www.lowi.es/blog/nuestras-mejores-tarifas-fibra-y-movil/",
+     "web": "https://www.lowi.es/blog/nuestras-mejores-tarifas-fibra-y-movil/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Permanencia de 3 meses."
+    },
+    {
+     "id": "sic",
+     "compania": "Simyo",
+     "tarifa": "600 Mb y 100 GB",
+     "precio": 33.99,
+     "perfiles": [
+      "fm1"
+     ],
+     "fuente": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
+     "web": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Permanencia de 3 meses."
+    },
+    {
+     "id": "mmc",
+     "compania": "MásMóvil",
+     "tarifa": "500 Mb y 50 GB",
+     "precio": 34.9,
+     "perfiles": [
+      "fm1"
+     ],
+     "fuente": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
+     "web": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Permanencia de 3 meses."
+    },
+    {
+     "id": "o2c",
+     "compania": "O2",
+     "tarifa": "600 Mb y 60 GB",
+     "precio": 35,
+     "perfiles": [
+      "fm1"
+     ],
+     "fuente": "https://tariola.com/internet-y-movil/fibra-y-movil/",
+     "web": "https://tariola.com/internet-y-movil/fibra-y-movil/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    },
+    {
+     "id": "pec",
+     "compania": "Pepephone",
+     "tarifa": "600 Mb y 60 GB",
+     "precio": 35,
+     "perfiles": [
+      "fm1"
+     ],
+     "fuente": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
+     "web": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Sin permanencia."
+    },
+    {
+     "id": "jac",
+     "compania": "Jazztel",
+     "tarifa": "600 Mb y 50 GB",
+     "precio": 39.95,
+     "perfiles": [
+      "fm1"
+     ],
+     "fuente": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
+     "web": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Permanencia de 12 meses."
+    },
+    {
+     "id": "voc",
+     "compania": "Vodafone",
+     "tarifa": "600 Mb y GB ilimitados",
+     "precio": 43,
+     "perfiles": [
+      "fm1"
+     ],
+     "fuente": "https://tariola.com/internet-y-movil/fibra-y-movil/",
+     "web": "https://tariola.com/internet-y-movil/fibra-y-movil/",
+     "comprobado": "2026-12-27",
+     "nota": "Los primeros 60 GB a velocidad 5G. Permanencia de 12 meses."
+    },
+    {
+     "id": "orc",
+     "compania": "Orange",
+     "tarifa": "600 Mb y 60 GB",
+     "precio": 50,
+     "perfiles": [
+      "fm1"
+     ],
+     "fuente": "https://tariola.com/internet-y-movil/fibra-y-movil/",
+     "web": "https://tariola.com/internet-y-movil/fibra-y-movil/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Permanencia de 3 meses."
+    },
+    {
+     "id": "dc2",
+     "compania": "Digi",
+     "tarifa": "SMART 500 Mb y 2 móviles ilimitados",
+     "precio": 22,
+     "perfiles": [
+      "fm2"
+     ],
+     "fuente": "https://www.digimobil.es/fibra-movil",
+     "web": "https://www.digimobil.es/fibra-movil",
+     "comprobado": "2026-12-27",
+     "nota": "Solo donde llega la red propia de Digi: mira tu dirección en su web. Permanencia de 3 meses.",
+     "zona": true
+    },
+    {
+     "id": "lo25",
+     "compania": "Lowi",
+     "tarifa": "600 Mb y 2 móviles de 25 GB",
+     "precio": 30,
+     "perfiles": [
+      "fm2"
+     ],
+     "fuente": "https://tariola.com/internet-y-movil/fibra-y-movil/",
+     "web": "https://tariola.com/internet-y-movil/fibra-y-movil/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Permanencia de 3 meses."
+    },
+    {
+     "id": "fi2",
+     "compania": "Finetwork",
+     "tarifa": "600 Mb y 2 móviles ilimitados",
+     "precio": 32.99,
+     "perfiles": [
+      "fm2"
+     ],
+     "fuente": "https://www.finetwork.com/tarifas-fibra-movil",
+     "web": "https://www.finetwork.com/tarifas-fibra-movil",
+     "comprobado": "2026-12-27",
+     "nota": "Permanencia de 12 meses."
+    },
+    {
+     "id": "lo50",
+     "compania": "Lowi",
+     "tarifa": "600 Mb y 2 móviles de 50 GB",
+     "precio": 35,
+     "perfiles": [
+      "fm2"
+     ],
+     "fuente": "https://tariola.com/internet-y-movil/fibra-y-movil/",
+     "web": "https://tariola.com/internet-y-movil/fibra-y-movil/",
+     "comprobado": "2026-12-27",
+     "nota": "Llamadas ilimitadas. Permanencia de 3 meses."
+    },
+    {
+     "id": "yo2",
+     "compania": "Yoigo",
+     "tarifa": "600 Mb, 2 móviles de 50 GB y Disney+",
+     "precio": 49,
+     "perfiles": [
+      "fm2"
+     ],
+     "fuente": "https://tariola.com/internet-y-movil/fibra-y-movil/",
+     "web": "https://tariola.com/internet-y-movil/fibra-y-movil/",
+     "comprobado": "2026-12-27",
+     "nota": "Permanencia de 3 meses. Sube a 55 € al tercer mes.",
+     "precio_despues": 55,
+     "meses": 3
+    }
+   ]
+  },
+  {
+   "id": "seguro",
+   "nombre": "Seguro de hogar",
+   "igual": "Son precios para un piso concreto de Madrid. El tuyo variará, así que pide presupuesto y compara las coberturas.",
+   "perfiles": [
+    {
+     "id": "sm",
+     "nombre": "Cobertura media",
+     "detalle": "piso de 80 m² en Madrid, 68.000 € de continente y 10.000 € de contenido",
+     "habitual": "santam"
+    },
+    {
+     "id": "sb",
+     "nombre": "Cobertura básica",
+     "detalle": "piso de 71 m² en Madrid, 60.000 € de continente y 15.000 € de contenido",
+     "habitual": "santab"
+    }
+   ],
+   "ofertas": [
+    {
+     "id": "tuiob",
+     "compania": "Tuio",
+     "tarifa": "Pack Básico",
+     "anual": 110,
+     "perfiles": [
+      "sb"
+     ],
+     "fuente": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
+     "web": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
+     "comprobado": "2026-12-27",
+     "nota": "Incendio, agua, robo en casa, asistencia urgente y responsabilidad civil. Roturas y daños eléctricos se pagan aparte."
+    },
+    {
+     "id": "pelayo",
+     "compania": "Pelayo",
+     "tarifa": "Hogar Básico Online",
+     "anual": 131,
+     "perfiles": [
+      "sb"
+     ],
+     "fuente": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
+     "web": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
+     "comprobado": "2026-12-27",
+     "nota": "Añade daños eléctricos y roturas de cristales y loza."
+    },
+    {
+     "id": "ocasob",
+     "compania": "Ocaso",
+     "tarifa": "Hogar Directo",
+     "anual": 136,
+     "perfiles": [
+      "sb"
+     ],
+     "fuente": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
+     "web": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
+     "comprobado": "2026-12-27",
+     "nota": "El más completo de este grupo: roturas, joyas y robo fuera de casa."
+    },
+    {
+     "id": "verti",
+     "compania": "Verti",
+     "tarifa": "Hogar M",
+     "anual": 152,
+     "perfiles": [
+      "sb"
+     ],
+     "fuente": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
+     "web": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
+     "comprobado": "2026-12-27",
+     "nota": "Incluye asistencia básica. Robo fuera de casa y daños estéticos, aparte."
+    },
+    {
+     "id": "santab",
+     "compania": "Santalucía",
+     "tarifa": "Hogar Eficaz",
+     "anual": 154,
+     "perfiles": [
+      "sb"
+     ],
+     "fuente": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
+     "web": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
+     "comprobado": "2026-12-27",
+     "nota": "Asistencia urgente, daños eléctricos y roturas se pagan aparte."
+    },
+    {
+     "id": "tuiom",
+     "compania": "Tuio",
+     "tarifa": "Medio",
+     "anual": 96.54,
+     "perfiles": [
+      "sm"
+     ],
+     "fuente": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
+     "web": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
+     "comprobado": "2026-12-27",
+     "nota": "Responsabilidad civil hasta 300.000 €, robo, hurto y servicio de manitas. Sin daños eléctricos."
+    },
+    {
+     "id": "mmt",
+     "compania": "MMT",
+     "tarifa": "Medio",
+     "anual": 133.13,
+     "perfiles": [
+      "sm"
+     ],
+     "fuente": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
+     "web": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
+     "comprobado": "2026-12-27",
+     "nota": "Responsabilidad civil hasta 150.000 €, asistencia y cambio de cerraduras. Sin hurto."
+    },
+    {
+     "id": "ocasom",
+     "compania": "Ocaso",
+     "tarifa": "Medio",
+     "anual": 169.3,
+     "perfiles": [
+      "sm"
+     ],
+     "fuente": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
+     "web": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
+     "comprobado": "2026-12-27",
+     "nota": ""
+    },
+    {
+     "id": "ld",
+     "compania": "Línea Directa",
+     "tarifa": "Medio",
+     "anual": 189.14,
+     "perfiles": [
+      "sm"
+     ],
+     "fuente": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
+     "web": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
+     "comprobado": "2026-12-27",
+     "nota": ""
+    },
+    {
+     "id": "santam",
+     "compania": "Santalucía",
+     "tarifa": "Medio",
+     "anual": 257.77,
+     "perfiles": [
+      "sm"
+     ],
+     "fuente": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
+     "web": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
+     "comprobado": "2026-12-27",
+     "nota": ""
+    }
+   ]
+  },
+  {
+   "id": "banco",
+   "nombre": "Banco",
+   "igual": "Todas son cuentas para el día a día. Sumamos lo que cobran y restamos los intereses que garantizan, antes de impuestos.",
+   "perfiles": [
+    {
+     "id": "b3",
+     "nombre": "Con 3.000 € de saldo",
+     "detalle": "sin domiciliar la nómina",
+     "saldo": 3000,
+     "habitual": "santander"
+    },
+    {
+     "id": "b15",
+     "nombre": "Con 15.000 € de saldo",
+     "detalle": "sin domiciliar la nómina",
+     "saldo": 15000,
+     "habitual": "santander"
+    }
+   ],
+   "ofertas": [
+    {
+     "id": "kutxa",
+     "compania": "Kutxabank",
+     "tarifa": "Cuenta Remunerada",
+     "comision": 0,
+     "intereses": [
+      [
+       3.1,
+       12
+      ],
+      [
+       0.75,
+       12
+      ]
+     ],
+     "fuente": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+     "web": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+     "comprobado": "2026-12-27",
+     "nota": "3,10 % el primer año y 0,75 % el segundo. Se abre por la app, sin nómina."
+    },
+    {
+     "id": "openbank",
+     "compania": "Openbank",
+     "tarifa": "Cuenta Remunerada",
+     "comision": 0,
+     "intereses": [
+      [
+       3.25,
+       12
+      ]
+     ],
+     "fuente": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+     "web": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+     "comprobado": "2026-12-27",
+     "nota": "3,25 % el primer año. Clientes nuevos que activen Bizum, sin nómina."
+    },
+    {
+     "id": "sabadello",
+     "compania": "Sabadell",
+     "tarifa": "Cuenta Online",
+     "comision": 0,
+     "intereses": [
+      [
+       3,
+       12
+      ]
+     ],
+     "fuente": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+     "web": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+     "comprobado": "2026-12-27",
+     "nota": "3 % el primer año, sin nómina."
+    },
+    {
+     "id": "bkdigital",
+     "compania": "Bankinter",
+     "tarifa": "Cuenta Digital",
+     "comision": 0,
+     "intereses": [
+      [
+       3,
+       12
+      ]
+     ],
+     "fuente": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+     "web": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+     "comprobado": "2026-12-27",
+     "nota": "3 % el primer año. Clientes nuevos, sin nómina."
+    },
+    {
+     "id": "b100",
+     "compania": "B100",
+     "tarifa": "Cuenta Save",
+     "comision": 0,
+     "intereses": [
+      [
+       3,
+       2
+      ]
+     ],
+     "fuente": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323",
+     "web": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323",
+     "comprobado": "2026-12-27",
+     "nota": "3 % garantizado hasta el 19 de marzo de 2027."
+    },
+    {
+     "id": "trade",
+     "compania": "Trade Republic",
+     "tarifa": "Cuenta de Ahorro",
+     "comision": 0,
+     "intereses": [
+      [
+       4.07,
+       2
+      ]
+     ],
+     "fuente": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+     "web": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+     "comprobado": "2026-12-27",
+     "nota": "4,07 % solo hasta el 1 de marzo de 2027 y clientes nuevos. Dinero garantizado por Alemania."
+    },
+    {
+     "id": "unicajao",
+     "compania": "Unicaja",
+     "tarifa": "Cuenta Online",
+     "comision": 0,
+     "intereses": [
+      [
+       2.55,
+       3
+      ]
+     ],
+     "fuente": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+     "web": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+     "comprobado": "2026-12-27",
+     "nota": "2,55 % garantizado hasta el 31 de marzo de 2027, sin nómina."
+    },
+    {
+     "id": "imagin",
+     "compania": "imagin",
+     "tarifa": "Cuenta Corriente",
+     "comision": 0,
+     "intereses": [],
+     "fuente": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323",
+     "web": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323",
+     "comprobado": "2026-12-27",
+     "nota": "Sin intereses ni condiciones. Usa los cajeros de CaixaBank."
+    },
+    {
+     "id": "ing",
+     "compania": "ING",
+     "tarifa": "Cuenta Nómina",
+     "comision": 36,
+     "intereses": [],
+     "fuente": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "web": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "comprobado": "2026-12-27",
+     "nota": "Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta)."
+    },
+    {
+     "id": "bknomina",
+     "compania": "Bankinter",
+     "tarifa": "Cuenta Nómina",
+     "comision": 45,
+     "intereses": [],
+     "fuente": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "web": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "comprobado": "2026-12-27",
+     "nota": "Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). Si las cumples da intereses, que aquí no contamos."
+    },
+    {
+     "id": "ibercaja",
+     "compania": "Ibercaja",
+     "tarifa": "Cuenta con comisión",
+     "comision": 120,
+     "intereses": [],
+     "fuente": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "web": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "comprobado": "2026-12-27",
+     "nota": "Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta)."
+    },
+    {
+     "id": "bbva",
+     "compania": "BBVA",
+     "tarifa": "Cuenta Va Contigo",
+     "comision": 160,
+     "intereses": [],
+     "fuente": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "web": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "comprobado": "2026-12-27",
+     "nota": "Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). Ya no se abre a clientes nuevos."
+    },
+    {
+     "id": "caixa",
+     "compania": "CaixaBank",
+     "tarifa": "Cuenta Día a Día",
+     "comision": 240,
+     "intereses": [],
+     "fuente": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "web": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "comprobado": "2026-12-27",
+     "nota": "Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta)."
+    },
+    {
+     "id": "santander",
+     "compania": "Santander",
+     "tarifa": "Cuenta Santander",
+     "comision": 240,
+     "intereses": [],
+     "fuente": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "web": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "comprobado": "2026-12-27",
+     "nota": "Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta)."
+    },
+    {
+     "id": "sabadell",
+     "compania": "Sabadell",
+     "tarifa": "Cuenta Sabadell",
+     "comision": 240,
+     "intereses": [],
+     "fuente": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "web": "https://www.helpmycash.com/cuentas/comision-de-mantenimiento/",
+     "comprobado": "2026-12-27",
+     "nota": "Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta)."
+    }
+   ]
+  }
+ ]
+}

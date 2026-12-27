@@ -1,0 +1,87 @@
+[
+ {
+  "fecha": "2026-12-27",
+  "mejores": {
+   "l2000": {
+    "perfil": "Luz, piso pequeño",
+    "tarifa": "Iberdrola Plan Online 3 Periodos",
+    "coste": 601.75
+   },
+   "l3300": {
+    "perfil": "Luz, familia",
+    "tarifa": "Plenitude Fácil Plus 36 Meses",
+    "coste": 881.4
+   },
+   "l6000": {
+    "perfil": "Luz, casa con calefacción eléctrica",
+    "tarifa": "Iberdrola Plan Online 3 Periodos",
+    "coste": 1501.37
+   },
+   "g1": {
+    "perfil": "Gas, agua caliente y cocina",
+    "tarifa": "Mercado regulado TUR de gas",
+    "coste": 254.77
+   },
+   "g2": {
+    "perfil": "Gas, también calefacción",
+    "tarifa": "Mercado regulado TUR de gas",
+    "coste": 693.27
+   },
+   "m15": {
+    "perfil": "Móvil, 15 GB o más",
+    "tarifa": "MásMóvil 15 GB",
+    "coste": 58.8
+   },
+   "m50": {
+    "perfil": "Móvil, 50 GB o más",
+    "tarifa": "Digi 50 GB",
+    "coste": 84
+   },
+   "mil": {
+    "perfil": "Móvil, gigas ilimitados",
+    "tarifa": "Digi IlimiTODO",
+    "coste": 120
+   },
+   "f600": {
+    "perfil": "Internet, fibra de 500 o 600 Mb",
+    "tarifa": "Finetwork Fibra 600 Mb",
+    "coste": 239.88
+   },
+   "f300": {
+    "perfil": "Internet, fibra de 300 Mb o más",
+    "tarifa": "Finetwork Fibra 600 Mb",
+    "coste": 239.88
+   },
+   "fm1": {
+    "perfil": "Internet, fibra y un móvil",
+    "tarifa": "Finetwork 600 Mb y 100 GB",
+    "coste": 287.88
+   },
+   "fm2": {
+    "perfil": "Internet, fibra y dos móviles",
+    "tarifa": "Lowi 600 Mb y 2 móviles de 25 GB",
+    "coste": 360
+   },
+   "sm": {
+    "perfil": "Seguro de hogar, cobertura media",
+    "tarifa": "Tuio Medio",
+    "coste": 96.54
+   },
+   "sb": {
+    "perfil": "Seguro de hogar, cobertura básica",
+    "tarifa": "Tuio Pack Básico",
+    "coste": 110
+   },
+   "b3": {
+    "perfil": "Banco, con 3.000 € de saldo",
+    "tarifa": "Kutxabank Cuenta Remunerada",
+    "coste": -57.75
+   },
+   "b15": {
+    "perfil": "Banco, con 15.000 € de saldo",
+    "tarifa": "Kutxabank Cuenta Remunerada",
+    "coste": -288.75
+   }
+  }
+ }
+]
