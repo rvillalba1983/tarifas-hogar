@@ -1,0 +1,294 @@
+{
+ "grupos": [
+  {
+   "id": "streaming",
+   "nombre": "Streaming y música",
+   "sobre": [
+    "48 €",
+    "menos al año"
+   ],
+   "igual": "Una sola suscripción con varios servicios dentro. La comparamos con pagar cada uno por separado, en su plan más barato.",
+   "aviso": "No hemos encontrado un paquete de Netflix y HBO Max que se venda sin fibra ni móvil. Tampoco incluimos webs que revenden plazas en cuentas de otras personas: suelen ir contra las normas de cada plataforma.",
+   "ofertas": [
+    {
+     "id": "mdisney",
+     "compania": "Movistar Plus+",
+     "tarifa": "con Disney+",
+     "precio": 12.99,
+     "nota": "Cine, series y deportes de Movistar Plus+, y Disney+ con anuncios. Sin permanencia y con cualquier operador.",
+     "web": "https://actualtv.es/movistar-plus-disney-plus-precio-pack/",
+     "fuente": "https://www.mundoplus.tv/streaming/movistar-plus-y-disney-en-una-unica-suscripcion-este-es-su-precio-y-todo-lo-que-incluye/",
+     "comprobado": "2026-12-27",
+     "separado": 16.98,
+     "propuesta": true
+    },
+    {
+     "id": "ftnetflix",
+     "compania": "Movistar",
+     "tarifa": "Ficción Total con Netflix",
+     "precio": 26,
+     "nota": "Solo para quien ya tiene Movistar en casa. Netflix con anuncios, HBO Max, SkyShowtime y Apple TV.",
+     "web": "https://operadoreslowcost.es/television/movistar-con-hbo/",
+     "fuente": "https://www.cuantocuestahoy.es/cuanto-cuesta/precios-plataformas-streaming",
+     "comprobado": "2026-12-27",
+     "separado": 31.96
+    },
+    {
+     "id": "fttodo",
+     "compania": "Movistar",
+     "tarifa": "Ficción Total con Netflix y Disney+",
+     "precio": 34,
+     "nota": "Solo para quien ya tiene Movistar en casa. Netflix con anuncios, HBO Max, SkyShowtime, Apple TV y Disney+.",
+     "web": "https://operadoreslowcost.es/television/movistar-con-hbo/",
+     "fuente": "https://www.cuantocuestahoy.es/cuanto-cuesta/precios-plataformas-streaming",
+     "comprobado": "2026-12-27",
+     "separado": 38.95
+    },
+    {
+     "id": "ft",
+     "compania": "Movistar",
+     "tarifa": "Ficción Total",
+     "precio": 21,
+     "nota": "Solo para quien ya tiene Movistar en casa. HBO Max, SkyShowtime y Apple TV.",
+     "web": "https://operadoreslowcost.es/television/movistar-con-hbo/",
+     "fuente": "https://www.cuantocuestahoy.es/cuanto-cuesta/precios-plataformas-streaming",
+     "comprobado": "2026-12-27",
+     "separado": 22.97
+    },
+    {
+     "id": "appleind",
+     "compania": "Apple One",
+     "tarifa": "Individual",
+     "precio": 19.95,
+     "nota": "Apple Music, Apple TV, Apple Arcade y 50 GB en iCloud.",
+     "web": "https://www.xatakamovil.com/apple/hoy-apple-one-caro-espana-asi-quedan-precios",
+     "fuente": "https://www.xatakamovil.com/apple/hoy-apple-one-caro-espana-asi-quedan-precios",
+     "comprobado": "2026-12-27",
+     "separado": 29.96
+    },
+    {
+     "id": "applefam",
+     "compania": "Apple One",
+     "tarifa": "Familiar",
+     "precio": 27.95,
+     "nota": "Lo mismo con 200 GB, para ti y hasta cinco personas más.",
+     "web": "https://www.xatakamovil.com/apple/hoy-apple-one-caro-espana-asi-quedan-precios",
+     "fuente": "https://www.xatakamovil.com/apple/hoy-apple-one-caro-espana-asi-quedan-precios",
+     "comprobado": "2026-12-27",
+     "separado": 39.96
+    },
+    {
+     "id": "applepre",
+     "compania": "Apple One",
+     "tarifa": "Premium",
+     "precio": 36.95,
+     "nota": "Añade Fitness+ y sube a 2 TB, para ti y hasta cinco personas más.",
+     "web": "https://www.xatakamovil.com/apple/hoy-apple-one-caro-espana-asi-quedan-precios",
+     "fuente": "https://www.xatakamovil.com/apple/hoy-apple-one-caro-espana-asi-quedan-precios",
+     "comprobado": "2026-12-27",
+     "separado": 56.95
+    },
+    {
+     "id": "spduo",
+     "compania": "Spotify",
+     "tarifa": "Duo",
+     "precio": 16.99,
+     "nota": "Dos cuentas para quienes viven en la misma casa.",
+     "web": "https://www.cuantocuestahoy.es/cuanto-cuesta/spotify-premium",
+     "fuente": "https://www.cuantocuestahoy.es/cuanto-cuesta/spotify-premium",
+     "comprobado": "2026-12-27",
+     "separado": 23.98
+    },
+    {
+     "id": "spfam",
+     "compania": "Spotify",
+     "tarifa": "Familiar",
+     "precio": 20.99,
+     "nota": "Hasta seis cuentas en la misma casa. Comparado aquí con cuatro cuentas individuales.",
+     "web": "https://www.cuantocuestahoy.es/cuanto-cuesta/spotify-premium",
+     "fuente": "https://www.cuantocuestahoy.es/cuanto-cuesta/spotify-premium",
+     "comprobado": "2026-12-27",
+     "separado": 47.96
+    },
+    {
+     "id": "prime",
+     "compania": "Amazon",
+     "tarifa": "Prime anual",
+     "precio": 4.158333333333333,
+     "nota": "49,90 € de una vez al año. Envíos, Prime Video con anuncios, música, libros, juegos y copia de fotos.",
+     "web": "https://www.cuantocuestahoy.es/cuanto-cuesta/amazon-prime",
+     "fuente": "https://www.cuantocuestahoy.es/cuanto-cuesta/amazon-prime",
+     "comprobado": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "gimnasios",
+   "nombre": "Multigimnasio",
+   "sobre": [
+    "27 €",
+    "al mes, sin límite"
+   ],
+   "igual": "Una cuota para entrar en muchos centros. Las cadenas dan visitas sin límite en los suyos; Urban Sports Club y ClassPass mezclan marcas y cuentan las visitas.",
+   "aviso": "Wellhub solo se contrata a través de la empresa: pregunta si la tuya lo ofrece.",
+   "ofertas": [
+    {
+     "id": "bfcomfort",
+     "compania": "Basic-Fit",
+     "tarifa": "Comfort",
+     "precio": 27.0725,
+     "nota": "Más de 240 gimnasios en España, sin límite de visitas. Se cobran 24,99 € cada 4 semanas. Matrícula de 19,99 € y permanencia de un año.",
+     "web": "https://www.basic-fit.com/es-es/precio",
+     "fuente": "https://www.basic-fit.com/es-es/precio",
+     "comprobado": "2026-12-27",
+     "propuesta": true
+    },
+    {
+     "id": "bfpremium",
+     "compania": "Basic-Fit",
+     "tarifa": "Premium",
+     "precio": 32.48916666666667,
+     "nota": "Todos sus gimnasios de Europa y un acompañante por semana. Se cobran 29,99 € cada 4 semanas. Matrícula de 9,99 € y permanencia de un año.",
+     "web": "https://www.basic-fit.com/es-es/precio",
+     "fuente": "https://www.basic-fit.com/es-es/precio",
+     "comprobado": "2026-12-27"
+    },
+    {
+     "id": "synergym",
+     "compania": "Synergym",
+     "tarifa": "Multiclub Premium",
+     "precio": 36.99,
+     "nota": "Un centenar de centros en España, sin límite de visitas. Sin permanencia en los que se han comprobado.",
+     "web": "https://misclub.es/cadenas/synergym",
+     "fuente": "https://misclub.es/cadenas/synergym",
+     "comprobado": "2026-12-27"
+    },
+    {
+     "id": "urbane",
+     "compania": "Urban Sports Club",
+     "tarifa": "Essential",
+     "precio": 29,
+     "nota": "Gimnasios, piscinas, yoga y más de distintas marcas. 4 visitas al mes, a 7,25 € cada una. Precio de Madrid y Barcelona, sin permanencia.",
+     "web": "https://urbansportsclub.com/en/prices/madrid",
+     "fuente": "https://urbansportsclub.com/en/prices/madrid",
+     "comprobado": "2026-12-27"
+    },
+    {
+     "id": "urbanc",
+     "compania": "Urban Sports Club",
+     "tarifa": "Classic",
+     "precio": 65,
+     "nota": "Lo mismo con 10 visitas al mes, a 6,50 € cada una.",
+     "web": "https://urbansportsclub.com/en/prices/madrid",
+     "fuente": "https://urbansportsclub.com/en/prices/madrid",
+     "comprobado": "2026-12-27"
+    },
+    {
+     "id": "cp11",
+     "compania": "ClassPass",
+     "tarifa": "11 créditos",
+     "precio": 19,
+     "nota": "Clases sueltas en estudios y gimnasios; cada una gasta más o menos créditos. Precio de Madrid, sin permanencia. Tras la prueba gratis pasas al plan de 59 € si no eliges otro.",
+     "web": "https://flexgymguide.com/es/classpass-madrid/",
+     "fuente": "https://flexgymguide.com/es/classpass-madrid/",
+     "comprobado": "2026-12-27"
+    },
+    {
+     "id": "cp37",
+     "compania": "ClassPass",
+     "tarifa": "37 créditos",
+     "precio": 59,
+     "nota": "El plan estándar, para ir varias veces por semana. Precio de Madrid.",
+     "web": "https://flexgymguide.com/es/classpass-madrid/",
+     "fuente": "https://flexgymguide.com/es/classpass-madrid/",
+     "comprobado": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "extras",
+   "nombre": "Bancos con extras",
+   "sobre": [
+    "3 %",
+    "de luz y gas, de vuelta"
+   ],
+   "igual": "Cuentas y tarjetas que devuelven dinero o incluyen suscripciones. Mira siempre cuánto duran y qué piden a cambio.",
+   "aviso": "Los intereses, regalos y devoluciones pueden tributar.",
+   "ofertas": [
+    {
+     "id": "sab3",
+     "compania": "Sabadell",
+     "tarifa": "Cuenta Online",
+     "precio": 0,
+     "nota": "Devuelve el 3 % de los recibos de luz y gas, sin tope, y paga intereses el primer año. Solo clientes nuevos; no exige nómina.",
+     "web": "https://www.rankia.com/blog/cuentas-corrientes/3101310-mejores-cuentas-para-domiciliar-bonificar-recibos",
+     "fuente": "https://www.rankia.com/blog/cuentas-corrientes/3101310-mejores-cuentas-para-domiciliar-bonificar-recibos",
+     "comprobado": "2026-12-27",
+     "propuesta": true
+    },
+    {
+     "id": "bbva10",
+     "compania": "BBVA",
+     "tarifa": "Cuenta Online Sin Comisiones",
+     "precio": 0,
+     "nota": "Hasta 10 € al mes por tus recibos de luz, gas, internet o teléfono durante el primer año, si cumples la campaña.",
+     "web": "https://www.rankia.com/blog/cuentas-corrientes/3101310-mejores-cuentas-para-domiciliar-bonificar-recibos",
+     "fuente": "https://www.rankia.com/blog/cuentas-corrientes/3101310-mejores-cuentas-para-domiciliar-bonificar-recibos",
+     "comprobado": "2026-12-27"
+    },
+    {
+     "id": "bk680",
+     "compania": "Bankinter",
+     "tarifa": "Cuenta Nómina",
+     "precio": 0,
+     "nota": "Hasta 680 € en intereses en dos años con una nómina de 800 € o más, 3 recibos y 3 pagos con tarjeta al trimestre.",
+     "web": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-nomina-2840",
+     "fuente": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-nomina-2840",
+     "comprobado": "2026-12-27",
+     "hasta": "2027-03-31"
+    },
+    {
+     "id": "ku600",
+     "compania": "Kutxabank",
+     "tarifa": "Cuenta Remunerada con nómina",
+     "precio": 0,
+     "nota": "Hasta 600 € por domiciliar una nómina de 800 € o más. Obliga a quedarse 12 o 36 meses, según edad e ingresos.",
+     "web": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-nomina-2840",
+     "fuente": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-nomina-2840",
+     "comprobado": "2026-12-27"
+    },
+    {
+     "id": "trsave",
+     "compania": "Trade Republic",
+     "tarifa": "Tarjeta con Saveback",
+     "precio": 0,
+     "nota": "Te invierte el 1 % de lo que pagas, hasta 15 € al mes. Exige invertir al menos 50 € al mes, y puedes perder dinero.",
+     "web": "https://www.rankia.com/blog/mejores-tarjetas/6143799-mejores-tarjetas-cashback",
+     "fuente": "https://www.rankia.com/blog/mejores-tarjetas/6143799-mejores-tarjetas-cashback",
+     "comprobado": "2026-12-27"
+    },
+    {
+     "id": "sancred",
+     "compania": "Santander",
+     "tarifa": "Tarjeta de crédito",
+     "precio": 0,
+     "nota": "Devuelve el 1 % durante 12 meses, hasta 10 € al mes. Págala entera cada mes para no tener intereses.",
+     "web": "https://www.rankia.com/blog/mejores-tarjetas/6143799-mejores-tarjetas-cashback",
+     "fuente": "https://www.rankia.com/blog/mejores-tarjetas/6143799-mejores-tarjetas-cashback",
+     "comprobado": "2026-12-27",
+     "hasta": "2027-01-31"
+    },
+    {
+     "id": "metal",
+     "compania": "Revolut",
+     "tarifa": "Metal",
+     "precio": 15.99,
+     "nota": "Unas 20 suscripciones, como NordVPN Plus, Super Duolingo, El Mundo Premium, Uber One y 10 créditos de ClassPass al mes, además de seguro de viaje. Solo compensa si ya pagas varias: ClassPass con 11 créditos cuesta 19 € al mes por su cuenta. Dejarlo antes de 10 meses cuesta 31,98 €.",
+     "web": "https://www.revolut.com/es-ES/metal/",
+     "fuente": "https://mochileandosinbarreras.com/revolut-metal-opiniones",
+     "comprobado": "2026-12-27"
+    }
+   ]
+  }
+ ]
+}

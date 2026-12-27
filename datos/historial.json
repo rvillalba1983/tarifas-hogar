@@ -81,6 +81,21 @@
     "perfil": "Banco, con 15.000 € de saldo",
     "tarifa": "Kutxabank Cuenta Remunerada",
     "coste": -288.75
+   },
+   "streaming": {
+    "perfil": "Streaming y música",
+    "tarifa": "Movistar Plus+ con Disney+",
+    "coste": 155.88
+   },
+   "gimnasios": {
+    "perfil": "Multigimnasio",
+    "tarifa": "Basic-Fit Comfort",
+    "coste": 324.87
+   },
+   "extras": {
+    "perfil": "Bancos con extras",
+    "tarifa": "Sabadell Cuenta Online",
+    "coste": 0
    }
   }
  }

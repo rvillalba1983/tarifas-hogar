@@ -60,13 +60,15 @@ input[type=number] { width: 7.5rem; }
 .lista li { display: grid; grid-template-columns: 1fr auto; gap: .1rem 1.5rem; padding: .9rem 1rem; border-bottom: 1px solid #c9d3cf; }
 .lista .mejor { background: #fbf3d6; }
 .quien { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; }
-.quien h4 { font-size: 1.1rem; }
-.quien h4 span { font-weight: 400; }
+.quien h4, .multi .quien h3 { font: 700 1.1rem/1.4 "Atkinson Hyperlegible", system-ui, sans-serif; }
+.quien h4 span, .quien h3 span { font-weight: 400; }
 .marca { padding: 0 .5rem; border: 1px solid var(--gris); font-size: .9rem; }
 .elegida { background: var(--laton); border-color: var(--laton); font-weight: 700; }
 .cuanto { font: 700 1.3rem/1.4 var(--titulo); text-align: right; }
+.multi .lista { margin-top: 1.2rem; }
+.separado { grid-column: 1 / -1; font-weight: 700; }
 .nota { grid-column: 1 / -1; color: var(--gris); font-size: .98rem; max-width: 78ch; }
-.nota a { margin-left: .3rem; }
+.nota a { margin-left: .3rem; white-space: nowrap; }
 #novedades p, #novedades ul, #metodo ul { margin-top: 1rem; max-width: 70ch; }
 #novedades li, #metodo li { margin-top: .6rem; padding-left: 1.2rem; position: relative; }
 #novedades li::before, #metodo li::before { content: ""; position: absolute; left: 0; top: .55em; width: .5rem; height: .5rem; background: var(--botella); }
@@ -75,7 +77,8 @@ input[type=number] { width: 7.5rem; }
   .portal { padding-top: 2rem; }
   .buzones { grid-template-columns: repeat(2, 1fr); margin-top: 2rem; }
   .buzon { height: 11rem; }
-  .sobre { left: 11%; right: 11%; padding-inline: .6rem; }
+  .buzones li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .sobre { left: 11%; right: 11%; padding-inline: .6rem; font-size: .95rem; }
   .placa { font-size: 1.05rem; padding-inline: .5rem; }
   .cerradura { display: none; }
   .carta { padding: 1.1rem; }

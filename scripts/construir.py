@@ -151,6 +151,50 @@ def panel(cat, p, r, primero):
 </div>"""
 
 
+def comprobar_multi(multi, revisado):
+    for g in multi["grupos"]:
+        ids = [o["id"] for o in g["ofertas"]]
+        assert len(ids) == len(set(ids)) and len(ids) >= 3, f"{g['id']}: ids repetidos o pocas ofertas"
+        assert sum(o.get("propuesta", False) for o in g["ofertas"]) == 1, f"{g['id']}: tiene que haber una sola propuesta"
+        for o in g["ofertas"]:
+            quien = f"{g['id']}/{o['id']}"
+            dias = (revisado - date.fromisoformat(o["comprobado"])).days
+            assert 0 <= dias <= DIAS_MAX, f"{quien}: comprobado hace {dias} días"
+            assert o["fuente"].startswith("https://") and o["web"].startswith("https://"), quien
+            assert not o.get("hasta") or date.fromisoformat(o["hasta"]) >= revisado, f"{quien}: caducada"
+            assert 0 <= o["precio"] <= 200, quien
+            assert "separado" not in o or o["separado"] > o["precio"], f"{quien}: no ahorra frente a pagarlo por separado"
+
+
+def seccion_multi(g):
+    filas = ""
+    for o in sorted(g["ofertas"], key=lambda o: not o.get("propuesta", False)):
+        propuesta = o.get("propuesta")
+        cuanto = f"{num(o['precio'], 2)} al mes" if o["precio"] else "Sin cuota"
+        ahorro = f'<p class="separado">Por separado, {num(o["separado"], 2)}. Ahorras {num((o["separado"] - o["precio"]) * 12)} al año.</p>' if "separado" in o else ""
+        hasta = f" Hasta el {fecha(o['hasta'])}." if o.get("hasta") else ""
+        fuente = f' <a href="{escape(o["fuente"])}" rel="noopener">Fuente</a>' if o["fuente"] != o["web"] else ""
+        filas += f"""<li{' class="mejor"' if propuesta else ''}>
+<div class="quien"><h3>{escape(o["compania"])} <span>{escape(o["tarifa"])}</span></h3>{'<span class="marca elegida">Propuesta</span>' if propuesta else ''}</div>
+<p class="cuanto">{cuanto}</p>{ahorro}
+<p class="nota">{escape(o["nota"])}{hasta} <a href="{escape(o["web"])}" rel="noopener">Ver condiciones</a>{fuente}</p>
+</li>
+"""
+    return f"""<section id="{g["id"]}" class="ancho multi">
+<h2>{escape(g["nombre"])}</h2>
+<p class="igual">{escape(g["igual"])}</p>
+<ol class="lista">
+{filas}</ol>
+<p class="igual">{escape(g["aviso"])}</p>
+</section>
+"""
+
+
+def buzon(id_, nombre_, grande, texto):
+    return f"""<li><a class="buzon" href="#{id_}"><span class="sobre"><b>{escape(grande)}</b> {escape(texto)}</span><span class="ranura"></span><span class="placa">{escape(nombre_)}</span><span class="cerradura"></span></a></li>
+"""
+
+
 def novedades(historial):
     if len(historial) < 2:
         return "<p>Esta es la primera revisión. En la próxima verás aquí qué propuestas cambian y cuánto se mueven los precios.</p>"
@@ -171,7 +215,9 @@ def novedades(historial):
 
 def main():
     datos = json.loads((RAIZ / "datos/tarifas.json").read_text("utf-8"))
+    multi = json.loads((RAIZ / "datos/multi.json").read_text("utf-8"))
     res = calcular(datos)
+    comprobar_multi(multi, date.fromisoformat(datos["revisado"]))
     for cat in datos["categorias"]:
         for p in cat["perfiles"]:
             r = res[p["id"]]
@@ -181,6 +227,9 @@ def main():
     ruta = RAIZ / "datos/historial.json"
     historial = json.loads(ruta.read_text("utf-8")) if ruta.exists() else []
     mejores = {p["id"]: dict(perfil=f"{c['nombre']}, {p['nombre'][0].lower() + p['nombre'][1:]}", tarifa=f"{res[p['id']]['mejor'][1]['compania']} {res[p['id']]['mejor'][1]['tarifa']}", coste=round(res[p["id"]]["mejor"][0], 2)) for c in datos["categorias"] for p in c["perfiles"]}
+    for g in multi["grupos"]:
+        o = next(o for o in g["ofertas"] if o.get("propuesta"))
+        mejores[g["id"]] = dict(perfil=g["nombre"], tarifa=f"{o['compania']} {o['tarifa']}", coste=round(o["precio"] * 12, 2))
     historial = [h for h in historial if h["fecha"] < datos["revisado"]] + [dict(fecha=datos["revisado"], mejores=mejores)]
     ruta.write_text(json.dumps(historial, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
@@ -188,8 +237,7 @@ def main():
     for cat in datos["categorias"]:
         r = res[cat["perfiles"][0]["id"]]
         ahorro = r["habitual"][0] - r["mejor"][0]
-        buzones += f"""<li><a class="buzon" href="#{cat["id"]}"><span class="sobre"><b>{num(ahorro)}</b> menos al año</span><span class="ranura"></span><span class="placa">{escape(cat["nombre"])}</span><span class="cerradura"></span></a></li>
-"""
+        buzones += buzon(cat["id"], cat["nombre"], num(ahorro), "menos al año")
         botones = "".join(f'<label><input type="radio" name="{cat["id"]}" value="{p["id"]}"{" checked" if k == 0 else ""}><span>{escape(p["nombre"])}</span></label>' for k, p in enumerate(cat["perfiles"]))
         secciones += f"""<section id="{cat["id"]}" class="ancho">
 <h2>{escape(cat["nombre"])}</h2>
@@ -198,6 +246,9 @@ def main():
 {"".join(panel(cat, p, res[p["id"]], k == 0) for k, p in enumerate(cat["perfiles"]))}
 </section>
 """
+    for g in multi["grupos"]:
+        buzones += buzon(g["id"], g["nombre"], *g["sobre"])
+        secciones += seccion_multi(g)
     hoy = date.fromisoformat(datos["revisado"])
     html = (RAIZ / "scripts/plantilla.html").read_text("utf-8")
     for clave, valor in dict(BUZONES=buzones, SECCIONES=secciones, NOVEDADES=novedades(historial), REVISADO=fecha(datos["revisado"]), ISO=datos["revisado"], PROXIMA=fecha(proxima(hoy).isoformat())).items():
