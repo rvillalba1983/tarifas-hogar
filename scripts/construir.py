@@ -104,51 +104,81 @@ def nombre(o):
     return escape(f"{o['tarifa']} de {o['compania']}" if o["compania"] != "Mercado regulado" else o["tarifa"])
 
 
-def frase(cat, r):
-    m, h = r["mejor"], r["habitual"]
-    if m[1]["id"] == h[1]["id"]:
-        return "Ya es la más barata con un servicio parecido. No cambies."
-    return f"Cámbiate a <strong>{nombre(m[1])}</strong> y ahorras <strong>{num(h[0] - m[0])} al año</strong>."
+def icono(nombre_):
+    return f'<svg class="icono" aria-hidden="true"><use href="#i-{nombre_}"/></svg>'
 
 
-def panel(cat, p, r, primero):
+def enlace(o, texto, clase=""):
+    return f'<a{f" class={chr(34)}{clase}{chr(34)}" if clase else ""} href="{escape(o["web"])}" rel="noopener">{texto}<span class="oculto"> de {nombre(o)}</span></a>'
+
+
+def tarjeta(o, cuanto, nivel, elegida=False, extra="", marcas=""):
+    """Una tarifa de la lista."""
+    marca = '<span class="marca elegida">Propuesta</span>' if elegida else ""
+    hasta = f" Precio anunciado hasta el {fecha(o['hasta'])}." if o.get("hasta") else ""
+    fuente = f' <a href="{escape(o["fuente"])}" rel="noopener">Fuente del precio<span class="oculto"> de {nombre(o)}</span></a>' if o["fuente"] != o["web"] else ""
+    return f"""<li>
+<h{nivel}>{escape(o["compania"])} <span>{escape(o["tarifa"])}</span></h{nivel}>
+<p class="cuanto">{cuanto}</p>
+{f'<p class="marcas">{marca}{marcas}</p>' if marca or marcas else ""}{extra}<p class="nota">{escape(o["nota"])}{hasta}</p>
+<p class="enlaces">{enlace(o, "Ver tarifa")}{fuente}</p>
+</li>
+"""
+
+
+def lista(filas):
+    """Las cinco primeras a la vista y el resto plegado."""
+    if len(filas) <= 6:
+        return f'<ol class="lista">\n{"".join(filas)}</ol>'
+    return f"""<ol class="lista">
+{"".join(filas[:5])}</ol>
+<details><summary>Ver {len(filas) - 5} más</summary>
+<ol class="lista" start="6">
+{"".join(filas[5:])}</ol></details>"""
+
+
+def barras(ahora, propuesta, cat):
+    tope = max(ahora, propuesta, 1)
+    return "".join(
+        f'<div class="barra {clase}"><p>{texto} <strong>{precio(cat, c)}</strong></p><div aria-hidden="true"><i style="width:{max(c, 0) / tope * 100:.0f}%"></i></div></div>'
+        for clase, texto, c in (("ahora", "Lo que tienes", ahora), ("mejor", "La propuesta", propuesta)))
+
+
+def panel(cat, p, r):
     c = cat["id"]
+    m, h = r["mejor"], r["habitual"]
     opciones = "".join(
         f'<option value="{coste_:.2f}" data-id="{o["id"]}"{" selected" if o["id"] == p["habitual"] else ""}>{escape(o["compania"])}: {escape(o["tarifa"])}</option>'
         for coste_, o in sorted(r["filas"], key=lambda f: f[1]["compania"].lower()))
     unidad = "año" if c in ("seguro", "banco") else "mes"
-    filas = ""
-    for k, (coste_, o) in enumerate(r["filas"]):
-        marcas = ""
-        if o["id"] == r["mejor"][1]["id"]:
-            marcas += '<span class="marca elegida">Propuesta</span>'
-        if o.get("zona"):
-            marcas += '<span class="marca">Según zona</span>'
-        if o.get("variable"):
-            marcas += '<span class="marca">Precio variable</span>'
-        hasta = f" Precio anunciado hasta el {fecha(o['hasta'])}." if o.get("hasta") else ""
-        filas += f"""<li{' class="mejor"' if o["id"] == r["mejor"][1]["id"] else ''}>
-<div class="quien"><h4>{escape(o["compania"])} <span>{escape(o["tarifa"])}</span></h4>{marcas}</div>
-<p class="cuanto">{precio(c, coste_)}</p>
-<p class="nota">{escape(o["nota"])}{hasta} <a href="{escape(o["web"])}" rel="noopener">Ver tarifa</a>{f' <a href="{escape(o["fuente"])}" rel="noopener">Fuente</a>' if o["fuente"] != o["web"] else ''}</p>
-</li>
-"""
+    filas = []
+    for coste_, o in r["filas"]:
+        marcas = ('<span class="marca">Según zona</span>' if o.get("zona") else "") + ('<span class="marca">Precio variable</span>' if o.get("variable") else "")
+        filas.append(tarjeta(o, precio(c, coste_), 3, o["id"] == m[1]["id"], marcas=marcas))
     zona = ""
     if r["zona"]:
         zo = r["zona"]
         zona = f'<p class="zona">Si tienes cobertura, {nombre(zo[1])} sale aún mejor: {precio(c, zo[0])}.</p>'
-    return f"""<div class="panel" id="p-{p["id"]}" data-cat="{c}" data-mejor="{r["mejor"][0]:.2f}" data-mejor-id="{r["mejor"][1]["id"]}" data-nombre="{nombre(r["mejor"][1])}"{'' if primero else ' hidden'}>
-<p class="hogar">{escape(p["detalle"][0].upper() + p["detalle"][1:])}.</p>
-<div class="carta">
-<div class="ahora"><label for="t-{p["id"]}">Si ahora tienes</label>
-<select id="t-{p["id"]}">{opciones}<option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-{p["id"]}">Euros al {unidad}</label><input id="i-{p["id"]}" type="number" min="0" step="0.01" inputmode="decimal" data-veces="{1 if unidad == "año" else 12}"></span></div>
-<p class="propuesta" aria-live="polite">{frase(c, r)}</p>{zona}
+    if m[1]["id"] == h[1]["id"]:
+        titular, detalle = "No cambies", "Ya tienes la más barata con un servicio parecido."
+    else:
+        titular, detalle = f"Ahorras {num(h[0] - m[0])} al año", f"Cámbiate a {nombre(m[1])}."
+    return f"""<div class="panel" id="p-{p["id"]}" data-cat="{c}" data-mejor="{m[0]:.2f}" data-mejor-id="{m[1]["id"]}" data-nombre="{nombre(m[1])}">
+<h2 class="hogar">{escape(p["nombre"])}: <span>{escape(p["detalle"])}</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-{p["id"]}">¿Qué tienes ahora?</label>
+<select id="t-{p["id"]}">{opciones}<option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-{p["id"]}">Euros al {unidad}</label><input id="i-{p["id"]}" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="{1 if unidad == "año" else 12}"></p>
 </div>
-<h3>Todas las comparadas</h3>
-<ol class="lista">
-{filas}</ol>
-</div>"""
+<div class="resultado">
+<div role="status"><p class="titular">{titular}</p><p class="detalle">{detalle}</p></div>
+<div class="barras">{barras(h[0], m[0], c)}</div>
+{zona}{enlace(m[1], f"Ver la propuesta{icono('fuera')}", "boton")}
+</div>
+<h2 class="sub">De más barata a más cara</h2>
+{lista(filas)}
+</div>
+"""
 
 
 def comprobar_multi(multi, revisado):
@@ -167,31 +197,28 @@ def comprobar_multi(multi, revisado):
 
 
 def seccion_multi(g):
-    filas = ""
-    for o in sorted(g["ofertas"], key=lambda o: not o.get("propuesta", False)):
-        propuesta = o.get("propuesta")
+    ofertas = sorted(g["ofertas"], key=lambda o: not o.get("propuesta", False))
+    filas = []
+    for o in ofertas:
         cuanto = f"{num(o['precio'], 2)} al mes" if o["precio"] else "Sin cuota"
-        ahorro = f'<p class="separado">Por separado, {num(o["separado"], 2)}. Ahorras {num((o["separado"] - o["precio"]) * 12)} al año.</p>' if "separado" in o else ""
-        hasta = f" Hasta el {fecha(o['hasta'])}." if o.get("hasta") else ""
-        fuente = f' <a href="{escape(o["fuente"])}" rel="noopener">Fuente</a>' if o["fuente"] != o["web"] else ""
-        filas += f"""<li{' class="mejor"' if propuesta else ''}>
-<div class="quien"><h3>{escape(o["compania"])} <span>{escape(o["tarifa"])}</span></h3>{'<span class="marca elegida">Propuesta</span>' if propuesta else ''}</div>
-<p class="cuanto">{cuanto}</p>{ahorro}
-<p class="nota">{escape(o["nota"])}{hasta} <a href="{escape(o["web"])}" rel="noopener">Ver condiciones</a>{fuente}</p>
-</li>
-"""
-    return f"""<section id="{g["id"]}" class="ancho multi">
-<h2>{escape(g["nombre"])}</h2>
-<p class="igual">{escape(g["igual"])}</p>
-<ol class="lista">
-{filas}</ol>
-<p class="igual">{escape(g["aviso"])}</p>
+        extra = f'<p class="separado">Ahorras {num((o["separado"] - o["precio"]) * 12)} al año. Por separado cuesta {num(o["separado"], 2)} al mes.</p>\n' if "separado" in o else ""
+        filas.append(tarjeta(o, cuanto, 2, o.get("propuesta", False), extra))
+    return vista(g, f"""{lista(filas)}
+<p class="aviso">{escape(g["aviso"])}</p>""")
+
+
+def vista(c, contenido):
+    return f"""<section class="vista" id="{c["id"]}" data-color="{c["id"]}" aria-labelledby="h-{c["id"]}">
+<div class="cabecera-vista"><a class="volver" href="#inicio">{icono("volver")}Inicio</a>
+<h1 class="titulo" id="h-{c["id"]}" tabindex="-1">{icono(c["id"])}{escape(c["nombre"])}</h1>
+<p>{escape(c["igual"])}</p></div>
+{contenido}
 </section>
 """
 
 
-def buzon(id_, nombre_, grande, texto):
-    return f"""<li><a class="buzon" href="#{id_}"><span class="sobre"><b>{escape(grande)}</b> {escape(texto)}</span><span class="ranura"></span><span class="placa">{escape(nombre_)}</span><span class="cerradura"></span></a></li>
+def acceso(id_, nombre_, grande, texto):
+    return f"""<li><a data-color="{id_}" href="#{id_}">{icono(id_)}<span class="nombre">{escape(nombre_)}</span><span class="dato"><b>{escape(grande)}</b> {escape(texto)}</span></a></li>
 """
 
 
@@ -233,25 +260,22 @@ def main():
     historial = [h for h in historial if h["fecha"] < datos["revisado"]] + [dict(fecha=datos["revisado"], mejores=mejores)]
     ruta.write_text(json.dumps(historial, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
-    buzones = secciones = ""
+    accesos = secciones = menu = ""
     for cat in datos["categorias"]:
         r = res[cat["perfiles"][0]["id"]]
-        ahorro = r["habitual"][0] - r["mejor"][0]
-        buzones += buzon(cat["id"], cat["nombre"], num(ahorro), "menos al año")
+        accesos += acceso(cat["id"], cat["nombre"], num(r["habitual"][0] - r["mejor"][0]), "menos al año")
         botones = "".join(f'<label><input type="radio" name="{cat["id"]}" value="{p["id"]}"{" checked" if k == 0 else ""}><span>{escape(p["nombre"])}</span></label>' for k, p in enumerate(cat["perfiles"]))
-        secciones += f"""<section id="{cat["id"]}" class="ancho">
-<h2>{escape(cat["nombre"])}</h2>
-<p class="igual">{escape(cat["igual"])}</p>
-<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend>{botones}</fieldset>
-{"".join(panel(cat, p, res[p["id"]], k == 0) for k, p in enumerate(cat["perfiles"]))}
-</section>
-"""
+        paneles = "".join(panel(cat, p, res[p["id"]]) for p in cat["perfiles"])
+        secciones += vista(cat, f"""<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><div>{botones}</div></fieldset>
+{paneles}""")
     for g in multi["grupos"]:
-        buzones += buzon(g["id"], g["nombre"], *g["sobre"])
+        accesos += acceso(g["id"], g["nombre"], *g["sobre"])
         secciones += seccion_multi(g)
+    for c in datos["categorias"] + multi["grupos"]:
+        menu += f'<li class="cat"><a data-color="{c["id"]}" href="#{c["id"]}">{icono(c["id"])}{escape(c["nombre"])}</a></li>\n'
     hoy = date.fromisoformat(datos["revisado"])
     html = (RAIZ / "scripts/plantilla.html").read_text("utf-8")
-    for clave, valor in dict(BUZONES=buzones, SECCIONES=secciones, NOVEDADES=novedades(historial), REVISADO=fecha(datos["revisado"]), ISO=datos["revisado"], PROXIMA=fecha(proxima(hoy).isoformat())).items():
+    for clave, valor in dict(ICONOS=(RAIZ / "scripts/iconos.svg").read_text("utf-8"), MENU=menu, ACCESOS=accesos, SECCIONES=secciones, NOVEDADES=novedades(historial), REVISADO=fecha(datos["revisado"]), ISO=datos["revisado"], PROXIMA=fecha(proxima(hoy).isoformat())).items():
         html = html.replace("{{" + clave + "}}", valor)
     assert "{{" not in html
     (RAIZ / "index.html").write_text(html, "utf-8")

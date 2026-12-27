@@ -2,1089 +2,1425 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tarifas del hogar: paga menos por lo mismo</title>
 <meta name="description" content="Luz, gas, móvil, internet, seguro, banco, streaming y gimnasios: qué tarifa sale más barata con un servicio parecido. Revisado el 27 de diciembre de 2026.">
 <meta property="og:title" content="Tarifas del hogar">
 <meta property="og:description" content="Qué tarifa sale más barata con un servicio parecido. Se revisa cada 15 días.">
 <meta property="og:url" content="https://rvillalba1983.github.io/tarifas-hogar/">
-<link rel="icon" href="icono.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<meta property="og:image" content="https://rvillalba1983.github.io/tarifas-hogar/iconos/icono-512.png">
+<meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1424" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="iconos/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="iconos/icono-180.png">
+<link rel="preload" href="fuentes/onest.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<header class="portal">
-<div class="ancho">
-<h1>Paga menos por lo mismo</h1>
-<p class="entrada">Buscamos la tarifa más barata con un servicio parecido al que ya tienes. Contamos el precio de dos años, con impuestos y con la subida que llega al acabar la oferta.</p>
-<ul class="buzones">
-<li><a class="buzon" href="#luz"><span class="sobre"><b>314 €</b> menos al año</span><span class="ranura"></span><span class="placa">Luz</span><span class="cerradura"></span></a></li>
-<li><a class="buzon" href="#gas"><span class="sobre"><b>230 €</b> menos al año</span><span class="ranura"></span><span class="placa">Gas</span><span class="cerradura"></span></a></li>
-<li><a class="buzon" href="#movil"><span class="sobre"><b>109 €</b> menos al año</span><span class="ranura"></span><span class="placa">Móvil</span><span class="cerradura"></span></a></li>
-<li><a class="buzon" href="#internet"><span class="sobre"><b>120 €</b> menos al año</span><span class="ranura"></span><span class="placa">Internet</span><span class="cerradura"></span></a></li>
-<li><a class="buzon" href="#seguro"><span class="sobre"><b>161 €</b> menos al año</span><span class="ranura"></span><span class="placa">Seguro de hogar</span><span class="cerradura"></span></a></li>
-<li><a class="buzon" href="#banco"><span class="sobre"><b>298 €</b> menos al año</span><span class="ranura"></span><span class="placa">Banco</span><span class="cerradura"></span></a></li>
-<li><a class="buzon" href="#streaming"><span class="sobre"><b>48 €</b> menos al año</span><span class="ranura"></span><span class="placa">Streaming y música</span><span class="cerradura"></span></a></li>
-<li><a class="buzon" href="#gimnasios"><span class="sobre"><b>27 €</b> al mes, sin límite</span><span class="ranura"></span><span class="placa">Multigimnasio</span><span class="cerradura"></span></a></li>
-<li><a class="buzon" href="#extras"><span class="sobre"><b>3 %</b> de luz y gas, de vuelta</span><span class="ranura"></span><span class="placa">Bancos con extras</span><span class="cerradura"></span></a></li>
-</ul>
-<p class="pie-buzones">Los ahorros son ejemplos: el primer hogar de cada apartado frente a una tarifa concreta de las caras. Abre un buzón para ver los detalles.</p>
-<p class="revision" data-fecha="2026-12-27">Revisado el <time datetime="2026-12-27">27 de diciembre de 2026</time>. La próxima revisión es el 2 de enero de 2027.</p>
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" hidden>
+<!-- Iconos de Lucide (licencia ISC) -->
+<symbol id="i-luz" viewBox="0 0 24 24"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></symbol>
+<symbol id="i-gas" viewBox="0 0 24 24"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></symbol>
+<symbol id="i-movil" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /> <path d="M12 18h.01" /></symbol>
+<symbol id="i-internet" viewBox="0 0 24 24"><path d="M12 20h.01" /> <path d="M2 8.82a15 15 0 0 1 20 0" /> <path d="M5 12.859a10 10 0 0 1 14 0" /> <path d="M8.5 16.429a5 5 0 0 1 7 0" /></symbol>
+<symbol id="i-seguro" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol>
+<symbol id="i-banco" viewBox="0 0 24 24"><path d="M10 18v-7" /> <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /> <path d="M14 18v-7" /> <path d="M18 18v-7" /> <path d="M3 22h18" /> <path d="M6 18v-7" /></symbol>
+<symbol id="i-streaming" viewBox="0 0 24 24"><path d="m12.296 3.464 3.02 3.956" /> <path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" /> <path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /> <path d="m6.18 5.276 3.1 3.899" /></symbol>
+<symbol id="i-gimnasios" viewBox="0 0 24 24"><path d="M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z" /> <path d="m2.5 21.5 1.4-1.4" /> <path d="m20.1 3.9 1.4-1.4" /> <path d="M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z" /> <path d="m9.6 14.4 4.8-4.8" /></symbol>
+<symbol id="i-extras" viewBox="0 0 24 24"><path d="M12 7v14" /> <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" /> <path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" /> <rect x="3" y="7" width="18" height="4" rx="1" /></symbol>
+<symbol id="i-inicio" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /> <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></symbol>
+<symbol id="i-novedades" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0" /> <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></symbol>
+<symbol id="i-metodo" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2" /> <line x1="8" x2="16" y1="6" y2="6" /> <line x1="16" x2="16" y1="14" y2="18" /> <path d="M16 10h.01" /> <path d="M12 10h.01" /> <path d="M8 10h.01" /> <path d="M12 14h.01" /> <path d="M8 14h.01" /> <path d="M12 18h.01" /> <path d="M8 18h.01" /></symbol>
+<symbol id="i-flecha" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol>
+<symbol id="i-volver" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></symbol>
+<symbol id="i-fuera" viewBox="0 0 24 24"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></symbol>
+</svg>
+
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra-app">
+<a class="logo" href="#inicio"><img src="iconos/icono.svg" alt="" width="36" height="36">Tarifas del hogar</a>
+<button type="button" id="instalar" hidden>Instalar</button>
 </header>
-<main>
-<section id="luz" class="ancho">
-<h2>Luz</h2>
-<p class="igual">La luz que llega a casa es la misma con cualquier compañía. Solo cambian el precio y quién te atiende.</p>
-<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><label><input type="radio" name="luz" value="l2000" checked><span>Piso pequeño</span></label><label><input type="radio" name="luz" value="l3300"><span>Familia</span></label><label><input type="radio" name="luz" value="l6000"><span>Casa con calefacción eléctrica</span></label></fieldset>
+<nav class="menu" aria-label="Principal">
+<ul>
+<li><a href="#inicio"><svg class="icono" aria-hidden="true"><use href="#i-inicio"/></svg>Inicio</a></li>
+<li class="cat"><a data-color="luz" href="#luz"><svg class="icono" aria-hidden="true"><use href="#i-luz"/></svg>Luz</a></li>
+<li class="cat"><a data-color="gas" href="#gas"><svg class="icono" aria-hidden="true"><use href="#i-gas"/></svg>Gas</a></li>
+<li class="cat"><a data-color="movil" href="#movil"><svg class="icono" aria-hidden="true"><use href="#i-movil"/></svg>Móvil</a></li>
+<li class="cat"><a data-color="internet" href="#internet"><svg class="icono" aria-hidden="true"><use href="#i-internet"/></svg>Internet</a></li>
+<li class="cat"><a data-color="seguro" href="#seguro"><svg class="icono" aria-hidden="true"><use href="#i-seguro"/></svg>Seguro de hogar</a></li>
+<li class="cat"><a data-color="banco" href="#banco"><svg class="icono" aria-hidden="true"><use href="#i-banco"/></svg>Banco</a></li>
+<li class="cat"><a data-color="streaming" href="#streaming"><svg class="icono" aria-hidden="true"><use href="#i-streaming"/></svg>Streaming y música</a></li>
+<li class="cat"><a data-color="gimnasios" href="#gimnasios"><svg class="icono" aria-hidden="true"><use href="#i-gimnasios"/></svg>Multigimnasio</a></li>
+<li class="cat"><a data-color="extras" href="#extras"><svg class="icono" aria-hidden="true"><use href="#i-extras"/></svg>Bancos con extras</a></li>
+<li><a href="#novedades"><svg class="icono" aria-hidden="true"><use href="#i-novedades"/></svg>Novedades</a></li>
+<li><a href="#metodo"><svg class="icono" aria-hidden="true"><use href="#i-metodo"/></svg>Las cuentas</a></li>
+</ul>
+</nav>
+<main id="contenido" tabindex="-1">
+<p class="sin-conexion" role="status" hidden></p>
+<section class="vista" id="inicio" aria-labelledby="h-inicio">
+<h1 id="h-inicio" tabindex="-1">Paga menos por lo mismo</h1>
+<p class="entrada">Elige qué quieres abaratar. Te proponemos la tarifa más barata con un servicio parecido, contando dos años, los impuestos y la subida que llega al acabar la oferta.</p>
+<ul class="accesos">
+<li><a data-color="luz" href="#luz"><svg class="icono" aria-hidden="true"><use href="#i-luz"/></svg><span class="nombre">Luz</span><span class="dato"><b>314 €</b> menos al año</span></a></li>
+<li><a data-color="gas" href="#gas"><svg class="icono" aria-hidden="true"><use href="#i-gas"/></svg><span class="nombre">Gas</span><span class="dato"><b>230 €</b> menos al año</span></a></li>
+<li><a data-color="movil" href="#movil"><svg class="icono" aria-hidden="true"><use href="#i-movil"/></svg><span class="nombre">Móvil</span><span class="dato"><b>109 €</b> menos al año</span></a></li>
+<li><a data-color="internet" href="#internet"><svg class="icono" aria-hidden="true"><use href="#i-internet"/></svg><span class="nombre">Internet</span><span class="dato"><b>120 €</b> menos al año</span></a></li>
+<li><a data-color="seguro" href="#seguro"><svg class="icono" aria-hidden="true"><use href="#i-seguro"/></svg><span class="nombre">Seguro de hogar</span><span class="dato"><b>161 €</b> menos al año</span></a></li>
+<li><a data-color="banco" href="#banco"><svg class="icono" aria-hidden="true"><use href="#i-banco"/></svg><span class="nombre">Banco</span><span class="dato"><b>298 €</b> menos al año</span></a></li>
+<li><a data-color="streaming" href="#streaming"><svg class="icono" aria-hidden="true"><use href="#i-streaming"/></svg><span class="nombre">Streaming y música</span><span class="dato"><b>48 €</b> menos al año</span></a></li>
+<li><a data-color="gimnasios" href="#gimnasios"><svg class="icono" aria-hidden="true"><use href="#i-gimnasios"/></svg><span class="nombre">Multigimnasio</span><span class="dato"><b>27 €</b> al mes, sin límite</span></a></li>
+<li><a data-color="extras" href="#extras"><svg class="icono" aria-hidden="true"><use href="#i-extras"/></svg><span class="nombre">Bancos con extras</span><span class="dato"><b>3 %</b> de luz y gas, de vuelta</span></a></li>
+</ul>
+<p class="nota-inicio">Los ahorros son ejemplos: el primer hogar de cada apartado frente a una tarifa concreta de las caras. Entra y pon la tuya.</p>
+<p class="revision" data-fecha="2026-12-27">Revisado el <time datetime="2026-12-27">27 de diciembre de 2026</time>. La próxima revisión es el 2 de enero de 2027.</p>
+</section>
+<section class="vista" id="luz" data-color="luz" aria-labelledby="h-luz">
+<div class="cabecera-vista"><a class="volver" href="#inicio"><svg class="icono" aria-hidden="true"><use href="#i-volver"/></svg>Inicio</a>
+<h1 class="titulo" id="h-luz" tabindex="-1"><svg class="icono" aria-hidden="true"><use href="#i-luz"/></svg>Luz</h1>
+<p>La luz que llega a casa es la misma con cualquier compañía. Solo cambian el precio y quién te atiende.</p></div>
+<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><div><label><input type="radio" name="luz" value="l2000" checked><span>Piso pequeño</span></label><label><input type="radio" name="luz" value="l3300"><span>Familia</span></label><label><input type="radio" name="luz" value="l6000"><span>Casa con calefacción eléctrica</span></label></div></fieldset>
 <div class="panel" id="p-l2000" data-cat="luz" data-mejor="601.75" data-mejor-id="iber3" data-nombre="Plan Online 3 Periodos de Iberdrola">
-<p class="hogar">2.000 kWh al año y 3,45 kW.</p>
-<div class="carta">
-<div class="ahora"><label for="t-l2000">Si ahora tienes</label>
-<select id="t-l2000"><option value="672.28" data-id="conecta">Endesa: Conecta Luz</option><option value="698.20" data-id="conecta3">Endesa: Conecta 3 Periodos</option><option value="719.35" data-id="gana">Gana Energía: Fija 24 Horas</option><option value="601.75" data-id="iber3">Iberdrola: Plan Online 3 Periodos</option><option value="802.40" data-id="iberonline">Iberdrola: Plan Online</option><option value="915.96" data-id="iberestable" selected>Iberdrola: Plan Estable</option><option value="566.85" data-id="pvpc">Mercado regulado: PVPC</option><option value="695.34" data-id="naturgy">Naturgy: Por Uso Luz</option><option value="714.27" data-id="niba">niba: Zen</option><option value="806.96" data-id="octopus">Octopus Energy: Octopus 3</option><option value="612.49" data-id="plenitude36">Plenitude: Fácil Plus 36 Meses</option><option value="723.98" data-id="repsol">Repsol: Sin Horarios</option><option value="603.33" data-id="visalia3">Visalia: Luz 3 Periodos</option><option value="638.71" data-id="visalia24">Visalia: Luz Fijo 24h</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-l2000">Euros al mes</label><input id="i-l2000" type="number" min="0" step="0.01" inputmode="decimal" data-veces="12"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>Plan Online 3 Periodos de Iberdrola</strong> y ahorras <strong>314 € al año</strong>.</p>
+<h2 class="hogar">Piso pequeño: <span>2.000 kWh al año y 3,45 kW</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-l2000">¿Qué tienes ahora?</label>
+<select id="t-l2000"><option value="672.28" data-id="conecta">Endesa: Conecta Luz</option><option value="698.20" data-id="conecta3">Endesa: Conecta 3 Periodos</option><option value="719.35" data-id="gana">Gana Energía: Fija 24 Horas</option><option value="601.75" data-id="iber3">Iberdrola: Plan Online 3 Periodos</option><option value="802.40" data-id="iberonline">Iberdrola: Plan Online</option><option value="915.96" data-id="iberestable" selected>Iberdrola: Plan Estable</option><option value="566.85" data-id="pvpc">Mercado regulado: PVPC</option><option value="695.34" data-id="naturgy">Naturgy: Por Uso Luz</option><option value="714.27" data-id="niba">niba: Zen</option><option value="806.96" data-id="octopus">Octopus Energy: Octopus 3</option><option value="612.49" data-id="plenitude36">Plenitude: Fácil Plus 36 Meses</option><option value="723.98" data-id="repsol">Repsol: Sin Horarios</option><option value="603.33" data-id="visalia3">Visalia: Luz 3 Periodos</option><option value="638.71" data-id="visalia24">Visalia: Luz Fijo 24h</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-l2000">Euros al mes</label><input id="i-l2000" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="12"></p>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 314 € al año</p><p class="detalle">Cámbiate a Plan Online 3 Periodos de Iberdrola.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>76,33 € al mes</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>50,15 € al mes</strong></p><div aria-hidden="true"><i style="width:66%"></i></div></div></div>
+<a class="boton" href="https://www.iberdrola.es/electricity/online-plan-three-periods" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de Plan Online 3 Periodos de Iberdrola</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
 <li>
-<div class="quien"><h4>Mercado regulado <span>PVPC</span></h4><span class="marca">Precio variable</span></div>
+<h3>Mercado regulado <span>PVPC</span></h3>
 <p class="cuanto">47,24 € al mes</p>
-<p class="nota">Cambia cada hora: usamos la media de 2026 y en diciembre está bastante más caro. Es la única tarifa con bono social: si lo tienes, no te cambies. <a href="https://tarifaluzhora.es/noticias/tarifa-fija-pvpc-2027-cual-elegir" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca">Precio variable</span></p><p class="nota">Cambia cada hora: usamos la media de 2026 y en diciembre está bastante más caro. Es la única tarifa con bono social: si lo tienes, no te cambies.</p>
+<p class="enlaces"><a href="https://tarifaluzhora.es/noticias/tarifa-fija-pvpc-2027-cual-elegir" rel="noopener">Ver tarifa<span class="oculto"> de PVPC</span></a></p>
 </li>
-<li class="mejor">
-<div class="quien"><h4>Iberdrola <span>Plan Online 3 Periodos</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Iberdrola <span>Plan Online 3 Periodos</span></h3>
 <p class="cuanto">50,15 € al mes</p>
-<p class="nota">Precio por horas, fijo 12 meses. Solo por internet. Sin permanencia. Precio anunciado hasta el 31 de diciembre de 2026. <a href="https://www.iberdrola.es/electricity/online-plan-three-periods" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Precio por horas, fijo 12 meses. Solo por internet. Sin permanencia. Precio anunciado hasta el 31 de diciembre de 2026.</p>
+<p class="enlaces"><a href="https://www.iberdrola.es/electricity/online-plan-three-periods" rel="noopener">Ver tarifa<span class="oculto"> de Plan Online 3 Periodos de Iberdrola</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Visalia <span>Luz 3 Periodos</span></h4></div>
+<h3>Visalia <span>Luz 3 Periodos</span></h3>
 <p class="cuanto">50,28 € al mes</p>
-<p class="nota">Precio por horas, fijo 12 meses. Potencia muy barata: conviene si gastas poco. Sin permanencia. <a href="https://visalia.es/luz/luz-3-periodos/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Precio por horas, fijo 12 meses. Potencia muy barata: conviene si gastas poco. Sin permanencia.</p>
+<p class="enlaces"><a href="https://visalia.es/luz/luz-3-periodos/" rel="noopener">Ver tarifa<span class="oculto"> de Luz 3 Periodos de Visalia</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Plenitude <span>Fácil Plus 36 Meses</span></h4></div>
+<h3>Plenitude <span>Fácil Plus 36 Meses</span></h3>
 <p class="cuanto">51,04 € al mes</p>
-<p class="nota">Precio de la energía fijo 36 meses, sin permanencia. Solo hasta 5.000 kWh al año. Al contratar, comprueba que no te añaden un servicio de mantenimiento de pago. <a href="https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Precio de la energía fijo 36 meses, sin permanencia. Solo hasta 5.000 kWh al año. Al contratar, comprueba que no te añaden un servicio de mantenimiento de pago.</p>
+<p class="enlaces"><a href="https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/" rel="noopener">Ver tarifa<span class="oculto"> de Fácil Plus 36 Meses de Plenitude</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Visalia <span>Luz Fijo 24h</span></h4></div>
+<h3>Visalia <span>Luz Fijo 24h</span></h3>
 <p class="cuanto">53,23 € al mes</p>
-<p class="nota">Mismo precio todo el día, fijo 12 meses. Sin permanencia. <a href="https://roams.es/energia/luz/visalia/tarifa-estable-luz-fijo-24h-visalia/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día, fijo 12 meses. Sin permanencia.</p>
+<p class="enlaces"><a href="https://roams.es/energia/luz/visalia/tarifa-estable-luz-fijo-24h-visalia/" rel="noopener">Ver tarifa<span class="oculto"> de Luz Fijo 24h de Visalia</span></a></p>
 </li>
+</ol>
+<details><summary>Ver 9 más</summary>
+<ol class="lista" start="6">
 <li>
-<div class="quien"><h4>Endesa <span>Conecta Luz</span></h4></div>
+<h3>Endesa <span>Conecta Luz</span></h3>
 <p class="cuanto">56,02 € al mes</p>
-<p class="nota">10 % de descuento el primer año, ya contado. Solo clientes nuevos y por internet. Sin permanencia. <a href="https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa" rel="noopener">Ver tarifa</a></p>
+<p class="nota">10 % de descuento el primer año, ya contado. Solo clientes nuevos y por internet. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa" rel="noopener">Ver tarifa<span class="oculto"> de Conecta Luz de Endesa</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Naturgy <span>Por Uso Luz</span></h4></div>
+<h3>Naturgy <span>Por Uso Luz</span></h3>
 <p class="cuanto">57,94 € al mes</p>
-<p class="nota">Mismo precio todo el día, fijo 12 meses. Sin permanencia. <a href="https://www.naturgy.es/hogar/luz/tarifa_por_uso_luz" rel="noopener">Ver tarifa</a> <a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Fuente</a></p>
+<p class="nota">Mismo precio todo el día, fijo 12 meses. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.naturgy.es/hogar/luz/tarifa_por_uso_luz" rel="noopener">Ver tarifa<span class="oculto"> de Por Uso Luz de Naturgy</span></a> <a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Fuente del precio<span class="oculto"> de Por Uso Luz de Naturgy</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Endesa <span>Conecta 3 Periodos</span></h4></div>
+<h3>Endesa <span>Conecta 3 Periodos</span></h3>
 <p class="cuanto">58,18 € al mes</p>
-<p class="nota">Precio por horas, con 10 % de descuento el primer año, ya contado. Solo clientes nuevos. <a href="https://www.endesa.com/en/catalog/light" rel="noopener">Ver tarifa</a> <a href="https://roams.es/energia/luz/companias-luz-baratas/" rel="noopener">Fuente</a></p>
+<p class="nota">Precio por horas, con 10 % de descuento el primer año, ya contado. Solo clientes nuevos.</p>
+<p class="enlaces"><a href="https://www.endesa.com/en/catalog/light" rel="noopener">Ver tarifa<span class="oculto"> de Conecta 3 Periodos de Endesa</span></a> <a href="https://roams.es/energia/luz/companias-luz-baratas/" rel="noopener">Fuente del precio<span class="oculto"> de Conecta 3 Periodos de Endesa</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>niba <span>Zen</span></h4></div>
+<h3>niba <span>Zen</span></h3>
 <p class="cuanto">59,52 € al mes</p>
-<p class="nota">Mismo precio todo el día. Sin permanencia. <a href="https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas" rel="noopener">Ver tarifa<span class="oculto"> de Zen de niba</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Gana Energía <span>Fija 24 Horas</span></h4></div>
+<h3>Gana Energía <span>Fija 24 Horas</span></h3>
 <p class="cuanto">59,95 € al mes</p>
-<p class="nota">Mismo precio todo el día. Sin permanencia. <a href="https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas" rel="noopener">Ver tarifa<span class="oculto"> de Fija 24 Horas de Gana Energía</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Repsol <span>Sin Horarios</span></h4></div>
+<h3>Repsol <span>Sin Horarios</span></h3>
 <p class="cuanto">60,33 € al mes</p>
-<p class="nota">Mismo precio todo el día. Sin permanencia. <a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día. Sin permanencia.</p>
+<p class="enlaces"><a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Ver tarifa<span class="oculto"> de Sin Horarios de Repsol</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Iberdrola <span>Plan Online</span></h4></div>
+<h3>Iberdrola <span>Plan Online</span></h3>
 <p class="cuanto">66,87 € al mes</p>
-<p class="nota">Mismo precio todo el día. Sin permanencia. Precio anunciado hasta el 31 de diciembre de 2026. <a href="https://www.iberdrola.es/luz/planes" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día. Sin permanencia. Precio anunciado hasta el 31 de diciembre de 2026.</p>
+<p class="enlaces"><a href="https://www.iberdrola.es/luz/planes" rel="noopener">Ver tarifa<span class="oculto"> de Plan Online de Iberdrola</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Octopus Energy <span>Octopus 3</span></h4></div>
+<h3>Octopus Energy <span>Octopus 3</span></h3>
 <p class="cuanto">67,25 € al mes</p>
-<p class="nota">Precio por horas. Sin permanencia. <a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Precio por horas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Ver tarifa<span class="oculto"> de Octopus 3 de Octopus Energy</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Iberdrola <span>Plan Estable</span></h4></div>
+<h3>Iberdrola <span>Plan Estable</span></h3>
 <p class="cuanto">76,33 € al mes</p>
-<p class="nota">15 % de descuento el primer año, ya contado. <a href="https://www.iberdrola.es/luz/planes" rel="noopener">Ver tarifa</a></p>
+<p class="nota">15 % de descuento el primer año, ya contado.</p>
+<p class="enlaces"><a href="https://www.iberdrola.es/luz/planes" rel="noopener">Ver tarifa<span class="oculto"> de Plan Estable de Iberdrola</span></a></p>
 </li>
-</ol>
-</div><div class="panel" id="p-l3300" data-cat="luz" data-mejor="881.40" data-mejor-id="plenitude36" data-nombre="Fácil Plus 36 Meses de Plenitude" hidden>
-<p class="hogar">3.300 kWh al año y 4,6 kW.</p>
-<div class="carta">
-<div class="ahora"><label for="t-l3300">Si ahora tienes</label>
-<select id="t-l3300"><option value="999.16" data-id="conecta">Endesa: Conecta Luz</option><option value="1041.93" data-id="conecta3">Endesa: Conecta 3 Periodos</option><option value="1071.42" data-id="gana">Gana Energía: Fija 24 Horas</option><option value="916.65" data-id="iber3">Iberdrola: Plan Online 3 Periodos</option><option value="1194.96" data-id="iberonline">Iberdrola: Plan Online</option><option value="1382.33" data-id="iberestable" selected>Iberdrola: Plan Estable</option><option value="876.37" data-id="pvpc">Mercado regulado: PVPC</option><option value="1038.59" data-id="naturgy">Naturgy: Por Uso Luz</option><option value="1063.02" data-id="niba">niba: Zen</option><option value="1196.33" data-id="octopus">Octopus Energy: Octopus 3</option><option value="881.40" data-id="plenitude36">Plenitude: Fácil Plus 36 Meses</option><option value="1078.31" data-id="repsol">Repsol: Sin Horarios</option><option value="940.89" data-id="visalia3">Visalia: Luz 3 Periodos</option><option value="960.67" data-id="visalia24">Visalia: Luz Fijo 24h</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-l3300">Euros al mes</label><input id="i-l3300" type="number" min="0" step="0.01" inputmode="decimal" data-veces="12"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>Fácil Plus 36 Meses de Plenitude</strong> y ahorras <strong>501 € al año</strong>.</p>
+</ol></details>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="panel" id="p-l3300" data-cat="luz" data-mejor="881.40" data-mejor-id="plenitude36" data-nombre="Fácil Plus 36 Meses de Plenitude">
+<h2 class="hogar">Familia: <span>3.300 kWh al año y 4,6 kW</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-l3300">¿Qué tienes ahora?</label>
+<select id="t-l3300"><option value="999.16" data-id="conecta">Endesa: Conecta Luz</option><option value="1041.93" data-id="conecta3">Endesa: Conecta 3 Periodos</option><option value="1071.42" data-id="gana">Gana Energía: Fija 24 Horas</option><option value="916.65" data-id="iber3">Iberdrola: Plan Online 3 Periodos</option><option value="1194.96" data-id="iberonline">Iberdrola: Plan Online</option><option value="1382.33" data-id="iberestable" selected>Iberdrola: Plan Estable</option><option value="876.37" data-id="pvpc">Mercado regulado: PVPC</option><option value="1038.59" data-id="naturgy">Naturgy: Por Uso Luz</option><option value="1063.02" data-id="niba">niba: Zen</option><option value="1196.33" data-id="octopus">Octopus Energy: Octopus 3</option><option value="881.40" data-id="plenitude36">Plenitude: Fácil Plus 36 Meses</option><option value="1078.31" data-id="repsol">Repsol: Sin Horarios</option><option value="940.89" data-id="visalia3">Visalia: Luz 3 Periodos</option><option value="960.67" data-id="visalia24">Visalia: Luz Fijo 24h</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-l3300">Euros al mes</label><input id="i-l3300" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="12"></p>
+</div>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 501 € al año</p><p class="detalle">Cámbiate a Fácil Plus 36 Meses de Plenitude.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>115,19 € al mes</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>73,45 € al mes</strong></p><div aria-hidden="true"><i style="width:64%"></i></div></div></div>
+<a class="boton" href="https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de Fácil Plus 36 Meses de Plenitude</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
 <li>
-<div class="quien"><h4>Mercado regulado <span>PVPC</span></h4><span class="marca">Precio variable</span></div>
+<h3>Mercado regulado <span>PVPC</span></h3>
 <p class="cuanto">73,03 € al mes</p>
-<p class="nota">Cambia cada hora: usamos la media de 2026 y en diciembre está bastante más caro. Es la única tarifa con bono social: si lo tienes, no te cambies. <a href="https://tarifaluzhora.es/noticias/tarifa-fija-pvpc-2027-cual-elegir" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca">Precio variable</span></p><p class="nota">Cambia cada hora: usamos la media de 2026 y en diciembre está bastante más caro. Es la única tarifa con bono social: si lo tienes, no te cambies.</p>
+<p class="enlaces"><a href="https://tarifaluzhora.es/noticias/tarifa-fija-pvpc-2027-cual-elegir" rel="noopener">Ver tarifa<span class="oculto"> de PVPC</span></a></p>
 </li>
-<li class="mejor">
-<div class="quien"><h4>Plenitude <span>Fácil Plus 36 Meses</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Plenitude <span>Fácil Plus 36 Meses</span></h3>
 <p class="cuanto">73,45 € al mes</p>
-<p class="nota">Precio de la energía fijo 36 meses, sin permanencia. Solo hasta 5.000 kWh al año. Al contratar, comprueba que no te añaden un servicio de mantenimiento de pago. <a href="https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Precio de la energía fijo 36 meses, sin permanencia. Solo hasta 5.000 kWh al año. Al contratar, comprueba que no te añaden un servicio de mantenimiento de pago.</p>
+<p class="enlaces"><a href="https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/" rel="noopener">Ver tarifa<span class="oculto"> de Fácil Plus 36 Meses de Plenitude</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Iberdrola <span>Plan Online 3 Periodos</span></h4></div>
+<h3>Iberdrola <span>Plan Online 3 Periodos</span></h3>
 <p class="cuanto">76,39 € al mes</p>
-<p class="nota">Precio por horas, fijo 12 meses. Solo por internet. Sin permanencia. Precio anunciado hasta el 31 de diciembre de 2026. <a href="https://www.iberdrola.es/electricity/online-plan-three-periods" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Precio por horas, fijo 12 meses. Solo por internet. Sin permanencia. Precio anunciado hasta el 31 de diciembre de 2026.</p>
+<p class="enlaces"><a href="https://www.iberdrola.es/electricity/online-plan-three-periods" rel="noopener">Ver tarifa<span class="oculto"> de Plan Online 3 Periodos de Iberdrola</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Visalia <span>Luz 3 Periodos</span></h4></div>
+<h3>Visalia <span>Luz 3 Periodos</span></h3>
 <p class="cuanto">78,41 € al mes</p>
-<p class="nota">Precio por horas, fijo 12 meses. Potencia muy barata: conviene si gastas poco. Sin permanencia. <a href="https://visalia.es/luz/luz-3-periodos/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Precio por horas, fijo 12 meses. Potencia muy barata: conviene si gastas poco. Sin permanencia.</p>
+<p class="enlaces"><a href="https://visalia.es/luz/luz-3-periodos/" rel="noopener">Ver tarifa<span class="oculto"> de Luz 3 Periodos de Visalia</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Visalia <span>Luz Fijo 24h</span></h4></div>
+<h3>Visalia <span>Luz Fijo 24h</span></h3>
 <p class="cuanto">80,06 € al mes</p>
-<p class="nota">Mismo precio todo el día, fijo 12 meses. Sin permanencia. <a href="https://roams.es/energia/luz/visalia/tarifa-estable-luz-fijo-24h-visalia/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día, fijo 12 meses. Sin permanencia.</p>
+<p class="enlaces"><a href="https://roams.es/energia/luz/visalia/tarifa-estable-luz-fijo-24h-visalia/" rel="noopener">Ver tarifa<span class="oculto"> de Luz Fijo 24h de Visalia</span></a></p>
 </li>
+</ol>
+<details><summary>Ver 9 más</summary>
+<ol class="lista" start="6">
 <li>
-<div class="quien"><h4>Endesa <span>Conecta Luz</span></h4></div>
+<h3>Endesa <span>Conecta Luz</span></h3>
 <p class="cuanto">83,26 € al mes</p>
-<p class="nota">10 % de descuento el primer año, ya contado. Solo clientes nuevos y por internet. Sin permanencia. <a href="https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa" rel="noopener">Ver tarifa</a></p>
+<p class="nota">10 % de descuento el primer año, ya contado. Solo clientes nuevos y por internet. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa" rel="noopener">Ver tarifa<span class="oculto"> de Conecta Luz de Endesa</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Naturgy <span>Por Uso Luz</span></h4></div>
+<h3>Naturgy <span>Por Uso Luz</span></h3>
 <p class="cuanto">86,55 € al mes</p>
-<p class="nota">Mismo precio todo el día, fijo 12 meses. Sin permanencia. <a href="https://www.naturgy.es/hogar/luz/tarifa_por_uso_luz" rel="noopener">Ver tarifa</a> <a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Fuente</a></p>
+<p class="nota">Mismo precio todo el día, fijo 12 meses. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.naturgy.es/hogar/luz/tarifa_por_uso_luz" rel="noopener">Ver tarifa<span class="oculto"> de Por Uso Luz de Naturgy</span></a> <a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Fuente del precio<span class="oculto"> de Por Uso Luz de Naturgy</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Endesa <span>Conecta 3 Periodos</span></h4></div>
+<h3>Endesa <span>Conecta 3 Periodos</span></h3>
 <p class="cuanto">86,83 € al mes</p>
-<p class="nota">Precio por horas, con 10 % de descuento el primer año, ya contado. Solo clientes nuevos. <a href="https://www.endesa.com/en/catalog/light" rel="noopener">Ver tarifa</a> <a href="https://roams.es/energia/luz/companias-luz-baratas/" rel="noopener">Fuente</a></p>
+<p class="nota">Precio por horas, con 10 % de descuento el primer año, ya contado. Solo clientes nuevos.</p>
+<p class="enlaces"><a href="https://www.endesa.com/en/catalog/light" rel="noopener">Ver tarifa<span class="oculto"> de Conecta 3 Periodos de Endesa</span></a> <a href="https://roams.es/energia/luz/companias-luz-baratas/" rel="noopener">Fuente del precio<span class="oculto"> de Conecta 3 Periodos de Endesa</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>niba <span>Zen</span></h4></div>
+<h3>niba <span>Zen</span></h3>
 <p class="cuanto">88,59 € al mes</p>
-<p class="nota">Mismo precio todo el día. Sin permanencia. <a href="https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas" rel="noopener">Ver tarifa<span class="oculto"> de Zen de niba</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Gana Energía <span>Fija 24 Horas</span></h4></div>
+<h3>Gana Energía <span>Fija 24 Horas</span></h3>
 <p class="cuanto">89,28 € al mes</p>
-<p class="nota">Mismo precio todo el día. Sin permanencia. <a href="https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas" rel="noopener">Ver tarifa<span class="oculto"> de Fija 24 Horas de Gana Energía</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Repsol <span>Sin Horarios</span></h4></div>
+<h3>Repsol <span>Sin Horarios</span></h3>
 <p class="cuanto">89,86 € al mes</p>
-<p class="nota">Mismo precio todo el día. Sin permanencia. <a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día. Sin permanencia.</p>
+<p class="enlaces"><a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Ver tarifa<span class="oculto"> de Sin Horarios de Repsol</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Iberdrola <span>Plan Online</span></h4></div>
+<h3>Iberdrola <span>Plan Online</span></h3>
 <p class="cuanto">99,58 € al mes</p>
-<p class="nota">Mismo precio todo el día. Sin permanencia. Precio anunciado hasta el 31 de diciembre de 2026. <a href="https://www.iberdrola.es/luz/planes" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día. Sin permanencia. Precio anunciado hasta el 31 de diciembre de 2026.</p>
+<p class="enlaces"><a href="https://www.iberdrola.es/luz/planes" rel="noopener">Ver tarifa<span class="oculto"> de Plan Online de Iberdrola</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Octopus Energy <span>Octopus 3</span></h4></div>
+<h3>Octopus Energy <span>Octopus 3</span></h3>
 <p class="cuanto">99,69 € al mes</p>
-<p class="nota">Precio por horas. Sin permanencia. <a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Precio por horas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Ver tarifa<span class="oculto"> de Octopus 3 de Octopus Energy</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Iberdrola <span>Plan Estable</span></h4></div>
+<h3>Iberdrola <span>Plan Estable</span></h3>
 <p class="cuanto">115,19 € al mes</p>
-<p class="nota">15 % de descuento el primer año, ya contado. <a href="https://www.iberdrola.es/luz/planes" rel="noopener">Ver tarifa</a></p>
+<p class="nota">15 % de descuento el primer año, ya contado.</p>
+<p class="enlaces"><a href="https://www.iberdrola.es/luz/planes" rel="noopener">Ver tarifa<span class="oculto"> de Plan Estable de Iberdrola</span></a></p>
 </li>
-</ol>
-</div><div class="panel" id="p-l6000" data-cat="luz" data-mejor="1501.37" data-mejor-id="iber3" data-nombre="Plan Online 3 Periodos de Iberdrola" hidden>
-<p class="hogar">6.000 kWh al año y 5,75 kW.</p>
-<div class="carta">
-<div class="ahora"><label for="t-l6000">Si ahora tienes</label>
-<select id="t-l6000"><option value="1570.36" data-id="conecta">Endesa: Conecta Luz</option><option value="1648.12" data-id="conecta3">Endesa: Conecta 3 Periodos</option><option value="1688.79" data-id="gana">Gana Energía: Fija 24 Horas</option><option value="1501.37" data-id="iber3">Iberdrola: Plan Online 3 Periodos</option><option value="1881.14" data-id="iberonline">Iberdrola: Plan Online</option><option value="2221.82" data-id="iberestable" selected>Iberdrola: Plan Estable</option><option value="1469.55" data-id="pvpc">Mercado regulado: PVPC</option><option value="1645.37" data-id="naturgy">Naturgy: Por Uso Luz</option><option value="1673.53" data-id="niba">niba: Zen</option><option value="1868.92" data-id="octopus">Octopus Energy: Octopus 3</option><option value="1680.25" data-id="plenitude36b">Plenitude: Fácil Plus 36 Meses</option><option value="1699.56" data-id="repsol">Repsol: Sin Horarios</option><option value="1540.82" data-id="visalia24">Visalia: Luz Fijo 24h</option><option value="1597.21" data-id="visalia3">Visalia: Luz 3 Periodos</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-l6000">Euros al mes</label><input id="i-l6000" type="number" min="0" step="0.01" inputmode="decimal" data-veces="12"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>Plan Online 3 Periodos de Iberdrola</strong> y ahorras <strong>720 € al año</strong>.</p>
+</ol></details>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="panel" id="p-l6000" data-cat="luz" data-mejor="1501.37" data-mejor-id="iber3" data-nombre="Plan Online 3 Periodos de Iberdrola">
+<h2 class="hogar">Casa con calefacción eléctrica: <span>6.000 kWh al año y 5,75 kW</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-l6000">¿Qué tienes ahora?</label>
+<select id="t-l6000"><option value="1570.36" data-id="conecta">Endesa: Conecta Luz</option><option value="1648.12" data-id="conecta3">Endesa: Conecta 3 Periodos</option><option value="1688.79" data-id="gana">Gana Energía: Fija 24 Horas</option><option value="1501.37" data-id="iber3">Iberdrola: Plan Online 3 Periodos</option><option value="1881.14" data-id="iberonline">Iberdrola: Plan Online</option><option value="2221.82" data-id="iberestable" selected>Iberdrola: Plan Estable</option><option value="1469.55" data-id="pvpc">Mercado regulado: PVPC</option><option value="1645.37" data-id="naturgy">Naturgy: Por Uso Luz</option><option value="1673.53" data-id="niba">niba: Zen</option><option value="1868.92" data-id="octopus">Octopus Energy: Octopus 3</option><option value="1680.25" data-id="plenitude36b">Plenitude: Fácil Plus 36 Meses</option><option value="1699.56" data-id="repsol">Repsol: Sin Horarios</option><option value="1540.82" data-id="visalia24">Visalia: Luz Fijo 24h</option><option value="1597.21" data-id="visalia3">Visalia: Luz 3 Periodos</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-l6000">Euros al mes</label><input id="i-l6000" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="12"></p>
+</div>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 720 € al año</p><p class="detalle">Cámbiate a Plan Online 3 Periodos de Iberdrola.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>185,15 € al mes</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>125,11 € al mes</strong></p><div aria-hidden="true"><i style="width:68%"></i></div></div></div>
+<a class="boton" href="https://www.iberdrola.es/electricity/online-plan-three-periods" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de Plan Online 3 Periodos de Iberdrola</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
 <li>
-<div class="quien"><h4>Mercado regulado <span>PVPC</span></h4><span class="marca">Precio variable</span></div>
+<h3>Mercado regulado <span>PVPC</span></h3>
 <p class="cuanto">122,46 € al mes</p>
-<p class="nota">Cambia cada hora: usamos la media de 2026 y en diciembre está bastante más caro. Es la única tarifa con bono social: si lo tienes, no te cambies. <a href="https://tarifaluzhora.es/noticias/tarifa-fija-pvpc-2027-cual-elegir" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca">Precio variable</span></p><p class="nota">Cambia cada hora: usamos la media de 2026 y en diciembre está bastante más caro. Es la única tarifa con bono social: si lo tienes, no te cambies.</p>
+<p class="enlaces"><a href="https://tarifaluzhora.es/noticias/tarifa-fija-pvpc-2027-cual-elegir" rel="noopener">Ver tarifa<span class="oculto"> de PVPC</span></a></p>
 </li>
-<li class="mejor">
-<div class="quien"><h4>Iberdrola <span>Plan Online 3 Periodos</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Iberdrola <span>Plan Online 3 Periodos</span></h3>
 <p class="cuanto">125,11 € al mes</p>
-<p class="nota">Precio por horas, fijo 12 meses. Solo por internet. Sin permanencia. Precio anunciado hasta el 31 de diciembre de 2026. <a href="https://www.iberdrola.es/electricity/online-plan-three-periods" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Precio por horas, fijo 12 meses. Solo por internet. Sin permanencia. Precio anunciado hasta el 31 de diciembre de 2026.</p>
+<p class="enlaces"><a href="https://www.iberdrola.es/electricity/online-plan-three-periods" rel="noopener">Ver tarifa<span class="oculto"> de Plan Online 3 Periodos de Iberdrola</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Visalia <span>Luz Fijo 24h</span></h4></div>
+<h3>Visalia <span>Luz Fijo 24h</span></h3>
 <p class="cuanto">128,40 € al mes</p>
-<p class="nota">Mismo precio todo el día, fijo 12 meses. Sin permanencia. <a href="https://roams.es/energia/luz/visalia/tarifa-estable-luz-fijo-24h-visalia/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día, fijo 12 meses. Sin permanencia.</p>
+<p class="enlaces"><a href="https://roams.es/energia/luz/visalia/tarifa-estable-luz-fijo-24h-visalia/" rel="noopener">Ver tarifa<span class="oculto"> de Luz Fijo 24h de Visalia</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Endesa <span>Conecta Luz</span></h4></div>
+<h3>Endesa <span>Conecta Luz</span></h3>
 <p class="cuanto">130,86 € al mes</p>
-<p class="nota">10 % de descuento el primer año, ya contado. Solo clientes nuevos y por internet. Sin permanencia. <a href="https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa" rel="noopener">Ver tarifa</a></p>
+<p class="nota">10 % de descuento el primer año, ya contado. Solo clientes nuevos y por internet. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa" rel="noopener">Ver tarifa<span class="oculto"> de Conecta Luz de Endesa</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Visalia <span>Luz 3 Periodos</span></h4></div>
+<h3>Visalia <span>Luz 3 Periodos</span></h3>
 <p class="cuanto">133,10 € al mes</p>
-<p class="nota">Precio por horas, fijo 12 meses. Potencia muy barata: conviene si gastas poco. Sin permanencia. <a href="https://visalia.es/luz/luz-3-periodos/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Precio por horas, fijo 12 meses. Potencia muy barata: conviene si gastas poco. Sin permanencia.</p>
+<p class="enlaces"><a href="https://visalia.es/luz/luz-3-periodos/" rel="noopener">Ver tarifa<span class="oculto"> de Luz 3 Periodos de Visalia</span></a></p>
 </li>
+</ol>
+<details><summary>Ver 9 más</summary>
+<ol class="lista" start="6">
 <li>
-<div class="quien"><h4>Naturgy <span>Por Uso Luz</span></h4></div>
+<h3>Naturgy <span>Por Uso Luz</span></h3>
 <p class="cuanto">137,11 € al mes</p>
-<p class="nota">Mismo precio todo el día, fijo 12 meses. Sin permanencia. <a href="https://www.naturgy.es/hogar/luz/tarifa_por_uso_luz" rel="noopener">Ver tarifa</a> <a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Fuente</a></p>
+<p class="nota">Mismo precio todo el día, fijo 12 meses. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.naturgy.es/hogar/luz/tarifa_por_uso_luz" rel="noopener">Ver tarifa<span class="oculto"> de Por Uso Luz de Naturgy</span></a> <a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Fuente del precio<span class="oculto"> de Por Uso Luz de Naturgy</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Endesa <span>Conecta 3 Periodos</span></h4></div>
+<h3>Endesa <span>Conecta 3 Periodos</span></h3>
 <p class="cuanto">137,34 € al mes</p>
-<p class="nota">Precio por horas, con 10 % de descuento el primer año, ya contado. Solo clientes nuevos. <a href="https://www.endesa.com/en/catalog/light" rel="noopener">Ver tarifa</a> <a href="https://roams.es/energia/luz/companias-luz-baratas/" rel="noopener">Fuente</a></p>
+<p class="nota">Precio por horas, con 10 % de descuento el primer año, ya contado. Solo clientes nuevos.</p>
+<p class="enlaces"><a href="https://www.endesa.com/en/catalog/light" rel="noopener">Ver tarifa<span class="oculto"> de Conecta 3 Periodos de Endesa</span></a> <a href="https://roams.es/energia/luz/companias-luz-baratas/" rel="noopener">Fuente del precio<span class="oculto"> de Conecta 3 Periodos de Endesa</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>niba <span>Zen</span></h4></div>
+<h3>niba <span>Zen</span></h3>
 <p class="cuanto">139,46 € al mes</p>
-<p class="nota">Mismo precio todo el día. Sin permanencia. <a href="https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas" rel="noopener">Ver tarifa<span class="oculto"> de Zen de niba</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Plenitude <span>Fácil Plus 36 Meses</span></h4></div>
+<h3>Plenitude <span>Fácil Plus 36 Meses</span></h3>
 <p class="cuanto">140,02 € al mes</p>
-<p class="nota">Precio para más de 5.000 kWh al año, fijo 36 meses y sin permanencia. <a href="https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Precio para más de 5.000 kWh al año, fijo 36 meses y sin permanencia.</p>
+<p class="enlaces"><a href="https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/" rel="noopener">Ver tarifa<span class="oculto"> de Fácil Plus 36 Meses de Plenitude</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Gana Energía <span>Fija 24 Horas</span></h4></div>
+<h3>Gana Energía <span>Fija 24 Horas</span></h3>
 <p class="cuanto">140,73 € al mes</p>
-<p class="nota">Mismo precio todo el día. Sin permanencia. <a href="https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas" rel="noopener">Ver tarifa<span class="oculto"> de Fija 24 Horas de Gana Energía</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Repsol <span>Sin Horarios</span></h4></div>
+<h3>Repsol <span>Sin Horarios</span></h3>
 <p class="cuanto">141,63 € al mes</p>
-<p class="nota">Mismo precio todo el día. Sin permanencia. <a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día. Sin permanencia.</p>
+<p class="enlaces"><a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Ver tarifa<span class="oculto"> de Sin Horarios de Repsol</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Octopus Energy <span>Octopus 3</span></h4></div>
+<h3>Octopus Energy <span>Octopus 3</span></h3>
 <p class="cuanto">155,74 € al mes</p>
-<p class="nota">Precio por horas. Sin permanencia. <a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Precio por horas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://selectra.es/energia/comparador/tarifa-luz" rel="noopener">Ver tarifa<span class="oculto"> de Octopus 3 de Octopus Energy</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Iberdrola <span>Plan Online</span></h4></div>
+<h3>Iberdrola <span>Plan Online</span></h3>
 <p class="cuanto">156,76 € al mes</p>
-<p class="nota">Mismo precio todo el día. Sin permanencia. Precio anunciado hasta el 31 de diciembre de 2026. <a href="https://www.iberdrola.es/luz/planes" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Mismo precio todo el día. Sin permanencia. Precio anunciado hasta el 31 de diciembre de 2026.</p>
+<p class="enlaces"><a href="https://www.iberdrola.es/luz/planes" rel="noopener">Ver tarifa<span class="oculto"> de Plan Online de Iberdrola</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Iberdrola <span>Plan Estable</span></h4></div>
+<h3>Iberdrola <span>Plan Estable</span></h3>
 <p class="cuanto">185,15 € al mes</p>
-<p class="nota">15 % de descuento el primer año, ya contado. <a href="https://www.iberdrola.es/luz/planes" rel="noopener">Ver tarifa</a></p>
+<p class="nota">15 % de descuento el primer año, ya contado.</p>
+<p class="enlaces"><a href="https://www.iberdrola.es/luz/planes" rel="noopener">Ver tarifa<span class="oculto"> de Plan Estable de Iberdrola</span></a></p>
 </li>
-</ol>
+</ol></details>
 </div>
+
 </section>
-<section id="gas" class="ancho">
-<h2>Gas</h2>
-<p class="igual">El gas y la revisión obligatoria son los mismos con todas. Cambiar no exige obras ni cortes.</p>
-<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><label><input type="radio" name="gas" value="g1" checked><span>Agua caliente y cocina</span></label><label><input type="radio" name="gas" value="g2"><span>También calefacción</span></label></fieldset>
+<section class="vista" id="gas" data-color="gas" aria-labelledby="h-gas">
+<div class="cabecera-vista"><a class="volver" href="#inicio"><svg class="icono" aria-hidden="true"><use href="#i-volver"/></svg>Inicio</a>
+<h1 class="titulo" id="h-gas" tabindex="-1"><svg class="icono" aria-hidden="true"><use href="#i-gas"/></svg>Gas</h1>
+<p>El gas y la revisión obligatoria son los mismos con todas. Cambiar no exige obras ni cortes.</p></div>
+<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><div><label><input type="radio" name="gas" value="g1" checked><span>Agua caliente y cocina</span></label><label><input type="radio" name="gas" value="g2"><span>También calefacción</span></label></div></fieldset>
 <div class="panel" id="p-g1" data-cat="gas" data-mejor="254.77" data-mejor-id="tur" data-nombre="TUR de gas">
-<p class="hogar">3.000 kWh al año.</p>
-<div class="carta">
-<div class="ahora"><label for="t-g1">Si ahora tienes</label>
-<select id="t-g1"><option value="485.23" data-id="endegas" selected>Endesa: Conecta Gas</option><option value="254.77" data-id="tur">Mercado regulado: TUR de gas</option><option value="410.07" data-id="plenigas">Plenitude: Fácil Plus Gas</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-g1">Euros al mes</label><input id="i-g1" type="number" min="0" step="0.01" inputmode="decimal" data-veces="12"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>TUR de gas</strong> y ahorras <strong>230 € al año</strong>.</p>
+<h2 class="hogar">Agua caliente y cocina: <span>3.000 kWh al año</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-g1">¿Qué tienes ahora?</label>
+<select id="t-g1"><option value="485.23" data-id="endegas" selected>Endesa: Conecta Gas</option><option value="254.77" data-id="tur">Mercado regulado: TUR de gas</option><option value="410.07" data-id="plenigas">Plenitude: Fácil Plus Gas</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-g1">Euros al mes</label><input id="i-g1" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="12"></p>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 230 € al año</p><p class="detalle">Cámbiate a TUR de gas.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>40,44 € al mes</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>21,23 € al mes</strong></p><div aria-hidden="true"><i style="width:53%"></i></div></div></div>
+<a class="boton" href="https://www.ocu.org/vivienda-y-energia/gas-luz/informe/tarifa-tur-gas" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de TUR de gas</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
-<li class="mejor">
-<div class="quien"><h4>Mercado regulado <span>TUR de gas</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Mercado regulado <span>TUR de gas</span></h3>
 <p class="cuanto">21,23 € al mes</p>
-<p class="nota">La fija el Gobierno y cambia cada tres meses; la próxima vez, el 1 de enero de 2027. Solo la venden Energía XXI (800 760 333), Curenergía (800 760 719), Comercializadora Regulada (900 100 502) y Baser (900 902 947). Precio anunciado hasta el 31 de diciembre de 2026. <a href="https://www.ocu.org/vivienda-y-energia/gas-luz/informe/tarifa-tur-gas" rel="noopener">Ver tarifa</a> <a href="https://elkitdelahorro.com/tarifa-gas-tur/" rel="noopener">Fuente</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">La fija el Gobierno y cambia cada tres meses; la próxima vez, el 1 de enero de 2027. Solo la venden Energía XXI (800 760 333), Curenergía (800 760 719), Comercializadora Regulada (900 100 502) y Baser (900 902 947). Precio anunciado hasta el 31 de diciembre de 2026.</p>
+<p class="enlaces"><a href="https://www.ocu.org/vivienda-y-energia/gas-luz/informe/tarifa-tur-gas" rel="noopener">Ver tarifa<span class="oculto"> de TUR de gas</span></a> <a href="https://elkitdelahorro.com/tarifa-gas-tur/" rel="noopener">Fuente del precio<span class="oculto"> de TUR de gas</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Plenitude <span>Fácil Plus Gas</span></h4></div>
+<h3>Plenitude <span>Fácil Plus Gas</span></h3>
 <p class="cuanto">34,17 € al mes</p>
-<p class="nota">Precio fijo 12 meses, sin permanencia. <a href="https://eniplenitude.es/hogar/tarifas-luz-y-gas/facil/" rel="noopener">Ver tarifa</a> <a href="https://www.rankia.com/blog/luz-y-gas/6763161-tarifas-plenitude-energia" rel="noopener">Fuente</a></p>
+<p class="nota">Precio fijo 12 meses, sin permanencia.</p>
+<p class="enlaces"><a href="https://eniplenitude.es/hogar/tarifas-luz-y-gas/facil/" rel="noopener">Ver tarifa<span class="oculto"> de Fácil Plus Gas de Plenitude</span></a> <a href="https://www.rankia.com/blog/luz-y-gas/6763161-tarifas-plenitude-energia" rel="noopener">Fuente del precio<span class="oculto"> de Fácil Plus Gas de Plenitude</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Endesa <span>Conecta Gas</span></h4></div>
+<h3>Endesa <span>Conecta Gas</span></h3>
 <p class="cuanto">40,44 € al mes</p>
-<p class="nota">10 % de descuento el primer año, ya contado. <a href="https://www.endesa.com/en/catalog/luz-gas/conecta-luz-and-gas-tariff" rel="noopener">Ver tarifa</a></p>
+<p class="nota">10 % de descuento el primer año, ya contado.</p>
+<p class="enlaces"><a href="https://www.endesa.com/en/catalog/luz-gas/conecta-luz-and-gas-tariff" rel="noopener">Ver tarifa<span class="oculto"> de Conecta Gas de Endesa</span></a></p>
 </li>
 </ol>
-</div><div class="panel" id="p-g2" data-cat="gas" data-mejor="693.27" data-mejor-id="tur" data-nombre="TUR de gas" hidden>
-<p class="hogar">9.000 kWh al año.</p>
-<div class="carta">
-<div class="ahora"><label for="t-g2">Si ahora tienes</label>
-<select id="t-g2"><option value="1332.95" data-id="endegas" selected>Endesa: Conecta Gas</option><option value="693.27" data-id="tur">Mercado regulado: TUR de gas</option><option value="1111.50" data-id="plenigas">Plenitude: Fácil Plus Gas</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-g2">Euros al mes</label><input id="i-g2" type="number" min="0" step="0.01" inputmode="decimal" data-veces="12"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>TUR de gas</strong> y ahorras <strong>640 € al año</strong>.</p>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="panel" id="p-g2" data-cat="gas" data-mejor="693.27" data-mejor-id="tur" data-nombre="TUR de gas">
+<h2 class="hogar">También calefacción: <span>9.000 kWh al año</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-g2">¿Qué tienes ahora?</label>
+<select id="t-g2"><option value="1332.95" data-id="endegas" selected>Endesa: Conecta Gas</option><option value="693.27" data-id="tur">Mercado regulado: TUR de gas</option><option value="1111.50" data-id="plenigas">Plenitude: Fácil Plus Gas</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-g2">Euros al mes</label><input id="i-g2" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="12"></p>
+</div>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 640 € al año</p><p class="detalle">Cámbiate a TUR de gas.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>111,08 € al mes</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>57,77 € al mes</strong></p><div aria-hidden="true"><i style="width:52%"></i></div></div></div>
+<a class="boton" href="https://www.ocu.org/vivienda-y-energia/gas-luz/informe/tarifa-tur-gas" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de TUR de gas</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
-<li class="mejor">
-<div class="quien"><h4>Mercado regulado <span>TUR de gas</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Mercado regulado <span>TUR de gas</span></h3>
 <p class="cuanto">57,77 € al mes</p>
-<p class="nota">La fija el Gobierno y cambia cada tres meses; la próxima vez, el 1 de enero de 2027. Solo la venden Energía XXI (800 760 333), Curenergía (800 760 719), Comercializadora Regulada (900 100 502) y Baser (900 902 947). Precio anunciado hasta el 31 de diciembre de 2026. <a href="https://www.ocu.org/vivienda-y-energia/gas-luz/informe/tarifa-tur-gas" rel="noopener">Ver tarifa</a> <a href="https://elkitdelahorro.com/tarifa-gas-tur/" rel="noopener">Fuente</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">La fija el Gobierno y cambia cada tres meses; la próxima vez, el 1 de enero de 2027. Solo la venden Energía XXI (800 760 333), Curenergía (800 760 719), Comercializadora Regulada (900 100 502) y Baser (900 902 947). Precio anunciado hasta el 31 de diciembre de 2026.</p>
+<p class="enlaces"><a href="https://www.ocu.org/vivienda-y-energia/gas-luz/informe/tarifa-tur-gas" rel="noopener">Ver tarifa<span class="oculto"> de TUR de gas</span></a> <a href="https://elkitdelahorro.com/tarifa-gas-tur/" rel="noopener">Fuente del precio<span class="oculto"> de TUR de gas</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Plenitude <span>Fácil Plus Gas</span></h4></div>
+<h3>Plenitude <span>Fácil Plus Gas</span></h3>
 <p class="cuanto">92,63 € al mes</p>
-<p class="nota">Precio fijo 12 meses, sin permanencia. <a href="https://eniplenitude.es/hogar/tarifas-luz-y-gas/facil/" rel="noopener">Ver tarifa</a> <a href="https://www.rankia.com/blog/luz-y-gas/6763161-tarifas-plenitude-energia" rel="noopener">Fuente</a></p>
+<p class="nota">Precio fijo 12 meses, sin permanencia.</p>
+<p class="enlaces"><a href="https://eniplenitude.es/hogar/tarifas-luz-y-gas/facil/" rel="noopener">Ver tarifa<span class="oculto"> de Fácil Plus Gas de Plenitude</span></a> <a href="https://www.rankia.com/blog/luz-y-gas/6763161-tarifas-plenitude-energia" rel="noopener">Fuente del precio<span class="oculto"> de Fácil Plus Gas de Plenitude</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Endesa <span>Conecta Gas</span></h4></div>
+<h3>Endesa <span>Conecta Gas</span></h3>
 <p class="cuanto">111,08 € al mes</p>
-<p class="nota">10 % de descuento el primer año, ya contado. <a href="https://www.endesa.com/en/catalog/luz-gas/conecta-luz-and-gas-tariff" rel="noopener">Ver tarifa</a></p>
+<p class="nota">10 % de descuento el primer año, ya contado.</p>
+<p class="enlaces"><a href="https://www.endesa.com/en/catalog/luz-gas/conecta-luz-and-gas-tariff" rel="noopener">Ver tarifa<span class="oculto"> de Conecta Gas de Endesa</span></a></p>
 </li>
 </ol>
 </div>
+
 </section>
-<section id="movil" class="ancho">
-<h2>Móvil</h2>
-<p class="igual">Comparamos tarifas con al menos esos gigas. Conservas tu número.</p>
-<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><label><input type="radio" name="movil" value="m15" checked><span>15 GB o más</span></label><label><input type="radio" name="movil" value="m50"><span>50 GB o más</span></label><label><input type="radio" name="movil" value="mil"><span>Gigas ilimitados</span></label></fieldset>
+<section class="vista" id="movil" data-color="movil" aria-labelledby="h-movil">
+<div class="cabecera-vista"><a class="volver" href="#inicio"><svg class="icono" aria-hidden="true"><use href="#i-volver"/></svg>Inicio</a>
+<h1 class="titulo" id="h-movil" tabindex="-1"><svg class="icono" aria-hidden="true"><use href="#i-movil"/></svg>Móvil</h1>
+<p>Comparamos tarifas con al menos esos gigas. Conservas tu número.</p></div>
+<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><div><label><input type="radio" name="movil" value="m15" checked><span>15 GB o más</span></label><label><input type="radio" name="movil" value="m50"><span>50 GB o más</span></label><label><input type="radio" name="movil" value="mil"><span>Gigas ilimitados</span></label></div></fieldset>
 <div class="panel" id="p-m15" data-cat="movil" data-mejor="58.80" data-mejor-id="mm15" data-nombre="15 GB de MásMóvil">
-<p class="hogar">Mensajes, mapas y algo de vídeo.</p>
-<div class="carta">
-<div class="ahora"><label for="t-m15">Si ahora tienes</label>
-<select id="t-m15"><option value="84.00" data-id="digi50">Digi: 50 GB</option><option value="60.00" data-id="fi25">Finetwork: 25 GB</option><option value="60.00" data-id="lowi25">Lowi: 25 GB</option><option value="58.80" data-id="mm15">MásMóvil: 15 GB</option><option value="94.80" data-id="mm50">MásMóvil: 50 GB</option><option value="60.00" data-id="simyo15">Simyo: 15 GB</option><option value="90.00" data-id="simyo50">Simyo: 50 GB</option><option value="168.00" data-id="yoigo35" selected>Yoigo: 35 GB</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-m15">Euros al mes</label><input id="i-m15" type="number" min="0" step="0.01" inputmode="decimal" data-veces="12"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>15 GB de MásMóvil</strong> y ahorras <strong>109 € al año</strong>.</p>
+<h2 class="hogar">15 GB o más: <span>mensajes, mapas y algo de vídeo</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-m15">¿Qué tienes ahora?</label>
+<select id="t-m15"><option value="84.00" data-id="digi50">Digi: 50 GB</option><option value="60.00" data-id="fi25">Finetwork: 25 GB</option><option value="60.00" data-id="lowi25">Lowi: 25 GB</option><option value="58.80" data-id="mm15">MásMóvil: 15 GB</option><option value="94.80" data-id="mm50">MásMóvil: 50 GB</option><option value="60.00" data-id="simyo15">Simyo: 15 GB</option><option value="90.00" data-id="simyo50">Simyo: 50 GB</option><option value="168.00" data-id="yoigo35" selected>Yoigo: 35 GB</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-m15">Euros al mes</label><input id="i-m15" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="12"></p>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 109 € al año</p><p class="detalle">Cámbiate a 15 GB de MásMóvil.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>14,00 € al mes</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>4,90 € al mes</strong></p><div aria-hidden="true"><i style="width:35%"></i></div></div></div>
+<a class="boton" href="https://roams.es/telefonia/rankings/tarifa-movil-barata/" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de 15 GB de MásMóvil</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
-<li class="mejor">
-<div class="quien"><h4>MásMóvil <span>15 GB</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>MásMóvil <span>15 GB</span></h3>
 <p class="cuanto">4,90 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://roams.es/telefonia/rankings/tarifa-movil-barata/" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://roams.es/telefonia/rankings/tarifa-movil-barata/" rel="noopener">Ver tarifa<span class="oculto"> de 15 GB de MásMóvil</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Simyo <span>15 GB</span></h4></div>
+<h3>Simyo <span>15 GB</span></h3>
 <p class="cuanto">5,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://companiastelefonicas.com/simyo/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://companiastelefonicas.com/simyo/" rel="noopener">Ver tarifa<span class="oculto"> de 15 GB de Simyo</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Lowi <span>25 GB</span></h4></div>
+<h3>Lowi <span>25 GB</span></h3>
 <p class="cuanto">5,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://roams.es/telefonia/rankings/tarifa-movil-barata/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://roams.es/telefonia/rankings/tarifa-movil-barata/" rel="noopener">Ver tarifa<span class="oculto"> de 25 GB de Lowi</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Finetwork <span>25 GB</span></h4></div>
+<h3>Finetwork <span>25 GB</span></h3>
 <p class="cuanto">5,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://roams.es/telefonia/rankings/tarifa-movil-barata/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://roams.es/telefonia/rankings/tarifa-movil-barata/" rel="noopener">Ver tarifa<span class="oculto"> de 25 GB de Finetwork</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Digi <span>50 GB</span></h4></div>
+<h3>Digi <span>50 GB</span></h3>
 <p class="cuanto">7,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://www.digimobil.es/movil/" rel="noopener">Ver tarifa</a></p>
-</li>
-<li>
-<div class="quien"><h4>Simyo <span>50 GB</span></h4></div>
-<p class="cuanto">7,50 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://companiastelefonicas.com/simyo/" rel="noopener">Ver tarifa</a></p>
-</li>
-<li>
-<div class="quien"><h4>MásMóvil <span>50 GB</span></h4></div>
-<p class="cuanto">7,90 € al mes</p>
-<p class="nota">Sin permanencia. <a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa</a></p>
-</li>
-<li>
-<div class="quien"><h4>Yoigo <span>35 GB</span></h4></div>
-<p class="cuanto">14,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.digimobil.es/movil/" rel="noopener">Ver tarifa<span class="oculto"> de 50 GB de Digi</span></a></p>
 </li>
 </ol>
-</div><div class="panel" id="p-m50" data-cat="movil" data-mejor="84.00" data-mejor-id="digi50" data-nombre="50 GB de Digi" hidden>
-<p class="hogar">Vídeo y música a diario.</p>
-<div class="carta">
-<div class="ahora"><label for="t-m50">Si ahora tienes</label>
-<select id="t-m50"><option value="84.00" data-id="digi50">Digi: 50 GB</option><option value="120.00" data-id="digi8">Digi: IlimiTODO</option><option value="168.00" data-id="fibritel">Fibritel: GB ilimitados</option><option value="120.00" data-id="lowi100">Lowi: 100 GB</option><option value="94.80" data-id="mm50">MásMóvil: 50 GB</option><option value="372.00" data-id="orangego" selected>Orange: Go Ilimitada</option><option value="90.00" data-id="simyo50">Simyo: 50 GB</option><option value="120.00" data-id="simyo100">Simyo: 100 GB</option><option value="312.00" data-id="vodailim">Vodafone: GB ilimitados</option><option value="312.00" data-id="sinfin">Yoigo: Sinfín GB ilimitados</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-m50">Euros al mes</label><input id="i-m50" type="number" min="0" step="0.01" inputmode="decimal" data-veces="12"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>50 GB de Digi</strong> y ahorras <strong>288 € al año</strong>.</p>
+<details><summary>Ver 3 más</summary>
+<ol class="lista" start="6">
+<li>
+<h3>Simyo <span>50 GB</span></h3>
+<p class="cuanto">7,50 € al mes</p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://companiastelefonicas.com/simyo/" rel="noopener">Ver tarifa<span class="oculto"> de 50 GB de Simyo</span></a></p>
+</li>
+<li>
+<h3>MásMóvil <span>50 GB</span></h3>
+<p class="cuanto">7,90 € al mes</p>
+<p class="nota">Sin permanencia.</p>
+<p class="enlaces"><a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa<span class="oculto"> de 50 GB de MásMóvil</span></a></p>
+</li>
+<li>
+<h3>Yoigo <span>35 GB</span></h3>
+<p class="cuanto">14,00 € al mes</p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa<span class="oculto"> de 35 GB de Yoigo</span></a></p>
+</li>
+</ol></details>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="panel" id="p-m50" data-cat="movil" data-mejor="84.00" data-mejor-id="digi50" data-nombre="50 GB de Digi">
+<h2 class="hogar">50 GB o más: <span>vídeo y música a diario</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-m50">¿Qué tienes ahora?</label>
+<select id="t-m50"><option value="84.00" data-id="digi50">Digi: 50 GB</option><option value="120.00" data-id="digi8">Digi: IlimiTODO</option><option value="168.00" data-id="fibritel">Fibritel: GB ilimitados</option><option value="120.00" data-id="lowi100">Lowi: 100 GB</option><option value="94.80" data-id="mm50">MásMóvil: 50 GB</option><option value="372.00" data-id="orangego" selected>Orange: Go Ilimitada</option><option value="90.00" data-id="simyo50">Simyo: 50 GB</option><option value="120.00" data-id="simyo100">Simyo: 100 GB</option><option value="312.00" data-id="vodailim">Vodafone: GB ilimitados</option><option value="312.00" data-id="sinfin">Yoigo: Sinfín GB ilimitados</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-m50">Euros al mes</label><input id="i-m50" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="12"></p>
+</div>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 288 € al año</p><p class="detalle">Cámbiate a 50 GB de Digi.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>31,00 € al mes</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>7,00 € al mes</strong></p><div aria-hidden="true"><i style="width:23%"></i></div></div></div>
+<a class="boton" href="https://www.digimobil.es/movil/" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de 50 GB de Digi</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
-<li class="mejor">
-<div class="quien"><h4>Digi <span>50 GB</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Digi <span>50 GB</span></h3>
 <p class="cuanto">7,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://www.digimobil.es/movil/" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.digimobil.es/movil/" rel="noopener">Ver tarifa<span class="oculto"> de 50 GB de Digi</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Simyo <span>50 GB</span></h4></div>
+<h3>Simyo <span>50 GB</span></h3>
 <p class="cuanto">7,50 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://companiastelefonicas.com/simyo/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://companiastelefonicas.com/simyo/" rel="noopener">Ver tarifa<span class="oculto"> de 50 GB de Simyo</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>MásMóvil <span>50 GB</span></h4></div>
+<h3>MásMóvil <span>50 GB</span></h3>
 <p class="cuanto">7,90 € al mes</p>
-<p class="nota">Sin permanencia. <a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Sin permanencia.</p>
+<p class="enlaces"><a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa<span class="oculto"> de 50 GB de MásMóvil</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Digi <span>IlimiTODO</span></h4></div>
+<h3>Digi <span>IlimiTODO</span></h3>
 <p class="cuanto">10,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. Baja a 8 € por línea con dos y a 6 € con tres. <a href="https://www.digimobil.es/movil/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia. Baja a 8 € por línea con dos y a 6 € con tres.</p>
+<p class="enlaces"><a href="https://www.digimobil.es/movil/" rel="noopener">Ver tarifa<span class="oculto"> de IlimiTODO de Digi</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Lowi <span>100 GB</span></h4></div>
+<h3>Lowi <span>100 GB</span></h3>
 <p class="cuanto">10,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa</a></p>
-</li>
-<li>
-<div class="quien"><h4>Simyo <span>100 GB</span></h4></div>
-<p class="cuanto">10,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://companiastelefonicas.com/simyo/" rel="noopener">Ver tarifa</a></p>
-</li>
-<li>
-<div class="quien"><h4>Fibritel <span>GB ilimitados</span></h4></div>
-<p class="cuanto">14,00 € al mes</p>
-<p class="nota"> <a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa</a></p>
-</li>
-<li>
-<div class="quien"><h4>Yoigo <span>Sinfín GB ilimitados</span></h4></div>
-<p class="cuanto">26,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. Sube a 28 € al año. <a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa</a></p>
-</li>
-<li>
-<div class="quien"><h4>Vodafone <span>GB ilimitados</span></h4></div>
-<p class="cuanto">26,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa</a></p>
-</li>
-<li>
-<div class="quien"><h4>Orange <span>Go Ilimitada</span></h4></div>
-<p class="cuanto">31,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa<span class="oculto"> de 100 GB de Lowi</span></a></p>
 </li>
 </ol>
-</div><div class="panel" id="p-mil" data-cat="movil" data-mejor="120.00" data-mejor-id="digi8" data-nombre="IlimiTODO de Digi" hidden>
-<p class="hogar">Para compartir internet sin mirar.</p>
-<div class="carta">
-<div class="ahora"><label for="t-mil">Si ahora tienes</label>
-<select id="t-mil"><option value="120.00" data-id="digi8">Digi: IlimiTODO</option><option value="168.00" data-id="fibritel">Fibritel: GB ilimitados</option><option value="372.00" data-id="orangego" selected>Orange: Go Ilimitada</option><option value="312.00" data-id="vodailim">Vodafone: GB ilimitados</option><option value="312.00" data-id="sinfin">Yoigo: Sinfín GB ilimitados</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-mil">Euros al mes</label><input id="i-mil" type="number" min="0" step="0.01" inputmode="decimal" data-veces="12"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>IlimiTODO de Digi</strong> y ahorras <strong>252 € al año</strong>.</p>
+<details><summary>Ver 5 más</summary>
+<ol class="lista" start="6">
+<li>
+<h3>Simyo <span>100 GB</span></h3>
+<p class="cuanto">10,00 € al mes</p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://companiastelefonicas.com/simyo/" rel="noopener">Ver tarifa<span class="oculto"> de 100 GB de Simyo</span></a></p>
+</li>
+<li>
+<h3>Fibritel <span>GB ilimitados</span></h3>
+<p class="cuanto">14,00 € al mes</p>
+<p class="nota"></p>
+<p class="enlaces"><a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa<span class="oculto"> de GB ilimitados de Fibritel</span></a></p>
+</li>
+<li>
+<h3>Yoigo <span>Sinfín GB ilimitados</span></h3>
+<p class="cuanto">26,00 € al mes</p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia. Sube a 28 € al año.</p>
+<p class="enlaces"><a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa<span class="oculto"> de Sinfín GB ilimitados de Yoigo</span></a></p>
+</li>
+<li>
+<h3>Vodafone <span>GB ilimitados</span></h3>
+<p class="cuanto">26,00 € al mes</p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa<span class="oculto"> de GB ilimitados de Vodafone</span></a></p>
+</li>
+<li>
+<h3>Orange <span>Go Ilimitada</span></h3>
+<p class="cuanto">31,00 € al mes</p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa<span class="oculto"> de Go Ilimitada de Orange</span></a></p>
+</li>
+</ol></details>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="panel" id="p-mil" data-cat="movil" data-mejor="120.00" data-mejor-id="digi8" data-nombre="IlimiTODO de Digi">
+<h2 class="hogar">Gigas ilimitados: <span>para compartir internet sin mirar</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-mil">¿Qué tienes ahora?</label>
+<select id="t-mil"><option value="120.00" data-id="digi8">Digi: IlimiTODO</option><option value="168.00" data-id="fibritel">Fibritel: GB ilimitados</option><option value="372.00" data-id="orangego" selected>Orange: Go Ilimitada</option><option value="312.00" data-id="vodailim">Vodafone: GB ilimitados</option><option value="312.00" data-id="sinfin">Yoigo: Sinfín GB ilimitados</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-mil">Euros al mes</label><input id="i-mil" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="12"></p>
+</div>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 252 € al año</p><p class="detalle">Cámbiate a IlimiTODO de Digi.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>31,00 € al mes</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>10,00 € al mes</strong></p><div aria-hidden="true"><i style="width:32%"></i></div></div></div>
+<a class="boton" href="https://www.digimobil.es/movil/" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de IlimiTODO de Digi</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
-<li class="mejor">
-<div class="quien"><h4>Digi <span>IlimiTODO</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Digi <span>IlimiTODO</span></h3>
 <p class="cuanto">10,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. Baja a 8 € por línea con dos y a 6 € con tres. <a href="https://www.digimobil.es/movil/" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Llamadas ilimitadas. Sin permanencia. Baja a 8 € por línea con dos y a 6 € con tres.</p>
+<p class="enlaces"><a href="https://www.digimobil.es/movil/" rel="noopener">Ver tarifa<span class="oculto"> de IlimiTODO de Digi</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Fibritel <span>GB ilimitados</span></h4></div>
+<h3>Fibritel <span>GB ilimitados</span></h3>
 <p class="cuanto">14,00 € al mes</p>
-<p class="nota"> <a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa</a></p>
+<p class="nota"></p>
+<p class="enlaces"><a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa<span class="oculto"> de GB ilimitados de Fibritel</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Yoigo <span>Sinfín GB ilimitados</span></h4></div>
+<h3>Yoigo <span>Sinfín GB ilimitados</span></h3>
 <p class="cuanto">26,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. Sube a 28 € al año. <a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia. Sube a 28 € al año.</p>
+<p class="enlaces"><a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa<span class="oculto"> de Sinfín GB ilimitados de Yoigo</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Vodafone <span>GB ilimitados</span></h4></div>
+<h3>Vodafone <span>GB ilimitados</span></h3>
 <p class="cuanto">26,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa<span class="oculto"> de GB ilimitados de Vodafone</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Orange <span>Go Ilimitada</span></h4></div>
+<h3>Orange <span>Go Ilimitada</span></h3>
 <p class="cuanto">31,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://comparaiso.es/movil" rel="noopener">Ver tarifa<span class="oculto"> de Go Ilimitada de Orange</span></a></p>
 </li>
 </ol>
 </div>
+
 </section>
-<section id="internet" class="ancho">
-<h2>Internet</h2>
-<p class="igual">Comparamos fibras de velocidad parecida y, si hay móvil, con el mismo número de líneas.</p>
-<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><label><input type="radio" name="internet" value="f600" checked><span>Fibra de 500 o 600 Mb</span></label><label><input type="radio" name="internet" value="f300"><span>Fibra de 300 Mb o más</span></label><label><input type="radio" name="internet" value="fm1"><span>Fibra y un móvil</span></label><label><input type="radio" name="internet" value="fm2"><span>Fibra y dos móviles</span></label></fieldset>
+<section class="vista" id="internet" data-color="internet" aria-labelledby="h-internet">
+<div class="cabecera-vista"><a class="volver" href="#inicio"><svg class="icono" aria-hidden="true"><use href="#i-volver"/></svg>Inicio</a>
+<h1 class="titulo" id="h-internet" tabindex="-1"><svg class="icono" aria-hidden="true"><use href="#i-internet"/></svg>Internet</h1>
+<p>Comparamos fibras de velocidad parecida y, si hay móvil, con el mismo número de líneas.</p></div>
+<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><div><label><input type="radio" name="internet" value="f600" checked><span>Fibra de 500 o 600 Mb</span></label><label><input type="radio" name="internet" value="f300"><span>Fibra de 300 Mb o más</span></label><label><input type="radio" name="internet" value="fm1"><span>Fibra y un móvil</span></label><label><input type="radio" name="internet" value="fm2"><span>Fibra y dos móviles</span></label></div></fieldset>
 <div class="panel" id="p-f600" data-cat="internet" data-mejor="239.88" data-mejor-id="fi600" data-nombre="Fibra 600 Mb de Finetwork">
-<p class="hogar">Sin móvil.</p>
-<div class="carta">
-<div class="ahora"><label for="t-f600">Si ahora tienes</label>
-<select id="t-f600"><option value="120.00" data-id="dsmart">Digi: Fibra SMART 500 Mb</option><option value="239.88" data-id="fi600">Finetwork: Fibra 600 Mb</option><option value="324.00" data-id="lowi600">Lowi: Fibra 600 Mb</option><option value="359.40" data-id="movi600" selected>Movistar: Fibra 600 Mb</option><option value="324.00" data-id="o2600">O2: Fibra 600 Mb</option><option value="311.88" data-id="simyo500">Simyo: Fibra 500 Mb</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-f600">Euros al mes</label><input id="i-f600" type="number" min="0" step="0.01" inputmode="decimal" data-veces="12"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>Fibra 600 Mb de Finetwork</strong> y ahorras <strong>120 € al año</strong>.</p><p class="zona">Si tienes cobertura, Fibra SMART 500 Mb de Digi sale aún mejor: 10,00 € al mes.</p>
+<h2 class="hogar">Fibra de 500 o 600 Mb: <span>sin móvil</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-f600">¿Qué tienes ahora?</label>
+<select id="t-f600"><option value="120.00" data-id="dsmart">Digi: Fibra SMART 500 Mb</option><option value="239.88" data-id="fi600">Finetwork: Fibra 600 Mb</option><option value="324.00" data-id="lowi600">Lowi: Fibra 600 Mb</option><option value="359.40" data-id="movi600" selected>Movistar: Fibra 600 Mb</option><option value="324.00" data-id="o2600">O2: Fibra 600 Mb</option><option value="311.88" data-id="simyo500">Simyo: Fibra 500 Mb</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-f600">Euros al mes</label><input id="i-f600" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="12"></p>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 120 € al año</p><p class="detalle">Cámbiate a Fibra 600 Mb de Finetwork.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>29,95 € al mes</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>19,99 € al mes</strong></p><div aria-hidden="true"><i style="width:67%"></i></div></div></div>
+<p class="zona">Si tienes cobertura, Fibra SMART 500 Mb de Digi sale aún mejor: 10,00 € al mes.</p><a class="boton" href="https://selectra.es/internet-telefono/companias/fi-network/fibra" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de Fibra 600 Mb de Finetwork</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
 <li>
-<div class="quien"><h4>Digi <span>Fibra SMART 500 Mb</span></h4><span class="marca">Según zona</span></div>
+<h3>Digi <span>Fibra SMART 500 Mb</span></h3>
 <p class="cuanto">10,00 € al mes</p>
-<p class="nota">Solo donde llega la red propia de Digi: mira tu dirección en su web. Permanencia de 3 meses. <a href="https://www.digimobil.es/fibra-optica/" rel="noopener">Ver tarifa</a></p>
-</li>
-<li class="mejor">
-<div class="quien"><h4>Finetwork <span>Fibra 600 Mb</span></h4><span class="marca elegida">Propuesta</span></div>
-<p class="cuanto">19,99 € al mes</p>
-<p class="nota">Permanencia de 12 meses. <a href="https://selectra.es/internet-telefono/companias/fi-network/fibra" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca">Según zona</span></p><p class="nota">Solo donde llega la red propia de Digi: mira tu dirección en su web. Permanencia de 3 meses.</p>
+<p class="enlaces"><a href="https://www.digimobil.es/fibra-optica/" rel="noopener">Ver tarifa<span class="oculto"> de Fibra SMART 500 Mb de Digi</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Simyo <span>Fibra 500 Mb</span></h4></div>
+<h3>Finetwork <span>Fibra 600 Mb</span></h3>
+<p class="cuanto">19,99 € al mes</p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Permanencia de 12 meses.</p>
+<p class="enlaces"><a href="https://selectra.es/internet-telefono/companias/fi-network/fibra" rel="noopener">Ver tarifa<span class="oculto"> de Fibra 600 Mb de Finetwork</span></a></p>
+</li>
+<li>
+<h3>Simyo <span>Fibra 500 Mb</span></h3>
 <p class="cuanto">25,99 € al mes</p>
-<p class="nota">Permanencia de 3 meses. <a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Permanencia de 3 meses.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa<span class="oculto"> de Fibra 500 Mb de Simyo</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>O2 <span>Fibra 600 Mb</span></h4></div>
+<h3>O2 <span>Fibra 600 Mb</span></h3>
 <p class="cuanto">27,00 € al mes</p>
-<p class="nota">Sin permanencia. <a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa<span class="oculto"> de Fibra 600 Mb de O2</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Lowi <span>Fibra 600 Mb</span></h4></div>
+<h3>Lowi <span>Fibra 600 Mb</span></h3>
 <p class="cuanto">27,00 € al mes</p>
-<p class="nota">Permanencia de 3 meses. Instalación de 30 € aparte. <a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Permanencia de 3 meses. Instalación de 30 € aparte.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa<span class="oculto"> de Fibra 600 Mb de Lowi</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Movistar <span>Fibra 600 Mb</span></h4></div>
+<h3>Movistar <span>Fibra 600 Mb</span></h3>
 <p class="cuanto">29,95 € al mes</p>
-<p class="nota">Sin permanencia. Sube a 35 € al año. <a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Sin permanencia. Sube a 35 € al año.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa<span class="oculto"> de Fibra 600 Mb de Movistar</span></a></p>
 </li>
 </ol>
-</div><div class="panel" id="p-f300" data-cat="internet" data-mejor="239.88" data-mejor-id="fi600" data-nombre="Fibra 600 Mb de Finetwork" hidden>
-<p class="hogar">Sin móvil.</p>
-<div class="carta">
-<div class="ahora"><label for="t-f300">Si ahora tienes</label>
-<select id="t-f300"><option value="120.00" data-id="dsmart">Digi: Fibra SMART 500 Mb</option><option value="300.00" data-id="digi300">Digi: Fibra 300 Mb</option><option value="239.88" data-id="fi600">Finetwork: Fibra 600 Mb</option><option value="299.40" data-id="movi300" selected>Movistar: Conecta 300 Mb</option><option value="276.00" data-id="o2300">O2: Fibra 300 Mb</option><option value="276.00" data-id="pepe300">Pepephone: Fibra 300 Mb</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-f300">Euros al mes</label><input id="i-f300" type="number" min="0" step="0.01" inputmode="decimal" data-veces="12"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>Fibra 600 Mb de Finetwork</strong> y ahorras <strong>60 € al año</strong>.</p><p class="zona">Si tienes cobertura, Fibra SMART 500 Mb de Digi sale aún mejor: 10,00 € al mes.</p>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="panel" id="p-f300" data-cat="internet" data-mejor="239.88" data-mejor-id="fi600" data-nombre="Fibra 600 Mb de Finetwork">
+<h2 class="hogar">Fibra de 300 Mb o más: <span>sin móvil</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-f300">¿Qué tienes ahora?</label>
+<select id="t-f300"><option value="120.00" data-id="dsmart">Digi: Fibra SMART 500 Mb</option><option value="300.00" data-id="digi300">Digi: Fibra 300 Mb</option><option value="239.88" data-id="fi600">Finetwork: Fibra 600 Mb</option><option value="299.40" data-id="movi300" selected>Movistar: Conecta 300 Mb</option><option value="276.00" data-id="o2300">O2: Fibra 300 Mb</option><option value="276.00" data-id="pepe300">Pepephone: Fibra 300 Mb</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-f300">Euros al mes</label><input id="i-f300" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="12"></p>
+</div>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 60 € al año</p><p class="detalle">Cámbiate a Fibra 600 Mb de Finetwork.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>24,95 € al mes</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>19,99 € al mes</strong></p><div aria-hidden="true"><i style="width:80%"></i></div></div></div>
+<p class="zona">Si tienes cobertura, Fibra SMART 500 Mb de Digi sale aún mejor: 10,00 € al mes.</p><a class="boton" href="https://selectra.es/internet-telefono/companias/fi-network/fibra" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de Fibra 600 Mb de Finetwork</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
 <li>
-<div class="quien"><h4>Digi <span>Fibra SMART 500 Mb</span></h4><span class="marca">Según zona</span></div>
+<h3>Digi <span>Fibra SMART 500 Mb</span></h3>
 <p class="cuanto">10,00 € al mes</p>
-<p class="nota">Solo donde llega la red propia de Digi: mira tu dirección en su web. Permanencia de 3 meses. <a href="https://www.digimobil.es/fibra-optica/" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca">Según zona</span></p><p class="nota">Solo donde llega la red propia de Digi: mira tu dirección en su web. Permanencia de 3 meses.</p>
+<p class="enlaces"><a href="https://www.digimobil.es/fibra-optica/" rel="noopener">Ver tarifa<span class="oculto"> de Fibra SMART 500 Mb de Digi</span></a></p>
 </li>
-<li class="mejor">
-<div class="quien"><h4>Finetwork <span>Fibra 600 Mb</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Finetwork <span>Fibra 600 Mb</span></h3>
 <p class="cuanto">19,99 € al mes</p>
-<p class="nota">Permanencia de 12 meses. <a href="https://selectra.es/internet-telefono/companias/fi-network/fibra" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Permanencia de 12 meses.</p>
+<p class="enlaces"><a href="https://selectra.es/internet-telefono/companias/fi-network/fibra" rel="noopener">Ver tarifa<span class="oculto"> de Fibra 600 Mb de Finetwork</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>O2 <span>Fibra 300 Mb</span></h4></div>
+<h3>O2 <span>Fibra 300 Mb</span></h3>
 <p class="cuanto">23,00 € al mes</p>
-<p class="nota">Sin permanencia. <a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa<span class="oculto"> de Fibra 300 Mb de O2</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Pepephone <span>Fibra 300 Mb</span></h4></div>
+<h3>Pepephone <span>Fibra 300 Mb</span></h3>
 <p class="cuanto">23,00 € al mes</p>
-<p class="nota">Sin permanencia. <a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa<span class="oculto"> de Fibra 300 Mb de Pepephone</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Movistar <span>Conecta 300 Mb</span></h4></div>
+<h3>Movistar <span>Conecta 300 Mb</span></h3>
 <p class="cuanto">24,95 € al mes</p>
-<p class="nota">Sin permanencia. Sube a 30 € al año. <a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Sin permanencia. Sube a 30 € al año.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470" rel="noopener">Ver tarifa<span class="oculto"> de Conecta 300 Mb de Movistar</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Digi <span>Fibra 300 Mb</span></h4></div>
+<h3>Digi <span>Fibra 300 Mb</span></h3>
 <p class="cuanto">25,00 € al mes</p>
-<p class="nota">Permanencia de 3 meses. <a href="https://www.digimobil.es/fibra-optica/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Permanencia de 3 meses.</p>
+<p class="enlaces"><a href="https://www.digimobil.es/fibra-optica/" rel="noopener">Ver tarifa<span class="oculto"> de Fibra 300 Mb de Digi</span></a></p>
 </li>
 </ol>
-</div><div class="panel" id="p-fm1" data-cat="internet" data-mejor="287.88" data-mejor-id="fic" data-nombre="600 Mb y 100 GB de Finetwork" hidden>
-<p class="hogar">500 o 600 Mb y al menos 50 GB.</p>
-<div class="carta">
-<div class="ahora"><label for="t-fm1">Si ahora tienes</label>
-<select id="t-fm1"><option value="180.00" data-id="dc50">Digi: SMART 500 Mb y 50 GB</option><option value="287.88" data-id="fic">Finetwork: 600 Mb y 100 GB</option><option value="479.40" data-id="jac">Jazztel: 600 Mb y 50 GB</option><option value="360.00" data-id="loc">Lowi: 600 Mb y 50 GB</option><option value="418.80" data-id="mmc">MásMóvil: 500 Mb y 50 GB</option><option value="420.00" data-id="o2c">O2: 600 Mb y 60 GB</option><option value="600.00" data-id="orc" selected>Orange: 600 Mb y 60 GB</option><option value="420.00" data-id="pec">Pepephone: 600 Mb y 60 GB</option><option value="407.88" data-id="sic">Simyo: 600 Mb y 100 GB</option><option value="516.00" data-id="voc">Vodafone: 600 Mb y GB ilimitados</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-fm1">Euros al mes</label><input id="i-fm1" type="number" min="0" step="0.01" inputmode="decimal" data-veces="12"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>600 Mb y 100 GB de Finetwork</strong> y ahorras <strong>312 € al año</strong>.</p><p class="zona">Si tienes cobertura, SMART 500 Mb y 50 GB de Digi sale aún mejor: 15,00 € al mes.</p>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="panel" id="p-fm1" data-cat="internet" data-mejor="287.88" data-mejor-id="fic" data-nombre="600 Mb y 100 GB de Finetwork">
+<h2 class="hogar">Fibra y un móvil: <span>500 o 600 Mb y al menos 50 GB</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-fm1">¿Qué tienes ahora?</label>
+<select id="t-fm1"><option value="180.00" data-id="dc50">Digi: SMART 500 Mb y 50 GB</option><option value="287.88" data-id="fic">Finetwork: 600 Mb y 100 GB</option><option value="479.40" data-id="jac">Jazztel: 600 Mb y 50 GB</option><option value="360.00" data-id="loc">Lowi: 600 Mb y 50 GB</option><option value="418.80" data-id="mmc">MásMóvil: 500 Mb y 50 GB</option><option value="420.00" data-id="o2c">O2: 600 Mb y 60 GB</option><option value="600.00" data-id="orc" selected>Orange: 600 Mb y 60 GB</option><option value="420.00" data-id="pec">Pepephone: 600 Mb y 60 GB</option><option value="407.88" data-id="sic">Simyo: 600 Mb y 100 GB</option><option value="516.00" data-id="voc">Vodafone: 600 Mb y GB ilimitados</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-fm1">Euros al mes</label><input id="i-fm1" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="12"></p>
+</div>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 312 € al año</p><p class="detalle">Cámbiate a 600 Mb y 100 GB de Finetwork.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>50,00 € al mes</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>23,99 € al mes</strong></p><div aria-hidden="true"><i style="width:48%"></i></div></div></div>
+<p class="zona">Si tienes cobertura, SMART 500 Mb y 50 GB de Digi sale aún mejor: 15,00 € al mes.</p><a class="boton" href="https://www.finetwork.com/tarifas-fibra-movil" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de 600 Mb y 100 GB de Finetwork</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
 <li>
-<div class="quien"><h4>Digi <span>SMART 500 Mb y 50 GB</span></h4><span class="marca">Según zona</span></div>
+<h3>Digi <span>SMART 500 Mb y 50 GB</span></h3>
 <p class="cuanto">15,00 € al mes</p>
-<p class="nota">Solo donde llega la red propia de Digi: mira tu dirección en su web. Permanencia de 3 meses. <a href="https://www.digimobil.es/fibra-movil" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca">Según zona</span></p><p class="nota">Solo donde llega la red propia de Digi: mira tu dirección en su web. Permanencia de 3 meses.</p>
+<p class="enlaces"><a href="https://www.digimobil.es/fibra-movil" rel="noopener">Ver tarifa<span class="oculto"> de SMART 500 Mb y 50 GB de Digi</span></a></p>
 </li>
-<li class="mejor">
-<div class="quien"><h4>Finetwork <span>600 Mb y 100 GB</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Finetwork <span>600 Mb y 100 GB</span></h3>
 <p class="cuanto">23,99 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Permanencia de 12 meses. <a href="https://www.finetwork.com/tarifas-fibra-movil" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Llamadas ilimitadas. Permanencia de 12 meses.</p>
+<p class="enlaces"><a href="https://www.finetwork.com/tarifas-fibra-movil" rel="noopener">Ver tarifa<span class="oculto"> de 600 Mb y 100 GB de Finetwork</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Lowi <span>600 Mb y 50 GB</span></h4></div>
+<h3>Lowi <span>600 Mb y 50 GB</span></h3>
 <p class="cuanto">30,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Permanencia de 3 meses. <a href="https://www.lowi.es/blog/nuestras-mejores-tarifas-fibra-y-movil/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Permanencia de 3 meses.</p>
+<p class="enlaces"><a href="https://www.lowi.es/blog/nuestras-mejores-tarifas-fibra-y-movil/" rel="noopener">Ver tarifa<span class="oculto"> de 600 Mb y 50 GB de Lowi</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Simyo <span>600 Mb y 100 GB</span></h4></div>
+<h3>Simyo <span>600 Mb y 100 GB</span></h3>
 <p class="cuanto">33,99 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Permanencia de 3 meses. <a href="https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Permanencia de 3 meses.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889" rel="noopener">Ver tarifa<span class="oculto"> de 600 Mb y 100 GB de Simyo</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>MásMóvil <span>500 Mb y 50 GB</span></h4></div>
+<h3>MásMóvil <span>500 Mb y 50 GB</span></h3>
 <p class="cuanto">34,90 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Permanencia de 3 meses. <a href="https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Permanencia de 3 meses.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889" rel="noopener">Ver tarifa<span class="oculto"> de 500 Mb y 50 GB de MásMóvil</span></a></p>
 </li>
+</ol>
+<details><summary>Ver 5 más</summary>
+<ol class="lista" start="6">
 <li>
-<div class="quien"><h4>O2 <span>600 Mb y 60 GB</span></h4></div>
+<h3>O2 <span>600 Mb y 60 GB</span></h3>
 <p class="cuanto">35,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver tarifa<span class="oculto"> de 600 Mb y 60 GB de O2</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Pepephone <span>600 Mb y 60 GB</span></h4></div>
+<h3>Pepephone <span>600 Mb y 60 GB</span></h3>
 <p class="cuanto">35,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Sin permanencia. <a href="https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Sin permanencia.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889" rel="noopener">Ver tarifa<span class="oculto"> de 600 Mb y 60 GB de Pepephone</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Jazztel <span>600 Mb y 50 GB</span></h4></div>
+<h3>Jazztel <span>600 Mb y 50 GB</span></h3>
 <p class="cuanto">39,95 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Permanencia de 12 meses. <a href="https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Permanencia de 12 meses.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889" rel="noopener">Ver tarifa<span class="oculto"> de 600 Mb y 50 GB de Jazztel</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Vodafone <span>600 Mb y GB ilimitados</span></h4></div>
+<h3>Vodafone <span>600 Mb y GB ilimitados</span></h3>
 <p class="cuanto">43,00 € al mes</p>
-<p class="nota">Los primeros 60 GB a velocidad 5G. Permanencia de 12 meses. <a href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Los primeros 60 GB a velocidad 5G. Permanencia de 12 meses.</p>
+<p class="enlaces"><a href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver tarifa<span class="oculto"> de 600 Mb y GB ilimitados de Vodafone</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Orange <span>600 Mb y 60 GB</span></h4></div>
+<h3>Orange <span>600 Mb y 60 GB</span></h3>
 <p class="cuanto">50,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Permanencia de 3 meses. <a href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Permanencia de 3 meses.</p>
+<p class="enlaces"><a href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver tarifa<span class="oculto"> de 600 Mb y 60 GB de Orange</span></a></p>
 </li>
-</ol>
-</div><div class="panel" id="p-fm2" data-cat="internet" data-mejor="360.00" data-mejor-id="lo25" data-nombre="600 Mb y 2 móviles de 25 GB de Lowi" hidden>
-<p class="hogar">500 o 600 Mb y al menos 25 GB por línea.</p>
-<div class="carta">
-<div class="ahora"><label for="t-fm2">Si ahora tienes</label>
-<select id="t-fm2"><option value="264.00" data-id="dc2">Digi: SMART 500 Mb y 2 móviles ilimitados</option><option value="395.88" data-id="fi2">Finetwork: 600 Mb y 2 móviles ilimitados</option><option value="360.00" data-id="lo25">Lowi: 600 Mb y 2 móviles de 25 GB</option><option value="420.00" data-id="lo50">Lowi: 600 Mb y 2 móviles de 50 GB</option><option value="651.00" data-id="yo2" selected>Yoigo: 600 Mb, 2 móviles de 50 GB y Disney+</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-fm2">Euros al mes</label><input id="i-fm2" type="number" min="0" step="0.01" inputmode="decimal" data-veces="12"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>600 Mb y 2 móviles de 25 GB de Lowi</strong> y ahorras <strong>291 € al año</strong>.</p><p class="zona">Si tienes cobertura, SMART 500 Mb y 2 móviles ilimitados de Digi sale aún mejor: 22,00 € al mes.</p>
+</ol></details>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="panel" id="p-fm2" data-cat="internet" data-mejor="360.00" data-mejor-id="lo25" data-nombre="600 Mb y 2 móviles de 25 GB de Lowi">
+<h2 class="hogar">Fibra y dos móviles: <span>500 o 600 Mb y al menos 25 GB por línea</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-fm2">¿Qué tienes ahora?</label>
+<select id="t-fm2"><option value="264.00" data-id="dc2">Digi: SMART 500 Mb y 2 móviles ilimitados</option><option value="395.88" data-id="fi2">Finetwork: 600 Mb y 2 móviles ilimitados</option><option value="360.00" data-id="lo25">Lowi: 600 Mb y 2 móviles de 25 GB</option><option value="420.00" data-id="lo50">Lowi: 600 Mb y 2 móviles de 50 GB</option><option value="651.00" data-id="yo2" selected>Yoigo: 600 Mb, 2 móviles de 50 GB y Disney+</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-fm2">Euros al mes</label><input id="i-fm2" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="12"></p>
+</div>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 291 € al año</p><p class="detalle">Cámbiate a 600 Mb y 2 móviles de 25 GB de Lowi.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>54,25 € al mes</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>30,00 € al mes</strong></p><div aria-hidden="true"><i style="width:55%"></i></div></div></div>
+<p class="zona">Si tienes cobertura, SMART 500 Mb y 2 móviles ilimitados de Digi sale aún mejor: 22,00 € al mes.</p><a class="boton" href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de 600 Mb y 2 móviles de 25 GB de Lowi</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
 <li>
-<div class="quien"><h4>Digi <span>SMART 500 Mb y 2 móviles ilimitados</span></h4><span class="marca">Según zona</span></div>
+<h3>Digi <span>SMART 500 Mb y 2 móviles ilimitados</span></h3>
 <p class="cuanto">22,00 € al mes</p>
-<p class="nota">Solo donde llega la red propia de Digi: mira tu dirección en su web. Permanencia de 3 meses. <a href="https://www.digimobil.es/fibra-movil" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca">Según zona</span></p><p class="nota">Solo donde llega la red propia de Digi: mira tu dirección en su web. Permanencia de 3 meses.</p>
+<p class="enlaces"><a href="https://www.digimobil.es/fibra-movil" rel="noopener">Ver tarifa<span class="oculto"> de SMART 500 Mb y 2 móviles ilimitados de Digi</span></a></p>
 </li>
-<li class="mejor">
-<div class="quien"><h4>Lowi <span>600 Mb y 2 móviles de 25 GB</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Lowi <span>600 Mb y 2 móviles de 25 GB</span></h3>
 <p class="cuanto">30,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Permanencia de 3 meses. <a href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Llamadas ilimitadas. Permanencia de 3 meses.</p>
+<p class="enlaces"><a href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver tarifa<span class="oculto"> de 600 Mb y 2 móviles de 25 GB de Lowi</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Finetwork <span>600 Mb y 2 móviles ilimitados</span></h4></div>
+<h3>Finetwork <span>600 Mb y 2 móviles ilimitados</span></h3>
 <p class="cuanto">32,99 € al mes</p>
-<p class="nota">Permanencia de 12 meses. <a href="https://www.finetwork.com/tarifas-fibra-movil" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Permanencia de 12 meses.</p>
+<p class="enlaces"><a href="https://www.finetwork.com/tarifas-fibra-movil" rel="noopener">Ver tarifa<span class="oculto"> de 600 Mb y 2 móviles ilimitados de Finetwork</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Lowi <span>600 Mb y 2 móviles de 50 GB</span></h4></div>
+<h3>Lowi <span>600 Mb y 2 móviles de 50 GB</span></h3>
 <p class="cuanto">35,00 € al mes</p>
-<p class="nota">Llamadas ilimitadas. Permanencia de 3 meses. <a href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Llamadas ilimitadas. Permanencia de 3 meses.</p>
+<p class="enlaces"><a href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver tarifa<span class="oculto"> de 600 Mb y 2 móviles de 50 GB de Lowi</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Yoigo <span>600 Mb, 2 móviles de 50 GB y Disney+</span></h4></div>
+<h3>Yoigo <span>600 Mb, 2 móviles de 50 GB y Disney+</span></h3>
 <p class="cuanto">54,25 € al mes</p>
-<p class="nota">Permanencia de 3 meses. Sube a 55 € al tercer mes. <a href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Permanencia de 3 meses. Sube a 55 € al tercer mes.</p>
+<p class="enlaces"><a href="https://tariola.com/internet-y-movil/fibra-y-movil/" rel="noopener">Ver tarifa<span class="oculto"> de 600 Mb, 2 móviles de 50 GB y Disney+ de Yoigo</span></a></p>
 </li>
 </ol>
 </div>
+
 </section>
-<section id="seguro" class="ancho">
-<h2>Seguro de hogar</h2>
-<p class="igual">Son precios para un piso concreto de Madrid. El tuyo variará, así que pide presupuesto y compara las coberturas.</p>
-<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><label><input type="radio" name="seguro" value="sm" checked><span>Cobertura media</span></label><label><input type="radio" name="seguro" value="sb"><span>Cobertura básica</span></label></fieldset>
+<section class="vista" id="seguro" data-color="seguro" aria-labelledby="h-seguro">
+<div class="cabecera-vista"><a class="volver" href="#inicio"><svg class="icono" aria-hidden="true"><use href="#i-volver"/></svg>Inicio</a>
+<h1 class="titulo" id="h-seguro" tabindex="-1"><svg class="icono" aria-hidden="true"><use href="#i-seguro"/></svg>Seguro de hogar</h1>
+<p>Son precios para un piso concreto de Madrid. El tuyo variará, así que pide presupuesto y compara las coberturas.</p></div>
+<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><div><label><input type="radio" name="seguro" value="sm" checked><span>Cobertura media</span></label><label><input type="radio" name="seguro" value="sb"><span>Cobertura básica</span></label></div></fieldset>
 <div class="panel" id="p-sm" data-cat="seguro" data-mejor="96.54" data-mejor-id="tuiom" data-nombre="Medio de Tuio">
-<p class="hogar">Piso de 80 m² en Madrid, 68.000 € de continente y 10.000 € de contenido.</p>
-<div class="carta">
-<div class="ahora"><label for="t-sm">Si ahora tienes</label>
-<select id="t-sm"><option value="189.14" data-id="ld">Línea Directa: Medio</option><option value="133.13" data-id="mmt">MMT: Medio</option><option value="169.30" data-id="ocasom">Ocaso: Medio</option><option value="257.77" data-id="santam" selected>Santalucía: Medio</option><option value="96.54" data-id="tuiom">Tuio: Medio</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-sm">Euros al año</label><input id="i-sm" type="number" min="0" step="0.01" inputmode="decimal" data-veces="1"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>Medio de Tuio</strong> y ahorras <strong>161 € al año</strong>.</p>
+<h2 class="hogar">Cobertura media: <span>piso de 80 m² en Madrid, 68.000 € de continente y 10.000 € de contenido</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-sm">¿Qué tienes ahora?</label>
+<select id="t-sm"><option value="189.14" data-id="ld">Línea Directa: Medio</option><option value="133.13" data-id="mmt">MMT: Medio</option><option value="169.30" data-id="ocasom">Ocaso: Medio</option><option value="257.77" data-id="santam" selected>Santalucía: Medio</option><option value="96.54" data-id="tuiom">Tuio: Medio</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-sm">Euros al año</label><input id="i-sm" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="1"></p>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 161 € al año</p><p class="detalle">Cámbiate a Medio de Tuio.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>258 € al año</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>97 € al año</strong></p><div aria-hidden="true"><i style="width:37%"></i></div></div></div>
+<a class="boton" href="https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de Medio de Tuio</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
-<li class="mejor">
-<div class="quien"><h4>Tuio <span>Medio</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Tuio <span>Medio</span></h3>
 <p class="cuanto">97 € al año</p>
-<p class="nota">Responsabilidad civil hasta 300.000 €, robo, hurto y servicio de manitas. Sin daños eléctricos. <a href="https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Responsabilidad civil hasta 300.000 €, robo, hurto y servicio de manitas. Sin daños eléctricos.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453" rel="noopener">Ver tarifa<span class="oculto"> de Medio de Tuio</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>MMT <span>Medio</span></h4></div>
+<h3>MMT <span>Medio</span></h3>
 <p class="cuanto">133 € al año</p>
-<p class="nota">Responsabilidad civil hasta 150.000 €, asistencia y cambio de cerraduras. Sin hurto. <a href="https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Responsabilidad civil hasta 150.000 €, asistencia y cambio de cerraduras. Sin hurto.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453" rel="noopener">Ver tarifa<span class="oculto"> de Medio de MMT</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Ocaso <span>Medio</span></h4></div>
+<h3>Ocaso <span>Medio</span></h3>
 <p class="cuanto">169 € al año</p>
-<p class="nota"> <a href="https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453" rel="noopener">Ver tarifa</a></p>
+<p class="nota"></p>
+<p class="enlaces"><a href="https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453" rel="noopener">Ver tarifa<span class="oculto"> de Medio de Ocaso</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Línea Directa <span>Medio</span></h4></div>
+<h3>Línea Directa <span>Medio</span></h3>
 <p class="cuanto">189 € al año</p>
-<p class="nota"> <a href="https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453" rel="noopener">Ver tarifa</a></p>
+<p class="nota"></p>
+<p class="enlaces"><a href="https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453" rel="noopener">Ver tarifa<span class="oculto"> de Medio de Línea Directa</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Santalucía <span>Medio</span></h4></div>
+<h3>Santalucía <span>Medio</span></h3>
 <p class="cuanto">258 € al año</p>
-<p class="nota"> <a href="https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453" rel="noopener">Ver tarifa</a></p>
+<p class="nota"></p>
+<p class="enlaces"><a href="https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453" rel="noopener">Ver tarifa<span class="oculto"> de Medio de Santalucía</span></a></p>
 </li>
 </ol>
-</div><div class="panel" id="p-sb" data-cat="seguro" data-mejor="110.00" data-mejor-id="tuiob" data-nombre="Pack Básico de Tuio" hidden>
-<p class="hogar">Piso de 71 m² en Madrid, 60.000 € de continente y 15.000 € de contenido.</p>
-<div class="carta">
-<div class="ahora"><label for="t-sb">Si ahora tienes</label>
-<select id="t-sb"><option value="136.00" data-id="ocasob">Ocaso: Hogar Directo</option><option value="131.00" data-id="pelayo">Pelayo: Hogar Básico Online</option><option value="154.00" data-id="santab" selected>Santalucía: Hogar Eficaz</option><option value="110.00" data-id="tuiob">Tuio: Pack Básico</option><option value="152.00" data-id="verti">Verti: Hogar M</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-sb">Euros al año</label><input id="i-sb" type="number" min="0" step="0.01" inputmode="decimal" data-veces="1"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>Pack Básico de Tuio</strong> y ahorras <strong>44 € al año</strong>.</p>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="panel" id="p-sb" data-cat="seguro" data-mejor="110.00" data-mejor-id="tuiob" data-nombre="Pack Básico de Tuio">
+<h2 class="hogar">Cobertura básica: <span>piso de 71 m² en Madrid, 60.000 € de continente y 15.000 € de contenido</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-sb">¿Qué tienes ahora?</label>
+<select id="t-sb"><option value="136.00" data-id="ocasob">Ocaso: Hogar Directo</option><option value="131.00" data-id="pelayo">Pelayo: Hogar Básico Online</option><option value="154.00" data-id="santab" selected>Santalucía: Hogar Eficaz</option><option value="110.00" data-id="tuiob">Tuio: Pack Básico</option><option value="152.00" data-id="verti">Verti: Hogar M</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-sb">Euros al año</label><input id="i-sb" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="1"></p>
+</div>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 44 € al año</p><p class="detalle">Cámbiate a Pack Básico de Tuio.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>154 € al año</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>110 € al año</strong></p><div aria-hidden="true"><i style="width:71%"></i></div></div></div>
+<a class="boton" href="https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de Pack Básico de Tuio</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
-<li class="mejor">
-<div class="quien"><h4>Tuio <span>Pack Básico</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Tuio <span>Pack Básico</span></h3>
 <p class="cuanto">110 € al año</p>
-<p class="nota">Incendio, agua, robo en casa, asistencia urgente y responsabilidad civil. Roturas y daños eléctricos se pagan aparte. <a href="https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Incendio, agua, robo en casa, asistencia urgente y responsabilidad civil. Roturas y daños eléctricos se pagan aparte.</p>
+<p class="enlaces"><a href="https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos" rel="noopener">Ver tarifa<span class="oculto"> de Pack Básico de Tuio</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Pelayo <span>Hogar Básico Online</span></h4></div>
+<h3>Pelayo <span>Hogar Básico Online</span></h3>
 <p class="cuanto">131 € al año</p>
-<p class="nota">Añade daños eléctricos y roturas de cristales y loza. <a href="https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Añade daños eléctricos y roturas de cristales y loza.</p>
+<p class="enlaces"><a href="https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos" rel="noopener">Ver tarifa<span class="oculto"> de Hogar Básico Online de Pelayo</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Ocaso <span>Hogar Directo</span></h4></div>
+<h3>Ocaso <span>Hogar Directo</span></h3>
 <p class="cuanto">136 € al año</p>
-<p class="nota">El más completo de este grupo: roturas, joyas y robo fuera de casa. <a href="https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos" rel="noopener">Ver tarifa</a></p>
+<p class="nota">El más completo de este grupo: roturas, joyas y robo fuera de casa.</p>
+<p class="enlaces"><a href="https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos" rel="noopener">Ver tarifa<span class="oculto"> de Hogar Directo de Ocaso</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Verti <span>Hogar M</span></h4></div>
+<h3>Verti <span>Hogar M</span></h3>
 <p class="cuanto">152 € al año</p>
-<p class="nota">Incluye asistencia básica. Robo fuera de casa y daños estéticos, aparte. <a href="https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Incluye asistencia básica. Robo fuera de casa y daños estéticos, aparte.</p>
+<p class="enlaces"><a href="https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos" rel="noopener">Ver tarifa<span class="oculto"> de Hogar M de Verti</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Santalucía <span>Hogar Eficaz</span></h4></div>
+<h3>Santalucía <span>Hogar Eficaz</span></h3>
 <p class="cuanto">154 € al año</p>
-<p class="nota">Asistencia urgente, daños eléctricos y roturas se pagan aparte. <a href="https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Asistencia urgente, daños eléctricos y roturas se pagan aparte.</p>
+<p class="enlaces"><a href="https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos" rel="noopener">Ver tarifa<span class="oculto"> de Hogar Eficaz de Santalucía</span></a></p>
 </li>
 </ol>
 </div>
+
 </section>
-<section id="banco" class="ancho">
-<h2>Banco</h2>
-<p class="igual">Todas son cuentas para el día a día. Sumamos lo que cobran y restamos los intereses que garantizan, antes de impuestos.</p>
-<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><label><input type="radio" name="banco" value="b3" checked><span>Con 3.000 € de saldo</span></label><label><input type="radio" name="banco" value="b15"><span>Con 15.000 € de saldo</span></label></fieldset>
+<section class="vista" id="banco" data-color="banco" aria-labelledby="h-banco">
+<div class="cabecera-vista"><a class="volver" href="#inicio"><svg class="icono" aria-hidden="true"><use href="#i-volver"/></svg>Inicio</a>
+<h1 class="titulo" id="h-banco" tabindex="-1"><svg class="icono" aria-hidden="true"><use href="#i-banco"/></svg>Banco</h1>
+<p>Todas son cuentas para el día a día. Sumamos lo que cobran y restamos los intereses que garantizan, antes de impuestos.</p></div>
+<fieldset class="perfiles"><legend>Elige lo que más se parece a tu casa</legend><div><label><input type="radio" name="banco" value="b3" checked><span>Con 3.000 € de saldo</span></label><label><input type="radio" name="banco" value="b15"><span>Con 15.000 € de saldo</span></label></div></fieldset>
 <div class="panel" id="p-b3" data-cat="banco" data-mejor="-57.75" data-mejor-id="kutxa" data-nombre="Cuenta Remunerada de Kutxabank">
-<p class="hogar">Sin domiciliar la nómina.</p>
-<div class="carta">
-<div class="ahora"><label for="t-b3">Si ahora tienes</label>
-<select id="t-b3"><option value="-7.50" data-id="b100">B100: Cuenta Save</option><option value="-45.00" data-id="bkdigital">Bankinter: Cuenta Digital</option><option value="45.00" data-id="bknomina">Bankinter: Cuenta Nómina</option><option value="160.00" data-id="bbva">BBVA: Cuenta Va Contigo</option><option value="240.00" data-id="caixa">CaixaBank: Cuenta Día a Día</option><option value="120.00" data-id="ibercaja">Ibercaja: Cuenta con comisión</option><option value="0.00" data-id="imagin">imagin: Cuenta Corriente</option><option value="36.00" data-id="ing">ING: Cuenta Nómina</option><option value="-57.75" data-id="kutxa">Kutxabank: Cuenta Remunerada</option><option value="-48.75" data-id="openbank">Openbank: Cuenta Remunerada</option><option value="-45.00" data-id="sabadello">Sabadell: Cuenta Online</option><option value="240.00" data-id="sabadell">Sabadell: Cuenta Sabadell</option><option value="240.00" data-id="santander" selected>Santander: Cuenta Santander</option><option value="-10.17" data-id="trade">Trade Republic: Cuenta de Ahorro</option><option value="-9.56" data-id="unicajao">Unicaja: Cuenta Online</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-b3">Euros al año</label><input id="i-b3" type="number" min="0" step="0.01" inputmode="decimal" data-veces="1"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>Cuenta Remunerada de Kutxabank</strong> y ahorras <strong>298 € al año</strong>.</p>
+<h2 class="hogar">Con 3.000 € de saldo: <span>sin domiciliar la nómina</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-b3">¿Qué tienes ahora?</label>
+<select id="t-b3"><option value="-7.50" data-id="b100">B100: Cuenta Save</option><option value="-45.00" data-id="bkdigital">Bankinter: Cuenta Digital</option><option value="45.00" data-id="bknomina">Bankinter: Cuenta Nómina</option><option value="160.00" data-id="bbva">BBVA: Cuenta Va Contigo</option><option value="240.00" data-id="caixa">CaixaBank: Cuenta Día a Día</option><option value="120.00" data-id="ibercaja">Ibercaja: Cuenta con comisión</option><option value="0.00" data-id="imagin">imagin: Cuenta Corriente</option><option value="36.00" data-id="ing">ING: Cuenta Nómina</option><option value="-57.75" data-id="kutxa">Kutxabank: Cuenta Remunerada</option><option value="-48.75" data-id="openbank">Openbank: Cuenta Remunerada</option><option value="-45.00" data-id="sabadello">Sabadell: Cuenta Online</option><option value="240.00" data-id="sabadell">Sabadell: Cuenta Sabadell</option><option value="240.00" data-id="santander" selected>Santander: Cuenta Santander</option><option value="-10.17" data-id="trade">Trade Republic: Cuenta de Ahorro</option><option value="-9.56" data-id="unicajao">Unicaja: Cuenta Online</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-b3">Euros al año</label><input id="i-b3" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="1"></p>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 298 € al año</p><p class="detalle">Cámbiate a Cuenta Remunerada de Kutxabank.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>240 € al año</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>Ganas 58 € al año</strong></p><div aria-hidden="true"><i style="width:0%"></i></div></div></div>
+<a class="boton" href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de Cuenta Remunerada de Kutxabank</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
-<li class="mejor">
-<div class="quien"><h4>Kutxabank <span>Cuenta Remunerada</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Kutxabank <span>Cuenta Remunerada</span></h3>
 <p class="cuanto">Ganas 58 € al año</p>
-<p class="nota">3,10 % el primer año y 0,75 % el segundo. Se abre por la app, sin nómina. <a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">3,10 % el primer año y 0,75 % el segundo. Se abre por la app, sin nómina.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Remunerada de Kutxabank</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Openbank <span>Cuenta Remunerada</span></h4></div>
+<h3>Openbank <span>Cuenta Remunerada</span></h3>
 <p class="cuanto">Ganas 49 € al año</p>
-<p class="nota">3,25 % el primer año. Clientes nuevos que activen Bizum, sin nómina. <a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">3,25 % el primer año. Clientes nuevos que activen Bizum, sin nómina.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Remunerada de Openbank</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Sabadell <span>Cuenta Online</span></h4></div>
+<h3>Sabadell <span>Cuenta Online</span></h3>
 <p class="cuanto">Ganas 45 € al año</p>
-<p class="nota">3 % el primer año, sin nómina. <a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">3 % el primer año, sin nómina.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Online de Sabadell</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Bankinter <span>Cuenta Digital</span></h4></div>
+<h3>Bankinter <span>Cuenta Digital</span></h3>
 <p class="cuanto">Ganas 45 € al año</p>
-<p class="nota">3 % el primer año. Clientes nuevos, sin nómina. <a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">3 % el primer año. Clientes nuevos, sin nómina.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Digital de Bankinter</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Trade Republic <span>Cuenta de Ahorro</span></h4></div>
+<h3>Trade Republic <span>Cuenta de Ahorro</span></h3>
 <p class="cuanto">Ganas 10 € al año</p>
-<p class="nota">4,07 % solo hasta el 1 de marzo de 2027 y clientes nuevos. Dinero garantizado por Alemania. <a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">4,07 % solo hasta el 1 de marzo de 2027 y clientes nuevos. Dinero garantizado por Alemania.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta de Ahorro de Trade Republic</span></a></p>
 </li>
+</ol>
+<details><summary>Ver 10 más</summary>
+<ol class="lista" start="6">
 <li>
-<div class="quien"><h4>Unicaja <span>Cuenta Online</span></h4></div>
+<h3>Unicaja <span>Cuenta Online</span></h3>
 <p class="cuanto">Ganas 10 € al año</p>
-<p class="nota">2,55 % garantizado hasta el 31 de marzo de 2027, sin nómina. <a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">2,55 % garantizado hasta el 31 de marzo de 2027, sin nómina.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Online de Unicaja</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>B100 <span>Cuenta Save</span></h4></div>
+<h3>B100 <span>Cuenta Save</span></h3>
 <p class="cuanto">Ganas 8 € al año</p>
-<p class="nota">3 % garantizado hasta el 19 de marzo de 2027. <a href="https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323" rel="noopener">Ver tarifa</a></p>
+<p class="nota">3 % garantizado hasta el 19 de marzo de 2027.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Save de B100</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>imagin <span>Cuenta Corriente</span></h4></div>
+<h3>imagin <span>Cuenta Corriente</span></h3>
 <p class="cuanto">0 € al año</p>
-<p class="nota">Sin intereses ni condiciones. Usa los cajeros de CaixaBank. <a href="https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Sin intereses ni condiciones. Usa los cajeros de CaixaBank.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Corriente de imagin</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>ING <span>Cuenta Nómina</span></h4></div>
+<h3>ING <span>Cuenta Nómina</span></h3>
 <p class="cuanto">36 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta).</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Nómina de ING</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Bankinter <span>Cuenta Nómina</span></h4></div>
+<h3>Bankinter <span>Cuenta Nómina</span></h3>
 <p class="cuanto">45 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). Si las cumples da intereses, que aquí no contamos. <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). Si las cumples da intereses, que aquí no contamos.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Nómina de Bankinter</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Ibercaja <span>Cuenta con comisión</span></h4></div>
+<h3>Ibercaja <span>Cuenta con comisión</span></h3>
 <p class="cuanto">120 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta).</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta con comisión de Ibercaja</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>BBVA <span>Cuenta Va Contigo</span></h4></div>
+<h3>BBVA <span>Cuenta Va Contigo</span></h3>
 <p class="cuanto">160 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). Ya no se abre a clientes nuevos. <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). Ya no se abre a clientes nuevos.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Va Contigo de BBVA</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>CaixaBank <span>Cuenta Día a Día</span></h4></div>
+<h3>CaixaBank <span>Cuenta Día a Día</span></h3>
 <p class="cuanto">240 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta).</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Día a Día de CaixaBank</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Santander <span>Cuenta Santander</span></h4></div>
+<h3>Santander <span>Cuenta Santander</span></h3>
 <p class="cuanto">240 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta).</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Santander de Santander</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Sabadell <span>Cuenta Sabadell</span></h4></div>
+<h3>Sabadell <span>Cuenta Sabadell</span></h3>
 <p class="cuanto">240 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta).</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Sabadell de Sabadell</span></a></p>
 </li>
-</ol>
-</div><div class="panel" id="p-b15" data-cat="banco" data-mejor="-288.75" data-mejor-id="kutxa" data-nombre="Cuenta Remunerada de Kutxabank" hidden>
-<p class="hogar">Sin domiciliar la nómina.</p>
-<div class="carta">
-<div class="ahora"><label for="t-b15">Si ahora tienes</label>
-<select id="t-b15"><option value="-37.50" data-id="b100">B100: Cuenta Save</option><option value="-225.00" data-id="bkdigital">Bankinter: Cuenta Digital</option><option value="45.00" data-id="bknomina">Bankinter: Cuenta Nómina</option><option value="160.00" data-id="bbva">BBVA: Cuenta Va Contigo</option><option value="240.00" data-id="caixa">CaixaBank: Cuenta Día a Día</option><option value="120.00" data-id="ibercaja">Ibercaja: Cuenta con comisión</option><option value="0.00" data-id="imagin">imagin: Cuenta Corriente</option><option value="36.00" data-id="ing">ING: Cuenta Nómina</option><option value="-288.75" data-id="kutxa">Kutxabank: Cuenta Remunerada</option><option value="-243.75" data-id="openbank">Openbank: Cuenta Remunerada</option><option value="-225.00" data-id="sabadello">Sabadell: Cuenta Online</option><option value="240.00" data-id="sabadell">Sabadell: Cuenta Sabadell</option><option value="240.00" data-id="santander" selected>Santander: Cuenta Santander</option><option value="-50.88" data-id="trade">Trade Republic: Cuenta de Ahorro</option><option value="-47.81" data-id="unicajao">Unicaja: Cuenta Online</option><option value="otro">Otra: escribo lo que pago</option></select>
-<span class="importe" hidden><label for="i-b15">Euros al año</label><input id="i-b15" type="number" min="0" step="0.01" inputmode="decimal" data-veces="1"></span></div>
-<p class="propuesta" aria-live="polite">Cámbiate a <strong>Cuenta Remunerada de Kutxabank</strong> y ahorras <strong>529 € al año</strong>.</p>
+</ol></details>
 </div>
-<h3>Todas las comparadas</h3>
+<div class="panel" id="p-b15" data-cat="banco" data-mejor="-288.75" data-mejor-id="kutxa" data-nombre="Cuenta Remunerada de Kutxabank">
+<h2 class="hogar">Con 15.000 € de saldo: <span>sin domiciliar la nómina</span></h2>
+<div class="ahora-tienes">
+<p><label for="t-b15">¿Qué tienes ahora?</label>
+<select id="t-b15"><option value="-37.50" data-id="b100">B100: Cuenta Save</option><option value="-225.00" data-id="bkdigital">Bankinter: Cuenta Digital</option><option value="45.00" data-id="bknomina">Bankinter: Cuenta Nómina</option><option value="160.00" data-id="bbva">BBVA: Cuenta Va Contigo</option><option value="240.00" data-id="caixa">CaixaBank: Cuenta Día a Día</option><option value="120.00" data-id="ibercaja">Ibercaja: Cuenta con comisión</option><option value="0.00" data-id="imagin">imagin: Cuenta Corriente</option><option value="36.00" data-id="ing">ING: Cuenta Nómina</option><option value="-288.75" data-id="kutxa">Kutxabank: Cuenta Remunerada</option><option value="-243.75" data-id="openbank">Openbank: Cuenta Remunerada</option><option value="-225.00" data-id="sabadello">Sabadell: Cuenta Online</option><option value="240.00" data-id="sabadell">Sabadell: Cuenta Sabadell</option><option value="240.00" data-id="santander" selected>Santander: Cuenta Santander</option><option value="-50.88" data-id="trade">Trade Republic: Cuenta de Ahorro</option><option value="-47.81" data-id="unicajao">Unicaja: Cuenta Online</option><option value="otro">Otra: escribo lo que pago</option></select></p>
+<p class="importe" hidden><label for="i-b15">Euros al año</label><input id="i-b15" type="number" min="0" step="0.01" inputmode="decimal" autocomplete="off" data-veces="1"></p>
+</div>
+<div class="resultado">
+<div role="status"><p class="titular">Ahorras 529 € al año</p><p class="detalle">Cámbiate a Cuenta Remunerada de Kutxabank.</p></div>
+<div class="barras"><div class="barra ahora"><p>Lo que tienes <strong>240 € al año</strong></p><div aria-hidden="true"><i style="width:100%"></i></div></div><div class="barra mejor"><p>La propuesta <strong>Ganas 289 € al año</strong></p><div aria-hidden="true"><i style="width:0%"></i></div></div></div>
+<a class="boton" href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver la propuesta<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg><span class="oculto"> de Cuenta Remunerada de Kutxabank</span></a>
+</div>
+<h2 class="sub">De más barata a más cara</h2>
 <ol class="lista">
-<li class="mejor">
-<div class="quien"><h4>Kutxabank <span>Cuenta Remunerada</span></h4><span class="marca elegida">Propuesta</span></div>
+<li>
+<h3>Kutxabank <span>Cuenta Remunerada</span></h3>
 <p class="cuanto">Ganas 289 € al año</p>
-<p class="nota">3,10 % el primer año y 0,75 % el segundo. Se abre por la app, sin nómina. <a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">3,10 % el primer año y 0,75 % el segundo. Se abre por la app, sin nómina.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Remunerada de Kutxabank</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Openbank <span>Cuenta Remunerada</span></h4></div>
+<h3>Openbank <span>Cuenta Remunerada</span></h3>
 <p class="cuanto">Ganas 244 € al año</p>
-<p class="nota">3,25 % el primer año. Clientes nuevos que activen Bizum, sin nómina. <a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">3,25 % el primer año. Clientes nuevos que activen Bizum, sin nómina.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Remunerada de Openbank</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Sabadell <span>Cuenta Online</span></h4></div>
+<h3>Sabadell <span>Cuenta Online</span></h3>
 <p class="cuanto">Ganas 225 € al año</p>
-<p class="nota">3 % el primer año, sin nómina. <a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">3 % el primer año, sin nómina.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Online de Sabadell</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Bankinter <span>Cuenta Digital</span></h4></div>
+<h3>Bankinter <span>Cuenta Digital</span></h3>
 <p class="cuanto">Ganas 225 € al año</p>
-<p class="nota">3 % el primer año. Clientes nuevos, sin nómina. <a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">3 % el primer año. Clientes nuevos, sin nómina.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Digital de Bankinter</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Trade Republic <span>Cuenta de Ahorro</span></h4></div>
+<h3>Trade Republic <span>Cuenta de Ahorro</span></h3>
 <p class="cuanto">Ganas 51 € al año</p>
-<p class="nota">4,07 % solo hasta el 1 de marzo de 2027 y clientes nuevos. Dinero garantizado por Alemania. <a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">4,07 % solo hasta el 1 de marzo de 2027 y clientes nuevos. Dinero garantizado por Alemania.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta de Ahorro de Trade Republic</span></a></p>
 </li>
+</ol>
+<details><summary>Ver 10 más</summary>
+<ol class="lista" start="6">
 <li>
-<div class="quien"><h4>Unicaja <span>Cuenta Online</span></h4></div>
+<h3>Unicaja <span>Cuenta Online</span></h3>
 <p class="cuanto">Ganas 48 € al año</p>
-<p class="nota">2,55 % garantizado hasta el 31 de marzo de 2027, sin nómina. <a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">2,55 % garantizado hasta el 31 de marzo de 2027, sin nómina.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/cuentas-remuneradas/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Online de Unicaja</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>B100 <span>Cuenta Save</span></h4></div>
+<h3>B100 <span>Cuenta Save</span></h3>
 <p class="cuanto">Ganas 38 € al año</p>
-<p class="nota">3 % garantizado hasta el 19 de marzo de 2027. <a href="https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323" rel="noopener">Ver tarifa</a></p>
+<p class="nota">3 % garantizado hasta el 19 de marzo de 2027.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Save de B100</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>imagin <span>Cuenta Corriente</span></h4></div>
+<h3>imagin <span>Cuenta Corriente</span></h3>
 <p class="cuanto">0 € al año</p>
-<p class="nota">Sin intereses ni condiciones. Usa los cajeros de CaixaBank. <a href="https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Sin intereses ni condiciones. Usa los cajeros de CaixaBank.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Corriente de imagin</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>ING <span>Cuenta Nómina</span></h4></div>
+<h3>ING <span>Cuenta Nómina</span></h3>
 <p class="cuanto">36 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta).</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Nómina de ING</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Bankinter <span>Cuenta Nómina</span></h4></div>
+<h3>Bankinter <span>Cuenta Nómina</span></h3>
 <p class="cuanto">45 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). Si las cumples da intereses, que aquí no contamos. <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). Si las cumples da intereses, que aquí no contamos.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Nómina de Bankinter</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Ibercaja <span>Cuenta con comisión</span></h4></div>
+<h3>Ibercaja <span>Cuenta con comisión</span></h3>
 <p class="cuanto">120 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta).</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta con comisión de Ibercaja</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>BBVA <span>Cuenta Va Contigo</span></h4></div>
+<h3>BBVA <span>Cuenta Va Contigo</span></h3>
 <p class="cuanto">160 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). Ya no se abre a clientes nuevos. <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). Ya no se abre a clientes nuevos.</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Va Contigo de BBVA</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>CaixaBank <span>Cuenta Día a Día</span></h4></div>
+<h3>CaixaBank <span>Cuenta Día a Día</span></h3>
 <p class="cuanto">240 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta).</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Día a Día de CaixaBank</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Santander <span>Cuenta Santander</span></h4></div>
+<h3>Santander <span>Cuenta Santander</span></h3>
 <p class="cuanto">240 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta).</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Santander de Santander</span></a></p>
 </li>
 <li>
-<div class="quien"><h4>Sabadell <span>Cuenta Sabadell</span></h4></div>
+<h3>Sabadell <span>Cuenta Sabadell</span></h3>
 <p class="cuanto">240 € al año</p>
-<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta). <a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa</a></p>
+<p class="nota">Solo se cobra si no cumples sus condiciones (nómina, recibos o tarjeta).</p>
+<p class="enlaces"><a href="https://www.helpmycash.com/cuentas/comision-de-mantenimiento/" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Sabadell de Sabadell</span></a></p>
 </li>
-</ol>
+</ol></details>
 </div>
+
 </section>
-<section id="streaming" class="ancho multi">
-<h2>Streaming y música</h2>
-<p class="igual">Una sola suscripción con varios servicios dentro. La comparamos con pagar cada uno por separado, en su plan más barato.</p>
+<section class="vista" id="streaming" data-color="streaming" aria-labelledby="h-streaming">
+<div class="cabecera-vista"><a class="volver" href="#inicio"><svg class="icono" aria-hidden="true"><use href="#i-volver"/></svg>Inicio</a>
+<h1 class="titulo" id="h-streaming" tabindex="-1"><svg class="icono" aria-hidden="true"><use href="#i-streaming"/></svg>Streaming y música</h1>
+<p>Una sola suscripción con varios servicios dentro. La comparamos con pagar cada uno por separado, en su plan más barato.</p></div>
 <ol class="lista">
-<li class="mejor">
-<div class="quien"><h3>Movistar Plus+ <span>con Disney+</span></h3><span class="marca elegida">Propuesta</span></div>
-<p class="cuanto">12,99 € al mes</p><p class="separado">Por separado, 16,98 €. Ahorras 48 € al año.</p>
-<p class="nota">Cine, series y deportes de Movistar Plus+, y Disney+ con anuncios. Sin permanencia y con cualquier operador. <a href="https://actualtv.es/movistar-plus-disney-plus-precio-pack/" rel="noopener">Ver condiciones</a> <a href="https://www.mundoplus.tv/streaming/movistar-plus-y-disney-en-una-unica-suscripcion-este-es-su-precio-y-todo-lo-que-incluye/" rel="noopener">Fuente</a></p>
+<li>
+<h2>Movistar Plus+ <span>con Disney+</span></h2>
+<p class="cuanto">12,99 € al mes</p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="separado">Ahorras 48 € al año. Por separado cuesta 16,98 € al mes.</p>
+<p class="nota">Cine, series y deportes de Movistar Plus+, y Disney+ con anuncios. Sin permanencia y con cualquier operador.</p>
+<p class="enlaces"><a href="https://actualtv.es/movistar-plus-disney-plus-precio-pack/" rel="noopener">Ver tarifa<span class="oculto"> de con Disney+ de Movistar Plus+</span></a> <a href="https://www.mundoplus.tv/streaming/movistar-plus-y-disney-en-una-unica-suscripcion-este-es-su-precio-y-todo-lo-que-incluye/" rel="noopener">Fuente del precio<span class="oculto"> de con Disney+ de Movistar Plus+</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Movistar <span>Ficción Total con Netflix</span></h3></div>
-<p class="cuanto">26,00 € al mes</p><p class="separado">Por separado, 31,96 €. Ahorras 72 € al año.</p>
-<p class="nota">Solo para quien ya tiene Movistar en casa. Netflix con anuncios, HBO Max, SkyShowtime y Apple TV. <a href="https://operadoreslowcost.es/television/movistar-con-hbo/" rel="noopener">Ver condiciones</a> <a href="https://www.cuantocuestahoy.es/cuanto-cuesta/precios-plataformas-streaming" rel="noopener">Fuente</a></p>
+<h2>Movistar <span>Ficción Total con Netflix</span></h2>
+<p class="cuanto">26,00 € al mes</p>
+<p class="separado">Ahorras 72 € al año. Por separado cuesta 31,96 € al mes.</p>
+<p class="nota">Solo para quien ya tiene Movistar en casa. Netflix con anuncios, HBO Max, SkyShowtime y Apple TV.</p>
+<p class="enlaces"><a href="https://operadoreslowcost.es/television/movistar-con-hbo/" rel="noopener">Ver tarifa<span class="oculto"> de Ficción Total con Netflix de Movistar</span></a> <a href="https://www.cuantocuestahoy.es/cuanto-cuesta/precios-plataformas-streaming" rel="noopener">Fuente del precio<span class="oculto"> de Ficción Total con Netflix de Movistar</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Movistar <span>Ficción Total con Netflix y Disney+</span></h3></div>
-<p class="cuanto">34,00 € al mes</p><p class="separado">Por separado, 38,95 €. Ahorras 59 € al año.</p>
-<p class="nota">Solo para quien ya tiene Movistar en casa. Netflix con anuncios, HBO Max, SkyShowtime, Apple TV y Disney+. <a href="https://operadoreslowcost.es/television/movistar-con-hbo/" rel="noopener">Ver condiciones</a> <a href="https://www.cuantocuestahoy.es/cuanto-cuesta/precios-plataformas-streaming" rel="noopener">Fuente</a></p>
+<h2>Movistar <span>Ficción Total con Netflix y Disney+</span></h2>
+<p class="cuanto">34,00 € al mes</p>
+<p class="separado">Ahorras 59 € al año. Por separado cuesta 38,95 € al mes.</p>
+<p class="nota">Solo para quien ya tiene Movistar en casa. Netflix con anuncios, HBO Max, SkyShowtime, Apple TV y Disney+.</p>
+<p class="enlaces"><a href="https://operadoreslowcost.es/television/movistar-con-hbo/" rel="noopener">Ver tarifa<span class="oculto"> de Ficción Total con Netflix y Disney+ de Movistar</span></a> <a href="https://www.cuantocuestahoy.es/cuanto-cuesta/precios-plataformas-streaming" rel="noopener">Fuente del precio<span class="oculto"> de Ficción Total con Netflix y Disney+ de Movistar</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Movistar <span>Ficción Total</span></h3></div>
-<p class="cuanto">21,00 € al mes</p><p class="separado">Por separado, 22,97 €. Ahorras 24 € al año.</p>
-<p class="nota">Solo para quien ya tiene Movistar en casa. HBO Max, SkyShowtime y Apple TV. <a href="https://operadoreslowcost.es/television/movistar-con-hbo/" rel="noopener">Ver condiciones</a> <a href="https://www.cuantocuestahoy.es/cuanto-cuesta/precios-plataformas-streaming" rel="noopener">Fuente</a></p>
+<h2>Movistar <span>Ficción Total</span></h2>
+<p class="cuanto">21,00 € al mes</p>
+<p class="separado">Ahorras 24 € al año. Por separado cuesta 22,97 € al mes.</p>
+<p class="nota">Solo para quien ya tiene Movistar en casa. HBO Max, SkyShowtime y Apple TV.</p>
+<p class="enlaces"><a href="https://operadoreslowcost.es/television/movistar-con-hbo/" rel="noopener">Ver tarifa<span class="oculto"> de Ficción Total de Movistar</span></a> <a href="https://www.cuantocuestahoy.es/cuanto-cuesta/precios-plataformas-streaming" rel="noopener">Fuente del precio<span class="oculto"> de Ficción Total de Movistar</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Apple One <span>Individual</span></h3></div>
-<p class="cuanto">19,95 € al mes</p><p class="separado">Por separado, 29,96 €. Ahorras 120 € al año.</p>
-<p class="nota">Apple Music, Apple TV, Apple Arcade y 50 GB en iCloud. <a href="https://www.xatakamovil.com/apple/hoy-apple-one-caro-espana-asi-quedan-precios" rel="noopener">Ver condiciones</a></p>
+<h2>Apple One <span>Individual</span></h2>
+<p class="cuanto">19,95 € al mes</p>
+<p class="separado">Ahorras 120 € al año. Por separado cuesta 29,96 € al mes.</p>
+<p class="nota">Apple Music, Apple TV, Apple Arcade y 50 GB en iCloud.</p>
+<p class="enlaces"><a href="https://www.xatakamovil.com/apple/hoy-apple-one-caro-espana-asi-quedan-precios" rel="noopener">Ver tarifa<span class="oculto"> de Individual de Apple One</span></a></p>
+</li>
+</ol>
+<details><summary>Ver 5 más</summary>
+<ol class="lista" start="6">
+<li>
+<h2>Apple One <span>Familiar</span></h2>
+<p class="cuanto">27,95 € al mes</p>
+<p class="separado">Ahorras 144 € al año. Por separado cuesta 39,96 € al mes.</p>
+<p class="nota">Lo mismo con 200 GB, para ti y hasta cinco personas más.</p>
+<p class="enlaces"><a href="https://www.xatakamovil.com/apple/hoy-apple-one-caro-espana-asi-quedan-precios" rel="noopener">Ver tarifa<span class="oculto"> de Familiar de Apple One</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Apple One <span>Familiar</span></h3></div>
-<p class="cuanto">27,95 € al mes</p><p class="separado">Por separado, 39,96 €. Ahorras 144 € al año.</p>
-<p class="nota">Lo mismo con 200 GB, para ti y hasta cinco personas más. <a href="https://www.xatakamovil.com/apple/hoy-apple-one-caro-espana-asi-quedan-precios" rel="noopener">Ver condiciones</a></p>
+<h2>Apple One <span>Premium</span></h2>
+<p class="cuanto">36,95 € al mes</p>
+<p class="separado">Ahorras 240 € al año. Por separado cuesta 56,95 € al mes.</p>
+<p class="nota">Añade Fitness+ y sube a 2 TB, para ti y hasta cinco personas más.</p>
+<p class="enlaces"><a href="https://www.xatakamovil.com/apple/hoy-apple-one-caro-espana-asi-quedan-precios" rel="noopener">Ver tarifa<span class="oculto"> de Premium de Apple One</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Apple One <span>Premium</span></h3></div>
-<p class="cuanto">36,95 € al mes</p><p class="separado">Por separado, 56,95 €. Ahorras 240 € al año.</p>
-<p class="nota">Añade Fitness+ y sube a 2 TB, para ti y hasta cinco personas más. <a href="https://www.xatakamovil.com/apple/hoy-apple-one-caro-espana-asi-quedan-precios" rel="noopener">Ver condiciones</a></p>
+<h2>Spotify <span>Duo</span></h2>
+<p class="cuanto">16,99 € al mes</p>
+<p class="separado">Ahorras 84 € al año. Por separado cuesta 23,98 € al mes.</p>
+<p class="nota">Dos cuentas para quienes viven en la misma casa.</p>
+<p class="enlaces"><a href="https://www.cuantocuestahoy.es/cuanto-cuesta/spotify-premium" rel="noopener">Ver tarifa<span class="oculto"> de Duo de Spotify</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Spotify <span>Duo</span></h3></div>
-<p class="cuanto">16,99 € al mes</p><p class="separado">Por separado, 23,98 €. Ahorras 84 € al año.</p>
-<p class="nota">Dos cuentas para quienes viven en la misma casa. <a href="https://www.cuantocuestahoy.es/cuanto-cuesta/spotify-premium" rel="noopener">Ver condiciones</a></p>
+<h2>Spotify <span>Familiar</span></h2>
+<p class="cuanto">20,99 € al mes</p>
+<p class="separado">Ahorras 324 € al año. Por separado cuesta 47,96 € al mes.</p>
+<p class="nota">Hasta seis cuentas en la misma casa. Comparado aquí con cuatro cuentas individuales.</p>
+<p class="enlaces"><a href="https://www.cuantocuestahoy.es/cuanto-cuesta/spotify-premium" rel="noopener">Ver tarifa<span class="oculto"> de Familiar de Spotify</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Spotify <span>Familiar</span></h3></div>
-<p class="cuanto">20,99 € al mes</p><p class="separado">Por separado, 47,96 €. Ahorras 324 € al año.</p>
-<p class="nota">Hasta seis cuentas en la misma casa. Comparado aquí con cuatro cuentas individuales. <a href="https://www.cuantocuestahoy.es/cuanto-cuesta/spotify-premium" rel="noopener">Ver condiciones</a></p>
-</li>
-<li>
-<div class="quien"><h3>Amazon <span>Prime anual</span></h3></div>
+<h2>Amazon <span>Prime anual</span></h2>
 <p class="cuanto">4,16 € al mes</p>
-<p class="nota">49,90 € de una vez al año. Envíos, Prime Video con anuncios, música, libros, juegos y copia de fotos. <a href="https://www.cuantocuestahoy.es/cuanto-cuesta/amazon-prime" rel="noopener">Ver condiciones</a></p>
+<p class="nota">49,90 € de una vez al año. Envíos, Prime Video con anuncios, música, libros, juegos y copia de fotos.</p>
+<p class="enlaces"><a href="https://www.cuantocuestahoy.es/cuanto-cuesta/amazon-prime" rel="noopener">Ver tarifa<span class="oculto"> de Prime anual de Amazon</span></a></p>
 </li>
-</ol>
-<p class="igual">No hemos encontrado un paquete de Netflix y HBO Max que se venda sin fibra ni móvil. Tampoco incluimos webs que revenden plazas en cuentas de otras personas: suelen ir contra las normas de cada plataforma.</p>
+</ol></details>
+<p class="aviso">No hemos encontrado un paquete de Netflix y HBO Max que se venda sin fibra ni móvil. Tampoco incluimos webs que revenden plazas en cuentas de otras personas: suelen ir contra las normas de cada plataforma.</p>
 </section>
-<section id="gimnasios" class="ancho multi">
-<h2>Multigimnasio</h2>
-<p class="igual">Una cuota para entrar en muchos centros. Las cadenas dan visitas sin límite en los suyos; Urban Sports Club y ClassPass mezclan marcas y cuentan las visitas.</p>
+<section class="vista" id="gimnasios" data-color="gimnasios" aria-labelledby="h-gimnasios">
+<div class="cabecera-vista"><a class="volver" href="#inicio"><svg class="icono" aria-hidden="true"><use href="#i-volver"/></svg>Inicio</a>
+<h1 class="titulo" id="h-gimnasios" tabindex="-1"><svg class="icono" aria-hidden="true"><use href="#i-gimnasios"/></svg>Multigimnasio</h1>
+<p>Una cuota para entrar en muchos centros. Las cadenas dan visitas sin límite en los suyos; Urban Sports Club y ClassPass mezclan marcas y cuentan las visitas.</p></div>
 <ol class="lista">
-<li class="mejor">
-<div class="quien"><h3>Basic-Fit <span>Comfort</span></h3><span class="marca elegida">Propuesta</span></div>
+<li>
+<h2>Basic-Fit <span>Comfort</span></h2>
 <p class="cuanto">27,07 € al mes</p>
-<p class="nota">Más de 240 gimnasios en España, sin límite de visitas. Se cobran 24,99 € cada 4 semanas. Matrícula de 19,99 € y permanencia de un año. <a href="https://www.basic-fit.com/es-es/precio" rel="noopener">Ver condiciones</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Más de 240 gimnasios en España, sin límite de visitas. Se cobran 24,99 € cada 4 semanas. Matrícula de 19,99 € y permanencia de un año.</p>
+<p class="enlaces"><a href="https://www.basic-fit.com/es-es/precio" rel="noopener">Ver tarifa<span class="oculto"> de Comfort de Basic-Fit</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Basic-Fit <span>Premium</span></h3></div>
+<h2>Basic-Fit <span>Premium</span></h2>
 <p class="cuanto">32,49 € al mes</p>
-<p class="nota">Todos sus gimnasios de Europa y un acompañante por semana. Se cobran 29,99 € cada 4 semanas. Matrícula de 9,99 € y permanencia de un año. <a href="https://www.basic-fit.com/es-es/precio" rel="noopener">Ver condiciones</a></p>
+<p class="nota">Todos sus gimnasios de Europa y un acompañante por semana. Se cobran 29,99 € cada 4 semanas. Matrícula de 9,99 € y permanencia de un año.</p>
+<p class="enlaces"><a href="https://www.basic-fit.com/es-es/precio" rel="noopener">Ver tarifa<span class="oculto"> de Premium de Basic-Fit</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Synergym <span>Multiclub Premium</span></h3></div>
+<h2>Synergym <span>Multiclub Premium</span></h2>
 <p class="cuanto">36,99 € al mes</p>
-<p class="nota">Un centenar de centros en España, sin límite de visitas. Sin permanencia en los que se han comprobado. <a href="https://misclub.es/cadenas/synergym" rel="noopener">Ver condiciones</a></p>
+<p class="nota">Un centenar de centros en España, sin límite de visitas. Sin permanencia en los que se han comprobado.</p>
+<p class="enlaces"><a href="https://misclub.es/cadenas/synergym" rel="noopener">Ver tarifa<span class="oculto"> de Multiclub Premium de Synergym</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Urban Sports Club <span>Essential</span></h3></div>
+<h2>Urban Sports Club <span>Essential</span></h2>
 <p class="cuanto">29,00 € al mes</p>
-<p class="nota">Gimnasios, piscinas, yoga y más de distintas marcas. 4 visitas al mes, a 7,25 € cada una. Precio de Madrid y Barcelona, sin permanencia. <a href="https://urbansportsclub.com/en/prices/madrid" rel="noopener">Ver condiciones</a></p>
+<p class="nota">Gimnasios, piscinas, yoga y más de distintas marcas. 4 visitas al mes, a 7,25 € cada una. Precio de Madrid y Barcelona, sin permanencia.</p>
+<p class="enlaces"><a href="https://urbansportsclub.com/en/prices/madrid" rel="noopener">Ver tarifa<span class="oculto"> de Essential de Urban Sports Club</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Urban Sports Club <span>Classic</span></h3></div>
+<h2>Urban Sports Club <span>Classic</span></h2>
 <p class="cuanto">65,00 € al mes</p>
-<p class="nota">Lo mismo con 10 visitas al mes, a 6,50 € cada una. <a href="https://urbansportsclub.com/en/prices/madrid" rel="noopener">Ver condiciones</a></p>
+<p class="nota">Lo mismo con 10 visitas al mes, a 6,50 € cada una.</p>
+<p class="enlaces"><a href="https://urbansportsclub.com/en/prices/madrid" rel="noopener">Ver tarifa<span class="oculto"> de Classic de Urban Sports Club</span></a></p>
 </li>
+</ol>
+<details><summary>Ver 2 más</summary>
+<ol class="lista" start="6">
 <li>
-<div class="quien"><h3>ClassPass <span>11 créditos</span></h3></div>
+<h2>ClassPass <span>11 créditos</span></h2>
 <p class="cuanto">19,00 € al mes</p>
-<p class="nota">Clases sueltas en estudios y gimnasios; cada una gasta más o menos créditos. Precio de Madrid, sin permanencia. Tras la prueba gratis pasas al plan de 59 € si no eliges otro. <a href="https://flexgymguide.com/es/classpass-madrid/" rel="noopener">Ver condiciones</a></p>
+<p class="nota">Clases sueltas en estudios y gimnasios; cada una gasta más o menos créditos. Precio de Madrid, sin permanencia. Tras la prueba gratis pasas al plan de 59 € si no eliges otro.</p>
+<p class="enlaces"><a href="https://flexgymguide.com/es/classpass-madrid/" rel="noopener">Ver tarifa<span class="oculto"> de 11 créditos de ClassPass</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>ClassPass <span>37 créditos</span></h3></div>
+<h2>ClassPass <span>37 créditos</span></h2>
 <p class="cuanto">59,00 € al mes</p>
-<p class="nota">El plan estándar, para ir varias veces por semana. Precio de Madrid. <a href="https://flexgymguide.com/es/classpass-madrid/" rel="noopener">Ver condiciones</a></p>
+<p class="nota">El plan estándar, para ir varias veces por semana. Precio de Madrid.</p>
+<p class="enlaces"><a href="https://flexgymguide.com/es/classpass-madrid/" rel="noopener">Ver tarifa<span class="oculto"> de 37 créditos de ClassPass</span></a></p>
 </li>
-</ol>
-<p class="igual">Wellhub solo se contrata a través de la empresa: pregunta si la tuya lo ofrece.</p>
+</ol></details>
+<p class="aviso">Wellhub solo se contrata a través de la empresa: pregunta si la tuya lo ofrece.</p>
 </section>
-<section id="extras" class="ancho multi">
-<h2>Bancos con extras</h2>
-<p class="igual">Cuentas y tarjetas que devuelven dinero o incluyen suscripciones. Mira siempre cuánto duran y qué piden a cambio.</p>
+<section class="vista" id="extras" data-color="extras" aria-labelledby="h-extras">
+<div class="cabecera-vista"><a class="volver" href="#inicio"><svg class="icono" aria-hidden="true"><use href="#i-volver"/></svg>Inicio</a>
+<h1 class="titulo" id="h-extras" tabindex="-1"><svg class="icono" aria-hidden="true"><use href="#i-extras"/></svg>Bancos con extras</h1>
+<p>Cuentas y tarjetas que devuelven dinero o incluyen suscripciones. Mira siempre cuánto duran y qué piden a cambio.</p></div>
 <ol class="lista">
-<li class="mejor">
-<div class="quien"><h3>Sabadell <span>Cuenta Online</span></h3><span class="marca elegida">Propuesta</span></div>
+<li>
+<h2>Sabadell <span>Cuenta Online</span></h2>
 <p class="cuanto">Sin cuota</p>
-<p class="nota">Devuelve el 3 % de los recibos de luz y gas, sin tope, y paga intereses el primer año. Solo clientes nuevos; no exige nómina. <a href="https://www.rankia.com/blog/cuentas-corrientes/3101310-mejores-cuentas-para-domiciliar-bonificar-recibos" rel="noopener">Ver condiciones</a></p>
+<p class="marcas"><span class="marca elegida">Propuesta</span></p><p class="nota">Devuelve el 3 % de los recibos de luz y gas, sin tope, y paga intereses el primer año. Solo clientes nuevos; no exige nómina.</p>
+<p class="enlaces"><a href="https://www.rankia.com/blog/cuentas-corrientes/3101310-mejores-cuentas-para-domiciliar-bonificar-recibos" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Online de Sabadell</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>BBVA <span>Cuenta Online Sin Comisiones</span></h3></div>
+<h2>BBVA <span>Cuenta Online Sin Comisiones</span></h2>
 <p class="cuanto">Sin cuota</p>
-<p class="nota">Hasta 10 € al mes por tus recibos de luz, gas, internet o teléfono durante el primer año, si cumples la campaña. <a href="https://www.rankia.com/blog/cuentas-corrientes/3101310-mejores-cuentas-para-domiciliar-bonificar-recibos" rel="noopener">Ver condiciones</a></p>
+<p class="nota">Hasta 10 € al mes por tus recibos de luz, gas, internet o teléfono durante el primer año, si cumples la campaña.</p>
+<p class="enlaces"><a href="https://www.rankia.com/blog/cuentas-corrientes/3101310-mejores-cuentas-para-domiciliar-bonificar-recibos" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Online Sin Comisiones de BBVA</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Bankinter <span>Cuenta Nómina</span></h3></div>
+<h2>Bankinter <span>Cuenta Nómina</span></h2>
 <p class="cuanto">Sin cuota</p>
-<p class="nota">Hasta 680 € en intereses en dos años con una nómina de 800 € o más, 3 recibos y 3 pagos con tarjeta al trimestre. Hasta el 31 de marzo de 2027. <a href="https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-nomina-2840" rel="noopener">Ver condiciones</a></p>
+<p class="nota">Hasta 680 € en intereses en dos años con una nómina de 800 € o más, 3 recibos y 3 pagos con tarjeta al trimestre. Precio anunciado hasta el 31 de marzo de 2027.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-nomina-2840" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Nómina de Bankinter</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Kutxabank <span>Cuenta Remunerada con nómina</span></h3></div>
+<h2>Kutxabank <span>Cuenta Remunerada con nómina</span></h2>
 <p class="cuanto">Sin cuota</p>
-<p class="nota">Hasta 600 € por domiciliar una nómina de 800 € o más. Obliga a quedarse 12 o 36 meses, según edad e ingresos. <a href="https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-nomina-2840" rel="noopener">Ver condiciones</a></p>
+<p class="nota">Hasta 600 € por domiciliar una nómina de 800 € o más. Obliga a quedarse 12 o 36 meses, según edad e ingresos.</p>
+<p class="enlaces"><a href="https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-nomina-2840" rel="noopener">Ver tarifa<span class="oculto"> de Cuenta Remunerada con nómina de Kutxabank</span></a></p>
 </li>
 <li>
-<div class="quien"><h3>Trade Republic <span>Tarjeta con Saveback</span></h3></div>
+<h2>Trade Republic <span>Tarjeta con Saveback</span></h2>
 <p class="cuanto">Sin cuota</p>
-<p class="nota">Te invierte el 1 % de lo que pagas, hasta 15 € al mes. Exige invertir al menos 50 € al mes, y puedes perder dinero. <a href="https://www.rankia.com/blog/mejores-tarjetas/6143799-mejores-tarjetas-cashback" rel="noopener">Ver condiciones</a></p>
-</li>
-<li>
-<div class="quien"><h3>Santander <span>Tarjeta de crédito</span></h3></div>
-<p class="cuanto">Sin cuota</p>
-<p class="nota">Devuelve el 1 % durante 12 meses, hasta 10 € al mes. Págala entera cada mes para no tener intereses. Hasta el 31 de enero de 2027. <a href="https://www.rankia.com/blog/mejores-tarjetas/6143799-mejores-tarjetas-cashback" rel="noopener">Ver condiciones</a></p>
-</li>
-<li>
-<div class="quien"><h3>Revolut <span>Metal</span></h3></div>
-<p class="cuanto">15,99 € al mes</p>
-<p class="nota">Unas 20 suscripciones, como NordVPN Plus, Super Duolingo, El Mundo Premium, Uber One y 10 créditos de ClassPass al mes, además de seguro de viaje. Solo compensa si ya pagas varias: ClassPass con 11 créditos cuesta 19 € al mes por su cuenta. Dejarlo antes de 10 meses cuesta 31,98 €. <a href="https://www.revolut.com/es-ES/metal/" rel="noopener">Ver condiciones</a> <a href="https://mochileandosinbarreras.com/revolut-metal-opiniones" rel="noopener">Fuente</a></p>
+<p class="nota">Te invierte el 1 % de lo que pagas, hasta 15 € al mes. Exige invertir al menos 50 € al mes, y puedes perder dinero.</p>
+<p class="enlaces"><a href="https://www.rankia.com/blog/mejores-tarjetas/6143799-mejores-tarjetas-cashback" rel="noopener">Ver tarifa<span class="oculto"> de Tarjeta con Saveback de Trade Republic</span></a></p>
 </li>
 </ol>
-<p class="igual">Los intereses, regalos y devoluciones pueden tributar.</p>
+<details><summary>Ver 2 más</summary>
+<ol class="lista" start="6">
+<li>
+<h2>Santander <span>Tarjeta de crédito</span></h2>
+<p class="cuanto">Sin cuota</p>
+<p class="nota">Devuelve el 1 % durante 12 meses, hasta 10 € al mes. Págala entera cada mes para no tener intereses. Precio anunciado hasta el 31 de enero de 2027.</p>
+<p class="enlaces"><a href="https://www.rankia.com/blog/mejores-tarjetas/6143799-mejores-tarjetas-cashback" rel="noopener">Ver tarifa<span class="oculto"> de Tarjeta de crédito de Santander</span></a></p>
+</li>
+<li>
+<h2>Revolut <span>Metal</span></h2>
+<p class="cuanto">15,99 € al mes</p>
+<p class="nota">Unas 20 suscripciones, como NordVPN Plus, Super Duolingo, El Mundo Premium, Uber One y 10 créditos de ClassPass al mes, además de seguro de viaje. Solo compensa si ya pagas varias: ClassPass con 11 créditos cuesta 19 € al mes por su cuenta. Dejarlo antes de 10 meses cuesta 31,98 €.</p>
+<p class="enlaces"><a href="https://www.revolut.com/es-ES/metal/" rel="noopener">Ver tarifa<span class="oculto"> de Metal de Revolut</span></a> <a href="https://mochileandosinbarreras.com/revolut-metal-opiniones" rel="noopener">Fuente del precio<span class="oculto"> de Metal de Revolut</span></a></p>
+</li>
+</ol></details>
+<p class="aviso">Los intereses, regalos y devoluciones pueden tributar.</p>
 </section>
 
-<section class="ancho" id="novedades">
-<h2>Qué cambia en esta revisión</h2>
+<section class="vista texto" id="novedades" aria-labelledby="h-novedades">
+<h1 class="titulo" id="h-novedades" tabindex="-1">Qué cambia en esta revisión</h1>
 <p>Esta es la primera revisión. En la próxima verás aquí qué propuestas cambian y cuánto se mueven los precios.</p>
 </section>
-<section class="ancho" id="metodo">
-<h2>Cómo hacemos las cuentas</h2>
+<section class="vista texto" id="metodo" aria-labelledby="h-metodo">
+<h1 class="titulo" id="h-metodo" tabindex="-1">Cómo hacemos las cuentas</h1>
 <ul>
 <li>Cada 15 días volvemos a mirar los precios en las webs de las compañías y en comparadores. Cada tarifa enlaza a su fuente.</li>
 <li>El coste es la media de los dos primeros años. Si no se sabe qué pasa al acabar un precio fijo, suponemos que sigue igual.</li>
@@ -1096,33 +1432,6 @@
 </ul>
 </section>
 </main>
-<script>
-const eur = n => Math.round(n).toLocaleString('es-ES', {useGrouping: 'always'}) + ' €';
-document.querySelectorAll('.perfiles').forEach(f => f.addEventListener('change', e => {
-  f.closest('section').querySelectorAll('.panel').forEach(p => p.hidden = p.id !== 'p-' + e.target.value);
-}));
-document.querySelectorAll('.panel').forEach(p => {
-  const lista = p.querySelector('select'), caja = p.querySelector('.importe'), campo = caja.querySelector('input'), texto = p.querySelector('.propuesta');
-  const mejor = +p.dataset.mejor;
-  function pinta() {
-    const otro = lista.value === 'otro';
-    caja.hidden = !otro;
-    if (otro && campo.value === '') { texto.textContent = 'Escribe lo que pagas y te decimos si compensa cambiar.'; return; }
-    const ahora = otro ? campo.value * campo.dataset.veces : +lista.value, ahorro = ahora - mejor;
-    const id = lista.selectedOptions[0].dataset.id;
-    if (id === p.dataset.mejorId) texto.textContent = 'Ya es la más barata con un servicio parecido. No cambies.';
-    else if (ahorro < 1) texto.textContent = 'Pagas lo mismo o menos que con nuestra propuesta. No cambies por precio.';
-    else {
-      const a = document.createElement('strong'), b = document.createElement('strong');
-      a.textContent = p.dataset.nombre; b.textContent = eur(ahorro) + ' al año';
-      texto.replaceChildren('Cámbiate a ', a, ' y ahorras ', b, '.');
-    }
-  }
-  lista.addEventListener('change', pinta); campo.addEventListener('input', pinta); pinta();
-});
-document.querySelectorAll('.perfiles input:checked').forEach(i => i.dispatchEvent(new Event('change', {bubbles: true})));
-const rev = document.querySelector('.revision');
-if (Date.now() - new Date(rev.dataset.fecha) > 20 * 864e5) rev.append(' Han pasado más de 20 días: confirma los precios antes de decidir.');
-</script>
+<script src="app.js"></script>
 </body>
 </html>

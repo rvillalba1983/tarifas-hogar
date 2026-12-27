@@ -2,37 +2,53 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tarifas del hogar: paga menos por lo mismo</title>
 <meta name="description" content="Luz, gas, móvil, internet, seguro, banco, streaming y gimnasios: qué tarifa sale más barata con un servicio parecido. Revisado el {{REVISADO}}.">
 <meta property="og:title" content="Tarifas del hogar">
 <meta property="og:description" content="Qué tarifa sale más barata con un servicio parecido. Se revisa cada 15 días.">
 <meta property="og:url" content="https://rvillalba1983.github.io/tarifas-hogar/">
-<link rel="icon" href="icono.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<meta property="og:image" content="https://rvillalba1983.github.io/tarifas-hogar/iconos/icono-512.png">
+<meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1424" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="iconos/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="iconos/icono-180.png">
+<link rel="preload" href="fuentes/onest.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<header class="portal">
-<div class="ancho">
-<h1>Paga menos por lo mismo</h1>
-<p class="entrada">Buscamos la tarifa más barata con un servicio parecido al que ya tienes. Contamos el precio de dos años, con impuestos y con la subida que llega al acabar la oferta.</p>
-<ul class="buzones">
-{{BUZONES}}</ul>
-<p class="pie-buzones">Los ahorros son ejemplos: el primer hogar de cada apartado frente a una tarifa concreta de las caras. Abre un buzón para ver los detalles.</p>
-<p class="revision" data-fecha="{{ISO}}">Revisado el <time datetime="{{ISO}}">{{REVISADO}}</time>. La próxima revisión es el {{PROXIMA}}.</p>
-</div>
+{{ICONOS}}
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra-app">
+<a class="logo" href="#inicio"><img src="iconos/icono.svg" alt="" width="36" height="36">Tarifas del hogar</a>
+<button type="button" id="instalar" hidden>Instalar</button>
 </header>
-<main>
+<nav class="menu" aria-label="Principal">
+<ul>
+<li><a href="#inicio"><svg class="icono" aria-hidden="true"><use href="#i-inicio"/></svg>Inicio</a></li>
+{{MENU}}<li><a href="#novedades"><svg class="icono" aria-hidden="true"><use href="#i-novedades"/></svg>Novedades</a></li>
+<li><a href="#metodo"><svg class="icono" aria-hidden="true"><use href="#i-metodo"/></svg>Las cuentas</a></li>
+</ul>
+</nav>
+<main id="contenido" tabindex="-1">
+<p class="sin-conexion" role="status" hidden></p>
+<section class="vista" id="inicio" aria-labelledby="h-inicio">
+<h1 id="h-inicio" tabindex="-1">Paga menos por lo mismo</h1>
+<p class="entrada">Elige qué quieres abaratar. Te proponemos la tarifa más barata con un servicio parecido, contando dos años, los impuestos y la subida que llega al acabar la oferta.</p>
+<ul class="accesos">
+{{ACCESOS}}</ul>
+<p class="nota-inicio">Los ahorros son ejemplos: el primer hogar de cada apartado frente a una tarifa concreta de las caras. Entra y pon la tuya.</p>
+<p class="revision" data-fecha="{{ISO}}">Revisado el <time datetime="{{ISO}}">{{REVISADO}}</time>. La próxima revisión es el {{PROXIMA}}.</p>
+</section>
 {{SECCIONES}}
-<section class="ancho" id="novedades">
-<h2>Qué cambia en esta revisión</h2>
+<section class="vista texto" id="novedades" aria-labelledby="h-novedades">
+<h1 class="titulo" id="h-novedades" tabindex="-1">Qué cambia en esta revisión</h1>
 {{NOVEDADES}}
 </section>
-<section class="ancho" id="metodo">
-<h2>Cómo hacemos las cuentas</h2>
+<section class="vista texto" id="metodo" aria-labelledby="h-metodo">
+<h1 class="titulo" id="h-metodo" tabindex="-1">Cómo hacemos las cuentas</h1>
 <ul>
 <li>Cada 15 días volvemos a mirar los precios en las webs de las compañías y en comparadores. Cada tarifa enlaza a su fuente.</li>
 <li>El coste es la media de los dos primeros años. Si no se sabe qué pasa al acabar un precio fijo, suponemos que sigue igual.</li>
@@ -44,33 +60,6 @@
 </ul>
 </section>
 </main>
-<script>
-const eur = n => Math.round(n).toLocaleString('es-ES', {useGrouping: 'always'}) + ' €';
-document.querySelectorAll('.perfiles').forEach(f => f.addEventListener('change', e => {
-  f.closest('section').querySelectorAll('.panel').forEach(p => p.hidden = p.id !== 'p-' + e.target.value);
-}));
-document.querySelectorAll('.panel').forEach(p => {
-  const lista = p.querySelector('select'), caja = p.querySelector('.importe'), campo = caja.querySelector('input'), texto = p.querySelector('.propuesta');
-  const mejor = +p.dataset.mejor;
-  function pinta() {
-    const otro = lista.value === 'otro';
-    caja.hidden = !otro;
-    if (otro && campo.value === '') { texto.textContent = 'Escribe lo que pagas y te decimos si compensa cambiar.'; return; }
-    const ahora = otro ? campo.value * campo.dataset.veces : +lista.value, ahorro = ahora - mejor;
-    const id = lista.selectedOptions[0].dataset.id;
-    if (id === p.dataset.mejorId) texto.textContent = 'Ya es la más barata con un servicio parecido. No cambies.';
-    else if (ahorro < 1) texto.textContent = 'Pagas lo mismo o menos que con nuestra propuesta. No cambies por precio.';
-    else {
-      const a = document.createElement('strong'), b = document.createElement('strong');
-      a.textContent = p.dataset.nombre; b.textContent = eur(ahorro) + ' al año';
-      texto.replaceChildren('Cámbiate a ', a, ' y ahorras ', b, '.');
-    }
-  }
-  lista.addEventListener('change', pinta); campo.addEventListener('input', pinta); pinta();
-});
-document.querySelectorAll('.perfiles input:checked').forEach(i => i.dispatchEvent(new Event('change', {bubbles: true})));
-const rev = document.querySelector('.revision');
-if (Date.now() - new Date(rev.dataset.fecha) > 20 * 864e5) rev.append(' Han pasado más de 20 días: confirma los precios antes de decidir.');
-</script>
+<script src="app.js"></script>
 </body>
 </html>

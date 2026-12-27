@@ -1,0 +1,39 @@
+name: Comprobar precios
+on:
+  schedule:
+    # Días 2 y 17 a las 5:23 UTC, antes de la revisión de Claude.
+    - cron: "23 5 2,17 * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/comprobar.py, .github/workflows/comprobar.yml]
+permissions:
+  contents: write
+  pages: write
+concurrency: comprobar
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -u scripts/comprobar.py
+      - id: web
+        run: python3 scripts/construir.py
+        # Si faltan tarifas tras retirar lo caducado, la web se queda como estaba y lo arregla la revisión.
+        continue-on-error: true
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WEB: ${{ steps.web.outcome }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos
+          if [ "$WEB" = success ]; then git add index.html; else git checkout -- index.html datos/historial.json; echo "::warning::No se ha generado la web"; fi
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Comprobación automática del $(TZ=Europe/Madrid date +%F)"
+          git pull --rebase
+          git push
+          # Las subidas del propio robot no siempre lanzan la publicación.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
