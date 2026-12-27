@@ -15,7 +15,8 @@ from zoneinfo import ZoneInfo
 RAIZ = Path(__file__).resolve().parent.parent
 HOY = datetime.now(ZoneInfo("Europe/Madrid")).date()
 AGENTE = "Mozilla/5.0 (compatible; tarifas-hogar/1.0; +https://github.com/rvillalba1983/tarifas-hogar)"
-VENTANA = 1500  # caracteres alrededor del nombre
+VENTANA = 1500  # caracteres alrededor del precio para buscar el nombre
+CERCA = 300  # y para los gigas o megas
 DIAS_MAX = 20
 
 
@@ -28,7 +29,7 @@ def abrir(url, tipo="text/html"):
 def normal(t):
     t = unicodedata.normalize("NFD", t.lower())
     t = "".join(c for c in t if unicodedata.category(c) != "Mn")
-    return re.sub(r"\s+", " ", t.replace("\u00a0", " "))
+    return re.sub(r" (?=[%€])", "", re.sub(r"\s+", " ", t))
 
 
 def permitido(urls):
@@ -64,37 +65,43 @@ def sitio(urls):
 def patron(n, euros):
     """El número escrito a la española o a la inglesa. Los precios enteros llevan que ir con su €."""
     entero, _, dec = f"{n:.6f}".rstrip("0").partition(".")
-    if euros and len(dec) < 2:
-        dec = dec.ljust(2, "0")
-    if dec.strip("0"):
+    if dec:
         return rf"(?<![\d.,]){entero}[.,]{dec}0*(?!\d)"
     return rf"(?<![\d.,]){entero}(?:[.,]0+)?(?!\d|[.,]\d)" + (r" ?(?:€|euros)" if euros else r" ?%?")
 
 
 def numeros(cat, o):
+    c = o.get("comprobar", {})
+    if "numeros" in c or "textos" in c:
+        return [patron(n, n >= 1) for n in c.get("numeros", [])] + [rf"(?<![\d.,]){re.escape(normal(t))}" for t in c.get("textos", [])]
     if cat == "luz":
         return [patron(n, False) for n in dict.fromkeys(o["energia"])]
     if cat == "gas":
-        return [patron(n, False) for n in o["fijo"] + o.get("publicado", o["kwh"])]
+        return [patron(n, False) for n in o["fijo"] + o["kwh"]]
     if cat == "seguro":
         return [patron(o["anual"], True)]
     if cat == "banco":
-        if o["intereses"]:
-            return [patron(o["intereses"][0][0], False) + "%"]
-        return [patron(o["comision"], True)]
-    n = [o["precio"]] + [o[k] for k in ("precio_despues",) if k in o]
-    return [patron(x, True) for x in n] if o["precio"] else [re.escape(normal(t)) for t in o.get("textos", [])]
+        return [patron(o["intereses"][0][0], False) + "%"] if o["intereses"] else [patron(o["comision"], True)]
+    return [patron(o[k], True) for k in ("precio", "precio_despues") if o.get(k)]
+
+
+def rasgos(o):
+    """Gigas, megas o créditos de la tarifa: tienen que salir pegados al precio."""
+    t = normal(o["tarifa"])
+    r = [rf"(?<!\d){n} ?{u}" for n, u in re.findall(r"(\d+) (gb|mb|creditos)", t)]
+    return r + (["ilimitad"] if "ilimitad" in t else [])
 
 
 def confirma(texto, o, patrones):
-    """Todos los números tienen que estar cerca de una misma mención del nombre."""
+    """Los números, cerca del nombre de la compañía; y los rasgos de la tarifa, cerca del precio."""
     if not patrones:
         return False
-    for clave in o.get("buscar", [o["compania"]]):
-        for m in re.finditer(re.escape(normal(clave)), texto):
-            trozo = texto[max(0, m.start() - VENTANA // 3):m.end() + VENTANA]
-            if all(re.search(p, trozo) for p in patrones):
-                return True
+    claves = [re.escape(normal(k)) for k in o.get("comprobar", {}).get("buscar", [o["compania"]])]
+    for m in re.finditer(patrones[0], texto):
+        lejos = texto[max(0, m.start() - VENTANA):m.end() + VENTANA]
+        cerca = texto[max(0, m.start() - CERCA):m.end() + CERCA]
+        if any(re.search(k, lejos) for k in claves) and all(re.search(p, lejos) for p in patrones) and all(re.search(p, cerca) for p in rasgos(o)):
+            return True
     return False
 
 
@@ -154,7 +161,7 @@ def main():
                 o["comprobado"] = HOY.isoformat()
                 confirmadas.append(quien)
             else:
-                pendientes[quien] = "; ".join(f"{urlsplit(u).netloc}: {paginas[u][1] or 'el precio no aparece junto al nombre'}" for u in urls)
+                pendientes[quien] = "; ".join(f"{urlsplit(u).netloc}: {paginas[u][1] or f'el precio no aparece junto al nombre ({len(paginas[u][0])} caracteres leídos)'}" for u in urls)
     ficheros["tarifas"]["revisado"] = HOY.isoformat()
     for n, d in ficheros.items():
         (RAIZ / f"datos/{n}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", "utf-8")

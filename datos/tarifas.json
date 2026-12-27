@@ -323,7 +323,7 @@
      "web": "https://tarifaluzhora.es/noticias/tarifa-fija-pvpc-2027-cual-elegir",
      "comprobado": "2026-12-27",
      "variable": true,
-     "nota": "Cambia cada hora: usamos la media de 2026 y en diciembre está bastante más caro. Es la única tarifa con bono social: si lo tienes, no te cambies."
+     "nota": "Cambia cada hora: usamos la media de los últimos 12 meses y en diciembre está bastante más caro. Es la única tarifa con bono social: si lo tienes, no te cambies."
     }
    ]
   },
@@ -366,7 +366,18 @@
      "web": "https://www.ocu.org/vivienda-y-energia/gas-luz/informe/tarifa-tur-gas",
      "comprobado": "2026-12-27",
      "hasta": "2026-12-31",
-     "nota": "La fija el Gobierno y cambia cada tres meses; la próxima vez, el 1 de enero de 2027. Solo la venden Energía XXI (800 760 333), Curenergía (800 760 719), Comercializadora Regulada (900 100 502) y Baser (900 902 947)."
+     "nota": "La fija el Gobierno y cambia cada tres meses; la próxima vez, el 1 de enero de 2027. Solo la venden Energía XXI (800 760 333), Curenergía (800 760 719), Comercializadora Regulada (900 100 502) y Baser (900 902 947).",
+     "comprobar": {
+      "buscar": [
+       "TUR"
+      ],
+      "numeros": [
+       5.25259,
+       5.042762,
+       3.83,
+       8.17
+      ]
+     }
     },
     {
      "id": "plenigas",
@@ -405,7 +416,14 @@
      "fuente": "https://www.endesa.com/en/catalog/luz-gas/conecta-luz-and-gas-tariff",
      "web": "https://www.endesa.com/en/catalog/luz-gas/conecta-luz-and-gas-tariff",
      "comprobado": "2026-12-27",
-     "nota": "10 % de descuento el primer año, ya contado."
+     "nota": "10 % de descuento el primer año, ya contado.",
+     "comprobar": {
+      "numeros": [
+       0.096,
+       0.0953,
+       7.5
+      ]
+     }
     }
    ]
   },

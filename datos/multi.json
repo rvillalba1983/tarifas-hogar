@@ -20,7 +20,15 @@
      "fuente": "https://www.mundoplus.tv/streaming/movistar-plus-y-disney-en-una-unica-suscripcion-este-es-su-precio-y-todo-lo-que-incluye/",
      "comprobado": "2026-12-27",
      "separado": 16.98,
-     "propuesta": true
+     "propuesta": true,
+     "comprobar": {
+      "buscar": [
+       "Movistar Plus"
+      ],
+      "numeros": [
+       12.99
+      ]
+     }
     },
     {
      "id": "ftnetflix",
@@ -118,7 +126,12 @@
      "nota": "49,90 € de una vez al año. Envíos, Prime Video con anuncios, música, libros, juegos y copia de fotos.",
      "web": "https://www.cuantocuestahoy.es/cuanto-cuesta/amazon-prime",
      "fuente": "https://www.cuantocuestahoy.es/cuanto-cuesta/amazon-prime",
-     "comprobado": "2026-12-27"
+     "comprobado": "2026-12-27",
+     "comprobar": {
+      "numeros": [
+       49.9
+      ]
+     }
     }
    ]
   },
@@ -141,7 +154,15 @@
      "web": "https://www.basic-fit.com/es-es/precio",
      "fuente": "https://www.basic-fit.com/es-es/precio",
      "comprobado": "2026-12-27",
-     "propuesta": true
+     "propuesta": true,
+     "comprobar": {
+      "buscar": [
+       "Comfort"
+      ],
+      "numeros": [
+       24.99
+      ]
+     }
     },
     {
      "id": "bfpremium",
@@ -151,7 +172,15 @@
      "nota": "Todos sus gimnasios de Europa y un acompañante por semana. Se cobran 29,99 € cada 4 semanas. Matrícula de 9,99 € y permanencia de un año.",
      "web": "https://www.basic-fit.com/es-es/precio",
      "fuente": "https://www.basic-fit.com/es-es/precio",
-     "comprobado": "2026-12-27"
+     "comprobado": "2026-12-27",
+     "comprobar": {
+      "buscar": [
+       "Premium"
+      ],
+      "numeros": [
+       29.99
+      ]
+     }
     },
     {
      "id": "synergym",
@@ -224,7 +253,13 @@
      "web": "https://www.rankia.com/blog/cuentas-corrientes/3101310-mejores-cuentas-para-domiciliar-bonificar-recibos",
      "fuente": "https://www.rankia.com/blog/cuentas-corrientes/3101310-mejores-cuentas-para-domiciliar-bonificar-recibos",
      "comprobado": "2026-12-27",
-     "propuesta": true
+     "propuesta": true,
+     "comprobar": {
+      "textos": [
+       "3%",
+       "luz y gas"
+      ]
+     }
     },
     {
      "id": "bbva10",
@@ -234,7 +269,12 @@
      "nota": "Hasta 10 € al mes por tus recibos de luz, gas, internet o teléfono durante el primer año, si cumples la campaña.",
      "web": "https://www.rankia.com/blog/cuentas-corrientes/3101310-mejores-cuentas-para-domiciliar-bonificar-recibos",
      "fuente": "https://www.rankia.com/blog/cuentas-corrientes/3101310-mejores-cuentas-para-domiciliar-bonificar-recibos",
-     "comprobado": "2026-12-27"
+     "comprobado": "2026-12-27",
+     "comprobar": {
+      "textos": [
+       "10€"
+      ]
+     }
     },
     {
      "id": "bk680",
@@ -245,7 +285,12 @@
      "web": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-nomina-2840",
      "fuente": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-nomina-2840",
      "comprobado": "2026-12-27",
-     "hasta": "2027-03-31"
+     "hasta": "2027-03-31",
+     "comprobar": {
+      "textos": [
+       "680€"
+      ]
+     }
     },
     {
      "id": "ku600",
@@ -255,7 +300,12 @@
      "nota": "Hasta 600 € por domiciliar una nómina de 800 € o más. Obliga a quedarse 12 o 36 meses, según edad e ingresos.",
      "web": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-nomina-2840",
      "fuente": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-nomina-2840",
-     "comprobado": "2026-12-27"
+     "comprobado": "2026-12-27",
+     "comprobar": {
+      "textos": [
+       "600€"
+      ]
+     }
     },
     {
      "id": "trsave",
@@ -265,7 +315,13 @@
      "nota": "Te invierte el 1 % de lo que pagas, hasta 15 € al mes. Exige invertir al menos 50 € al mes, y puedes perder dinero.",
      "web": "https://www.rankia.com/blog/mejores-tarjetas/6143799-mejores-tarjetas-cashback",
      "fuente": "https://www.rankia.com/blog/mejores-tarjetas/6143799-mejores-tarjetas-cashback",
-     "comprobado": "2026-12-27"
+     "comprobado": "2026-12-27",
+     "comprobar": {
+      "textos": [
+       "1%",
+       "15€"
+      ]
+     }
     },
     {
      "id": "sancred",
@@ -276,7 +332,13 @@
      "web": "https://www.rankia.com/blog/mejores-tarjetas/6143799-mejores-tarjetas-cashback",
      "fuente": "https://www.rankia.com/blog/mejores-tarjetas/6143799-mejores-tarjetas-cashback",
      "comprobado": "2026-12-27",
-     "hasta": "2027-01-31"
+     "hasta": "2027-01-31",
+     "comprobar": {
+      "textos": [
+       "1%",
+       "12 meses"
+      ]
+     }
     },
     {
      "id": "metal",

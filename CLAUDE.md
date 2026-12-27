@@ -8,3 +8,5 @@ Es genérica: usa hogares tipo. No publiques nunca datos, contratos ni consumos 
 - `datos/historial.json`: lo escribe el script; sirve para «Qué cambia en esta revisión».
 - `scripts/construir.py`: comprueba los datos, calcula el coste medio de dos años y genera `index.html` con `scripts/plantilla.html`. No edites `index.html` a mano.
 - Las revisiones son los días 2 y 17. Si cambian, cambia también `proxima()` en `construir.py`.
+- `scripts/comprobar.py` y `.github/workflows/comprobar.yml`: comprobación de precios sin IA, los días 2 y 17 a las 5:23 UTC. Nunca cambia un precio: lo que no encuentra queda en `datos/comprobacion.json`.
+- `app.js` (pantallas y ahorro), `sw.js` (sin conexión) y `manifest.webmanifest` forman la PWA. Mantén la accesibilidad WCAG 2.2 AA en claro y oscuro.
