@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-27",
+ "revisado": "2027-01-02",
  "categorias": [
   {
    "id": "luz",
@@ -85,7 +85,7 @@
      ],
      "fuente": "https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa",
      "web": "https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "energia_despues": [
       0.144433,
       0.144433,
@@ -109,7 +109,7 @@
      ],
      "fuente": "https://roams.es/energia/luz/companias-luz-baratas/",
      "web": "https://www.endesa.com/en/catalog/light",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "energia_despues": [
       0.2249,
       0.1489,
@@ -117,44 +117,6 @@
      ],
      "meses": 12,
      "nota": "Precio por horas, con 10 % de descuento el primer año, ya contado. Solo clientes nuevos."
-    },
-    {
-     "id": "iber3",
-     "compania": "Iberdrola",
-     "tarifa": "Plan Online 3 Periodos",
-     "energia": [
-      0.208952,
-      0.153952,
-      0.120952
-     ],
-     "potencia": [
-      0.090411,
-      0.030137
-     ],
-     "fuente": "https://www.iberdrola.es/electricity/online-plan-three-periods",
-     "web": "https://www.iberdrola.es/electricity/online-plan-three-periods",
-     "comprobado": "2026-12-27",
-     "hasta": "2026-12-31",
-     "nota": "Precio por horas, fijo 12 meses. Solo por internet. Sin permanencia."
-    },
-    {
-     "id": "iberonline",
-     "compania": "Iberdrola",
-     "tarifa": "Plan Online",
-     "energia": [
-      0.1649,
-      0.1649,
-      0.1649
-     ],
-     "potencia": [
-      0.112301,
-      0.112301
-     ],
-     "fuente": "https://www.iberdrola.es/luz/planes",
-     "web": "https://www.iberdrola.es/luz/planes",
-     "comprobado": "2026-12-27",
-     "hasta": "2026-12-31",
-     "nota": "Mismo precio todo el día. Sin permanencia."
     },
     {
      "id": "iberestable",
@@ -213,7 +175,7 @@
      ],
      "fuente": "https://roams.es/energia/luz/visalia/tarifa-estable-luz-fijo-24h-visalia/",
      "web": "https://roams.es/energia/luz/visalia/tarifa-estable-luz-fijo-24h-visalia/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Mismo precio todo el día, fijo 12 meses. Sin permanencia."
     },
     {
@@ -231,7 +193,7 @@
      ],
      "fuente": "https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas",
      "web": "https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Mismo precio todo el día. Sin permanencia."
     },
     {
@@ -249,7 +211,7 @@
      ],
      "fuente": "https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas",
      "web": "https://www.rankia.com/blog/luz-y-gas/6889189-mejores-tarifas-luz-cuales-son-mas-baratas",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Mismo precio todo el día. Sin permanencia."
     },
     {
@@ -267,7 +229,7 @@
      ],
      "fuente": "https://selectra.es/energia/comparador/tarifa-luz",
      "web": "https://www.naturgy.es/hogar/luz/tarifa_por_uso_luz",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Mismo precio todo el día, fijo 12 meses. Sin permanencia."
     },
     {
@@ -285,7 +247,7 @@
      ],
      "fuente": "https://selectra.es/energia/comparador/tarifa-luz",
      "web": "https://selectra.es/energia/comparador/tarifa-luz",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Mismo precio todo el día. Sin permanencia."
     },
     {
@@ -303,7 +265,7 @@
      ],
      "fuente": "https://selectra.es/energia/comparador/tarifa-luz",
      "web": "https://selectra.es/energia/comparador/tarifa-luz",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Precio por horas. Sin permanencia."
     },
     {
@@ -311,9 +273,9 @@
      "compania": "Mercado regulado",
      "tarifa": "PVPC",
      "energia": [
-      0.219,
-      0.1484,
-      0.1355
+      0.2194,
+      0.1488,
+      0.1357
      ],
      "potencia": [
       0.07789,
@@ -321,7 +283,7 @@
      ],
      "fuente": "https://tarifaluzhora.es/noticias/tarifa-fija-pvpc-2027-cual-elegir",
      "web": "https://tarifaluzhora.es/noticias/tarifa-fija-pvpc-2027-cual-elegir",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "variable": true,
      "nota": "Cambia cada hora: usamos la media de los últimos 12 meses y en diciembre está bastante más caro. Es la única tarifa con bono social: si lo tienes, no te cambies."
     }
@@ -350,35 +312,6 @@
     }
    ],
    "ofertas": [
-    {
-     "id": "tur",
-     "compania": "Mercado regulado",
-     "tarifa": "TUR de gas",
-     "fijo": [
-      3.83,
-      8.17
-     ],
-     "kwh": [
-      0.0525259,
-      0.05042762
-     ],
-     "fuente": "https://elkitdelahorro.com/tarifa-gas-tur/",
-     "web": "https://www.ocu.org/vivienda-y-energia/gas-luz/informe/tarifa-tur-gas",
-     "comprobado": "2026-12-27",
-     "hasta": "2026-12-31",
-     "nota": "La fija el Gobierno y cambia cada tres meses; la próxima vez, el 1 de enero de 2027. Solo la venden Energía XXI (800 760 333), Curenergía (800 760 719), Comercializadora Regulada (900 100 502) y Baser (900 902 947).",
-     "comprobar": {
-      "buscar": [
-       "TUR"
-      ],
-      "numeros": [
-       5.25259,
-       5.042762,
-       3.83,
-       8.17
-      ]
-     }
-    },
     {
      "id": "plenigas",
      "compania": "Plenitude",
@@ -415,7 +348,7 @@
      "meses": 12,
      "fuente": "https://www.endesa.com/en/catalog/luz-gas/conecta-luz-and-gas-tariff",
      "web": "https://www.endesa.com/en/catalog/luz-gas/conecta-luz-and-gas-tariff",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "10 % de descuento el primer año, ya contado.",
      "comprobar": {
       "numeros": [
@@ -462,7 +395,7 @@
      ],
      "fuente": "https://roams.es/telefonia/rankings/tarifa-movil-barata/",
      "web": "https://roams.es/telefonia/rankings/tarifa-movil-barata/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia."
     },
     {
@@ -475,7 +408,7 @@
      ],
      "fuente": "https://companiastelefonicas.com/simyo/",
      "web": "https://companiastelefonicas.com/simyo/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia."
     },
     {
@@ -488,7 +421,7 @@
      ],
      "fuente": "https://roams.es/telefonia/rankings/tarifa-movil-barata/",
      "web": "https://roams.es/telefonia/rankings/tarifa-movil-barata/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia."
     },
     {
@@ -501,7 +434,7 @@
      ],
      "fuente": "https://roams.es/telefonia/rankings/tarifa-movil-barata/",
      "web": "https://roams.es/telefonia/rankings/tarifa-movil-barata/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia."
     },
     {
@@ -514,7 +447,7 @@
      ],
      "fuente": "https://comparaiso.es/movil",
      "web": "https://comparaiso.es/movil",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia."
     },
     {
@@ -542,7 +475,7 @@
      ],
      "fuente": "https://companiastelefonicas.com/simyo/",
      "web": "https://companiastelefonicas.com/simyo/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia."
     },
     {
@@ -556,7 +489,7 @@
      ],
      "fuente": "https://comparaiso.es/movil",
      "web": "https://comparaiso.es/movil",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Sin permanencia."
     },
     {
@@ -583,7 +516,7 @@
      ],
      "fuente": "https://comparaiso.es/movil",
      "web": "https://comparaiso.es/movil",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia."
     },
     {
@@ -596,7 +529,7 @@
      ],
      "fuente": "https://companiastelefonicas.com/simyo/",
      "web": "https://companiastelefonicas.com/simyo/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia."
     },
     {
@@ -610,7 +543,7 @@
      ],
      "fuente": "https://comparaiso.es/movil",
      "web": "https://comparaiso.es/movil",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": ""
     },
     {
@@ -624,7 +557,7 @@
      ],
      "fuente": "https://comparaiso.es/movil",
      "web": "https://comparaiso.es/movil",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia. Sube a 28 € al año.",
      "precio_despues": 28,
      "meses": 12
@@ -640,7 +573,7 @@
      ],
      "fuente": "https://comparaiso.es/movil",
      "web": "https://comparaiso.es/movil",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia."
     },
     {
@@ -654,7 +587,7 @@
      ],
      "fuente": "https://comparaiso.es/movil",
      "web": "https://comparaiso.es/movil",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia."
     }
    ]
@@ -716,7 +649,7 @@
      ],
      "fuente": "https://selectra.es/internet-telefono/companias/fi-network/fibra",
      "web": "https://selectra.es/internet-telefono/companias/fi-network/fibra",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Permanencia de 12 meses."
     },
     {
@@ -729,7 +662,7 @@
      ],
      "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
      "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Sin permanencia."
     },
     {
@@ -742,7 +675,7 @@
      ],
      "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
      "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Sin permanencia."
     },
     {
@@ -768,7 +701,7 @@
      ],
      "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
      "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Sin permanencia. Sube a 30 € al año.",
      "precio_despues": 30,
      "meses": 12
@@ -783,7 +716,7 @@
      ],
      "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
      "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Permanencia de 3 meses."
     },
     {
@@ -796,7 +729,7 @@
      ],
      "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
      "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Sin permanencia."
     },
     {
@@ -822,7 +755,7 @@
      ],
      "fuente": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
      "web": "https://www.kelisto.es/internet/consejos-y-analisis/las-mejores-tarifas-de-internet-sin-permanencia-5470",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Sin permanencia. Sube a 35 € al año.",
      "precio_despues": 35,
      "meses": 12
@@ -851,7 +784,7 @@
      ],
      "fuente": "https://www.finetwork.com/tarifas-fibra-movil",
      "web": "https://www.finetwork.com/tarifas-fibra-movil",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Permanencia de 12 meses."
     },
     {
@@ -864,7 +797,7 @@
      ],
      "fuente": "https://www.lowi.es/blog/nuestras-mejores-tarifas-fibra-y-movil/",
      "web": "https://www.lowi.es/blog/nuestras-mejores-tarifas-fibra-y-movil/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Permanencia de 3 meses."
     },
     {
@@ -877,7 +810,7 @@
      ],
      "fuente": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
      "web": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Permanencia de 3 meses."
     },
     {
@@ -890,7 +823,7 @@
      ],
      "fuente": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
      "web": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Permanencia de 3 meses."
     },
     {
@@ -903,7 +836,7 @@
      ],
      "fuente": "https://tariola.com/internet-y-movil/fibra-y-movil/",
      "web": "https://tariola.com/internet-y-movil/fibra-y-movil/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia."
     },
     {
@@ -916,7 +849,7 @@
      ],
      "fuente": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
      "web": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Sin permanencia."
     },
     {
@@ -929,7 +862,7 @@
      ],
      "fuente": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
      "web": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Permanencia de 12 meses."
     },
     {
@@ -942,7 +875,7 @@
      ],
      "fuente": "https://tariola.com/internet-y-movil/fibra-y-movil/",
      "web": "https://tariola.com/internet-y-movil/fibra-y-movil/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Los primeros 60 GB a velocidad 5G. Permanencia de 12 meses."
     },
     {
@@ -955,7 +888,7 @@
      ],
      "fuente": "https://tariola.com/internet-y-movil/fibra-y-movil/",
      "web": "https://tariola.com/internet-y-movil/fibra-y-movil/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Permanencia de 3 meses."
     },
     {
@@ -982,7 +915,7 @@
      ],
      "fuente": "https://tariola.com/internet-y-movil/fibra-y-movil/",
      "web": "https://tariola.com/internet-y-movil/fibra-y-movil/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Permanencia de 3 meses."
     },
     {
@@ -995,7 +928,7 @@
      ],
      "fuente": "https://www.finetwork.com/tarifas-fibra-movil",
      "web": "https://www.finetwork.com/tarifas-fibra-movil",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Permanencia de 12 meses."
     },
     {
@@ -1008,7 +941,7 @@
      ],
      "fuente": "https://tariola.com/internet-y-movil/fibra-y-movil/",
      "web": "https://tariola.com/internet-y-movil/fibra-y-movil/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Llamadas ilimitadas. Permanencia de 3 meses."
     },
     {
@@ -1021,7 +954,7 @@
      ],
      "fuente": "https://tariola.com/internet-y-movil/fibra-y-movil/",
      "web": "https://tariola.com/internet-y-movil/fibra-y-movil/",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Permanencia de 3 meses. Sube a 55 € al tercer mes.",
      "precio_despues": 55,
      "meses": 3
@@ -1057,7 +990,7 @@
      ],
      "fuente": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
      "web": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Incendio, agua, robo en casa, asistencia urgente y responsabilidad civil. Roturas y daños eléctricos se pagan aparte."
     },
     {
@@ -1070,7 +1003,7 @@
      ],
      "fuente": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
      "web": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Añade daños eléctricos y roturas de cristales y loza."
     },
     {
@@ -1083,7 +1016,7 @@
      ],
      "fuente": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
      "web": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "El más completo de este grupo: roturas, joyas y robo fuera de casa."
     },
     {
@@ -1096,7 +1029,7 @@
      ],
      "fuente": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
      "web": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Incluye asistencia básica. Robo fuera de casa y daños estéticos, aparte."
     },
     {
@@ -1109,7 +1042,7 @@
      ],
      "fuente": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
      "web": "https://selectra.es/seguros/seguros-hogar/seguros-hogar-baratos",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Asistencia urgente, daños eléctricos y roturas se pagan aparte."
     },
     {
@@ -1122,7 +1055,7 @@
      ],
      "fuente": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
      "web": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Responsabilidad civil hasta 300.000 €, robo, hurto y servicio de manitas. Sin daños eléctricos."
     },
     {
@@ -1135,7 +1068,7 @@
      ],
      "fuente": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
      "web": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Responsabilidad civil hasta 150.000 €, asistencia y cambio de cerraduras. Sin hurto."
     },
     {
@@ -1148,7 +1081,7 @@
      ],
      "fuente": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
      "web": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": ""
     },
     {
@@ -1161,7 +1094,7 @@
      ],
      "fuente": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
      "web": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": ""
     },
     {
@@ -1174,7 +1107,7 @@
      ],
      "fuente": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
      "web": "https://www.kelisto.es/seguros-hogar/mejor-compra/los-10-seguros-de-hogar-mas-baratos-4453",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": ""
     }
    ]
@@ -1281,7 +1214,7 @@
      ],
      "fuente": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323",
      "web": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "3 % garantizado hasta el 19 de marzo de 2027."
     },
     {
@@ -1324,7 +1257,7 @@
      "intereses": [],
      "fuente": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323",
      "web": "https://www.kelisto.es/cuentas-bancarias/mejor-compra/las-mejores-cuentas-sin-comisiones-6323",
-     "comprobado": "2026-12-27",
+     "comprobado": "2027-01-02",
      "nota": "Sin intereses ni condiciones. Usa los cajeros de CaixaBank."
     },
     {

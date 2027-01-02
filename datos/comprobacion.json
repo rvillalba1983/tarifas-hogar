@@ -1,42 +1,36 @@
 {
- "fecha": "2026-12-27",
+ "fecha": "2027-01-02",
  "confirmadas": [
-  "luz/plenitude36",
-  "luz/plenitude36b",
   "luz/conecta",
   "luz/conecta3",
-  "luz/visalia3",
+  "luz/visalia24",
   "luz/gana",
   "luz/niba",
   "luz/naturgy",
   "luz/repsol",
   "luz/octopus",
   "luz/pvpc",
-  "gas/tur",
-  "gas/plenigas",
   "gas/endegas",
+  "movil/mm15",
   "movil/simyo15",
+  "movil/lowi25",
+  "movil/fi25",
   "movil/yoigo35",
-  "movil/digi50",
   "movil/simyo50",
   "movil/mm50",
-  "movil/digi8",
   "movil/lowi100",
   "movil/simyo100",
   "movil/fibritel",
   "movil/sinfin",
   "movil/vodailim",
   "movil/orangego",
-  "internet/dsmart",
   "internet/fi600",
   "internet/o2300",
   "internet/pepe300",
-  "internet/digi300",
   "internet/movi300",
   "internet/simyo500",
   "internet/o2600",
   "internet/movi600",
-  "internet/dc50",
   "internet/fic",
   "internet/loc",
   "internet/sic",
@@ -46,7 +40,6 @@
   "internet/jac",
   "internet/voc",
   "internet/orc",
-  "internet/dc2",
   "internet/lo25",
   "internet/fi2",
   "internet/lo50",
@@ -64,14 +57,15 @@
   "banco/b100",
   "banco/imagin",
   "streaming/mdisney",
+  "streaming/ftnetflix",
+  "streaming/fttodo",
+  "streaming/ft",
   "streaming/appleind",
   "streaming/applefam",
   "streaming/applepre",
   "streaming/spduo",
   "streaming/spfam",
   "streaming/prime",
-  "gimnasios/bfcomfort",
-  "gimnasios/bfpremium",
   "gimnasios/synergym",
   "gimnasios/urbane",
   "gimnasios/urbanc",
@@ -82,24 +76,27 @@
   "extras/bk680",
   "extras/ku600",
   "extras/trsave",
-  "extras/sancred",
-  "extras/metal"
+  "extras/sancred"
  ],
  "pendientes": {
-  "luz/iber3": "www.iberdrola.es: robots.txt responde 403",
-  "luz/iberonline": "www.iberdrola.es: robots.txt responde 403",
+  "luz/plenitude36": "eniplenitude.es: el precio no aparece junto al nombre (48502 caracteres leídos)",
+  "luz/plenitude36b": "eniplenitude.es: el precio no aparece junto al nombre (48502 caracteres leídos)",
   "luz/iberestable": "www.iberdrola.es: robots.txt responde 403",
-  "luz/visalia24": "roams.es: robots.txt responde 403",
-  "movil/mm15": "roams.es: robots.txt responde 403",
-  "movil/lowi25": "roams.es: robots.txt responde 403",
-  "movil/fi25": "roams.es: robots.txt responde 403",
+  "luz/visalia3": "visalia.es: robots.txt: URLError",
+  "gas/plenigas": "eniplenitude.es: el precio no aparece junto al nombre (50829 caracteres leídos); www.rankia.com: el precio no aparece junto al nombre (25081 caracteres leídos)",
+  "movil/digi50": "www.digimobil.es: robots.txt: URLError",
+  "movil/digi8": "www.digimobil.es: robots.txt: URLError",
+  "internet/dsmart": "www.digimobil.es: robots.txt: URLError",
+  "internet/digi300": "www.digimobil.es: robots.txt: URLError",
   "internet/lowi600": "www.kelisto.es: el precio no aparece junto al nombre (24535 caracteres leídos)",
-  "banco/kutxa": "www.helpmycash.com: el precio no aparece junto al nombre (50 caracteres leídos)",
-  "banco/openbank": "www.helpmycash.com: el precio no aparece junto al nombre (50 caracteres leídos)",
-  "banco/sabadello": "www.helpmycash.com: el precio no aparece junto al nombre (50 caracteres leídos)",
-  "banco/bkdigital": "www.helpmycash.com: el precio no aparece junto al nombre (50 caracteres leídos)",
-  "banco/trade": "www.helpmycash.com: el precio no aparece junto al nombre (50 caracteres leídos)",
-  "banco/unicajao": "www.helpmycash.com: el precio no aparece junto al nombre (50 caracteres leídos)",
+  "internet/dc50": "www.digimobil.es: robots.txt: URLError",
+  "internet/dc2": "www.digimobil.es: robots.txt: URLError",
+  "banco/kutxa": "www.helpmycash.com: el precio no aparece junto al nombre (59 caracteres leídos)",
+  "banco/openbank": "www.helpmycash.com: el precio no aparece junto al nombre (59 caracteres leídos)",
+  "banco/sabadello": "www.helpmycash.com: el precio no aparece junto al nombre (59 caracteres leídos)",
+  "banco/bkdigital": "www.helpmycash.com: el precio no aparece junto al nombre (59 caracteres leídos)",
+  "banco/trade": "www.helpmycash.com: el precio no aparece junto al nombre (59 caracteres leídos)",
+  "banco/unicajao": "www.helpmycash.com: el precio no aparece junto al nombre (59 caracteres leídos)",
   "banco/ing": "www.helpmycash.com: el precio no aparece junto al nombre (54 caracteres leídos)",
   "banco/bknomina": "www.helpmycash.com: el precio no aparece junto al nombre (54 caracteres leídos)",
   "banco/ibercaja": "www.helpmycash.com: el precio no aparece junto al nombre (54 caracteres leídos)",
@@ -107,9 +104,86 @@
   "banco/caixa": "www.helpmycash.com: el precio no aparece junto al nombre (54 caracteres leídos)",
   "banco/santander": "www.helpmycash.com: el precio no aparece junto al nombre (54 caracteres leídos)",
   "banco/sabadell": "www.helpmycash.com: el precio no aparece junto al nombre (54 caracteres leídos)",
-  "streaming/ftnetflix": "operadoreslowcost.es: robots.txt responde 403; www.cuantocuestahoy.es: el precio no aparece junto al nombre (12011 caracteres leídos)",
-  "streaming/fttodo": "operadoreslowcost.es: robots.txt responde 403; www.cuantocuestahoy.es: el precio no aparece junto al nombre (12011 caracteres leídos)",
-  "streaming/ft": "operadoreslowcost.es: robots.txt responde 403; www.cuantocuestahoy.es: el precio no aparece junto al nombre (12011 caracteres leídos)"
+  "gimnasios/bfcomfort": "www.basic-fit.com: el precio no aparece junto al nombre (23713 caracteres leídos)",
+  "gimnasios/bfpremium": "www.basic-fit.com: el precio no aparece junto al nombre (23713 caracteres leídos)",
+  "extras/metal": "www.revolut.com: HTTPError 403; mochileandosinbarreras.com: robots.txt: URLError"
  },
- "retiradas": {}
+ "retiradas": {
+  "luz/iber3": {
+   "motivo": "oferta caducada",
+   "tarifa": {
+    "id": "iber3",
+    "compania": "Iberdrola",
+    "tarifa": "Plan Online 3 Periodos",
+    "energia": [
+     0.208952,
+     0.153952,
+     0.120952
+    ],
+    "potencia": [
+     0.090411,
+     0.030137
+    ],
+    "fuente": "https://www.iberdrola.es/electricity/online-plan-three-periods",
+    "web": "https://www.iberdrola.es/electricity/online-plan-three-periods",
+    "comprobado": "2026-12-27",
+    "hasta": "2026-12-31",
+    "nota": "Precio por horas, fijo 12 meses. Solo por internet. Sin permanencia."
+   }
+  },
+  "luz/iberonline": {
+   "motivo": "oferta caducada",
+   "tarifa": {
+    "id": "iberonline",
+    "compania": "Iberdrola",
+    "tarifa": "Plan Online",
+    "energia": [
+     0.1649,
+     0.1649,
+     0.1649
+    ],
+    "potencia": [
+     0.112301,
+     0.112301
+    ],
+    "fuente": "https://www.iberdrola.es/luz/planes",
+    "web": "https://www.iberdrola.es/luz/planes",
+    "comprobado": "2026-12-27",
+    "hasta": "2026-12-31",
+    "nota": "Mismo precio todo el día. Sin permanencia."
+   }
+  },
+  "gas/tur": {
+   "motivo": "oferta caducada",
+   "tarifa": {
+    "id": "tur",
+    "compania": "Mercado regulado",
+    "tarifa": "TUR de gas",
+    "fijo": [
+     3.83,
+     8.17
+    ],
+    "kwh": [
+     0.0525259,
+     0.05042762
+    ],
+    "fuente": "https://elkitdelahorro.com/tarifa-gas-tur/",
+    "web": "https://www.ocu.org/vivienda-y-energia/gas-luz/informe/tarifa-tur-gas",
+    "comprobado": "2026-12-27",
+    "hasta": "2026-12-31",
+    "nota": "La fija el Gobierno y cambia cada tres meses; la próxima vez, el 1 de enero de 2027. Solo la venden Energía XXI (800 760 333), Curenergía (800 760 719), Comercializadora Regulada (900 100 502) y Baser (900 902 947).",
+    "comprobar": {
+     "buscar": [
+      "TUR"
+     ],
+     "numeros": [
+      5.25259,
+      5.042762,
+      3.83,
+      8.17
+     ]
+    }
+   }
+  }
+ }
 }
